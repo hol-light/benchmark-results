@@ -1,0 +1,1702 @@
+{
+  "hol_light_dir": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/hol-light",
+  "hol_light_commit": "3ad051884de1138da6e978d13f52f6edb96350dc",
+  "log_dir": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs",
+  "machine": {
+    "architecture": "aarch64",
+    "cpu_brand": "Neoverse-V3",
+    "num_cores": 192,
+    "memory_total_bytes": 404872937472,
+    "memory_total_gib": 377.07
+  },
+  "total": 210,
+  "counts": {
+    "pass": 209,
+    "fail": 0,
+    "skip": 1,
+    "missing": 0
+  },
+  "total_elapsed_seconds": 70219.34,
+  "tests": [
+    {
+      "name": "Library/agm",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/agm",
+      "elapsed_seconds": 18.223,
+      "user_seconds": 0.01,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/apery",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/apery",
+      "elapsed_seconds": 1251.121,
+      "user_seconds": 0.012,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Library/bdd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/bdd",
+      "elapsed_seconds": 17.09,
+      "user_seconds": 0.013,
+      "system_seconds": 0.006,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/bdd_examples",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/bdd_examples",
+      "elapsed_seconds": 17.897,
+      "user_seconds": 0.012,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Library/binary",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/binary",
+      "elapsed_seconds": 17.116,
+      "user_seconds": 0.011,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Library/binomial",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/binomial",
+      "elapsed_seconds": 17.984,
+      "user_seconds": 0.011,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/bitblast",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/bitblast",
+      "elapsed_seconds": 814.223,
+      "user_seconds": 0.01,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/bitblast_generic",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/bitblast_generic",
+      "elapsed_seconds": 53.948,
+      "user_seconds": 0.011,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Library/bitmatch",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/bitmatch",
+      "elapsed_seconds": 32.775,
+      "user_seconds": 0.012,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Library/bitsize",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/bitsize",
+      "elapsed_seconds": 17.184,
+      "user_seconds": 0.014,
+      "system_seconds": 0.006,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/bondy",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/bondy",
+      "elapsed_seconds": 17.21,
+      "user_seconds": 0.012,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/borsuk",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/borsuk",
+      "elapsed_seconds": 758.316,
+      "user_seconds": 0.013,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/brunn_minkowski",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/brunn_minkowski",
+      "elapsed_seconds": 734.928,
+      "user_seconds": 0.011,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Library/card",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/card",
+      "elapsed_seconds": 39.444,
+      "user_seconds": 0.01,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Autoformalization/carleson",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Autoformalization/carleson",
+      "elapsed_seconds": 827.042,
+      "user_seconds": 0.011,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Autoformalization/carleson_hunt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Autoformalization/carleson_hunt",
+      "elapsed_seconds": 853.412,
+      "user_seconds": 0.014,
+      "system_seconds": 0.005,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/coinduction",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/coinduction",
+      "elapsed_seconds": 17.747,
+      "user_seconds": 0.011,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/combin",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/combin",
+      "elapsed_seconds": 18.936,
+      "user_seconds": 0.012,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/complexpolygon",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/complexpolygon",
+      "elapsed_seconds": 707.149,
+      "user_seconds": 0.013,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/cong",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/cong",
+      "elapsed_seconds": 17.002,
+      "user_seconds": 0.012,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/cooper",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/cooper",
+      "elapsed_seconds": 23.308,
+      "user_seconds": 0.012,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Library/cyclotomic",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/cyclotomic",
+      "elapsed_seconds": 265.666,
+      "user_seconds": 0.009,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/dickson",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/dickson",
+      "elapsed_seconds": 17.081,
+      "user_seconds": 0.01,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/digit_serial_methods",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/digit_serial_methods",
+      "elapsed_seconds": 734.321,
+      "user_seconds": 0.011,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/division_algebras",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/division_algebras",
+      "elapsed_seconds": 762.888,
+      "user_seconds": 0.013,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/dlo",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/dlo",
+      "elapsed_seconds": 17.512,
+      "user_seconds": 0.011,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/doomsday",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/doomsday",
+      "elapsed_seconds": 17.914,
+      "user_seconds": 0.012,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Library/fieldtheory",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/fieldtheory",
+      "elapsed_seconds": 204.893,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Autoformalization/fifteen_theorem",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Autoformalization/fifteen_theorem",
+      "elapsed_seconds": 5273.379,
+      "user_seconds": 0.011,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Library/finite_fields",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/finite_fields",
+      "elapsed_seconds": 257.467,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Library/floor",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/floor",
+      "elapsed_seconds": 17.946,
+      "user_seconds": 0.009,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/forster",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/forster",
+      "elapsed_seconds": 17.433,
+      "user_seconds": 0.013,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Library/galois",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/galois",
+      "elapsed_seconds": 255.913,
+      "user_seconds": 0.013,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/gcdrecurrence",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/gcdrecurrence",
+      "elapsed_seconds": 27.107,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Autoformalization/godel_completeness",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Autoformalization/godel_completeness",
+      "elapsed_seconds": 1996.223,
+      "user_seconds": 0.013,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Library/grouptheory",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/grouptheory",
+      "elapsed_seconds": 83.879,
+      "user_seconds": 0.014,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Autoformalization/hilbert_waring",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Autoformalization/hilbert_waring",
+      "elapsed_seconds": 76.547,
+      "user_seconds": 0.01,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/harmonicsum",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/harmonicsum",
+      "elapsed_seconds": 24.467,
+      "user_seconds": 0.012,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/hol88",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/hol88",
+      "elapsed_seconds": 17.318,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/holby",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/holby",
+      "elapsed_seconds": 17.26,
+      "user_seconds": 0.013,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Library/integer",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/integer",
+      "elapsed_seconds": 19.253,
+      "user_seconds": 0.014,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/inverse_bug_puzzle_miz3",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/inverse_bug_puzzle_miz3",
+      "elapsed_seconds": 106.92,
+      "user_seconds": 0.012,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/inverse_bug_puzzle_tac",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/inverse_bug_puzzle_tac",
+      "elapsed_seconds": 102.9,
+      "user_seconds": 0.011,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "RichterHilbertAxiomGeometry/inverse_bug_puzzle_read",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/RichterHilbertAxiomGeometry/inverse_bug_puzzle_read",
+      "elapsed_seconds": 103.642,
+      "user_seconds": 0.014,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Library/isum",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/isum",
+      "elapsed_seconds": 17.147,
+      "user_seconds": 0.01,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Library/jacobi",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/jacobi",
+      "elapsed_seconds": 37.133,
+      "user_seconds": 0.011,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/kb",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/kb",
+      "elapsed_seconds": 20.855,
+      "user_seconds": 0.013,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/lagrange_lemma",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/lagrange_lemma",
+      "elapsed_seconds": 124.402,
+      "user_seconds": 0.012,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Library/llist",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/llist",
+      "elapsed_seconds": 18.619,
+      "user_seconds": 0.015,
+      "system_seconds": 0.006,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/lucas_lehmer",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/lucas_lehmer",
+      "elapsed_seconds": 117.944,
+      "user_seconds": 0.014,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/mangoldt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/mangoldt",
+      "elapsed_seconds": 711.748,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Library/matroids",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/matroids",
+      "elapsed_seconds": 42.016,
+      "user_seconds": 0.009,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/mccarthy",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/mccarthy",
+      "elapsed_seconds": 17.027,
+      "user_seconds": 0.011,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/miller_rabin",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/miller_rabin",
+      "elapsed_seconds": 37.064,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/misiurewicz",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/misiurewicz",
+      "elapsed_seconds": 820.417,
+      "user_seconds": 0.013,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/mizar",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/mizar",
+      "elapsed_seconds": 17.145,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Library/modmul_group",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/modmul_group",
+      "elapsed_seconds": 98.083,
+      "user_seconds": 0.013,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Library/multiplicative",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/multiplicative",
+      "elapsed_seconds": 28.35,
+      "user_seconds": 0.011,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/multiwf",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/multiwf",
+      "elapsed_seconds": 17.131,
+      "user_seconds": 0.013,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Library/normal_basis",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/normal_basis",
+      "elapsed_seconds": 257.884,
+      "user_seconds": 0.013,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/padics",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/padics",
+      "elapsed_seconds": 188.045,
+      "user_seconds": 0.011,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/pell",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/pell",
+      "elapsed_seconds": 35.72,
+      "user_seconds": 0.009,
+      "system_seconds": 0.013,
+      "status": "pass"
+    },
+    {
+      "name": "Library/permutations",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/permutations",
+      "elapsed_seconds": 22.583,
+      "user_seconds": 0.011,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Autoformalization/planar_graph",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Autoformalization/planar_graph",
+      "elapsed_seconds": 898.777,
+      "user_seconds": 0.012,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Library/primitive",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/primitive",
+      "elapsed_seconds": 35.541,
+      "user_seconds": 0.013,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Library/products",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/products",
+      "elapsed_seconds": 18.07,
+      "user_seconds": 0.011,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/prog",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/prog",
+      "elapsed_seconds": 17.464,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/prover9",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/prover9",
+      "elapsed_seconds": 32.921,
+      "user_seconds": 0.011,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/pseudoprime",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/pseudoprime",
+      "elapsed_seconds": 40.377,
+      "user_seconds": 0.015,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Autoformalization/puiseux",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Autoformalization/puiseux",
+      "elapsed_seconds": 207.632,
+      "user_seconds": 0.015,
+      "system_seconds": 0.005,
+      "status": "pass"
+    },
+    {
+      "name": "Library/q",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/q",
+      "elapsed_seconds": 16.939,
+      "user_seconds": 0.012,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/rectypes",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/rectypes",
+      "elapsed_seconds": 33.038,
+      "user_seconds": 0.012,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Library/ring_det",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/ring_det",
+      "elapsed_seconds": 164.859,
+      "user_seconds": 0.014,
+      "system_seconds": 0.006,
+      "status": "pass"
+    },
+    {
+      "name": "Library/ring_groups",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/ring_groups",
+      "elapsed_seconds": 177.42000000000002,
+      "user_seconds": 0.013,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Library/ringtheory",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/ringtheory",
+      "elapsed_seconds": 137.064,
+      "user_seconds": 0.012,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/safetyliveness",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/safetyliveness",
+      "elapsed_seconds": 17.026,
+      "user_seconds": 0.013,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Autoformalization/sarkovskii",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Autoformalization/sarkovskii",
+      "elapsed_seconds": 747.487,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/schnirelmann",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/schnirelmann",
+      "elapsed_seconds": 55.278,
+      "user_seconds": 0.014,
+      "system_seconds": 0.006,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/solovay",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/solovay",
+      "elapsed_seconds": 185.56,
+      "user_seconds": 0.011,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/sos",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/sos",
+      "elapsed_seconds": 17.393,
+      "user_seconds": 0.014,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/ste",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/ste",
+      "elapsed_seconds": 17.093,
+      "user_seconds": 0.009,
+      "system_seconds": 0.013,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/sylvester_gallai",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/sylvester_gallai",
+      "elapsed_seconds": 319.849,
+      "user_seconds": 0.01,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "Library/symmetric_group",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/symmetric_group",
+      "elapsed_seconds": 90.602,
+      "user_seconds": 0.014,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Library/szemeredi",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/szemeredi",
+      "elapsed_seconds": 57.301,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Autoformalization/three_squares",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Autoformalization/three_squares",
+      "elapsed_seconds": 731.657,
+      "user_seconds": 0.015,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/vitali",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/vitali",
+      "elapsed_seconds": 731.453,
+      "user_seconds": 0.012,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Library/wo",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/wo",
+      "elapsed_seconds": 25.375,
+      "user_seconds": 0.017,
+      "system_seconds": 0.005,
+      "status": "pass"
+    },
+    {
+      "name": "Library/words",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/words",
+      "elapsed_seconds": 32.131,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Library/word_automata",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/word_automata",
+      "elapsed_seconds": 33.286,
+      "user_seconds": 0.012,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Examples/zolotarev",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Examples/zolotarev",
+      "elapsed_seconds": 43.228,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Library/analysis-transc",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/analysis-transc",
+      "elapsed_seconds": 31.045,
+      "user_seconds": 0.01,
+      "system_seconds": 0.013,
+      "status": "pass"
+    },
+    {
+      "name": "Library/prime-pratt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/prime-pratt",
+      "elapsed_seconds": 25.497,
+      "user_seconds": 0.014,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Library/prime-pocklington",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/prime-pocklington",
+      "elapsed_seconds": 26.039,
+      "user_seconds": 0.011,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Library/rstc-reduct",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Library/rstc-reduct",
+      "elapsed_seconds": 18.648,
+      "user_seconds": 0.012,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "ANT/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/ANT/make",
+      "elapsed_seconds": 1154.509,
+      "user_seconds": 0.014,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Arithmetic/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Arithmetic/make",
+      "elapsed_seconds": 39.912,
+      "user_seconds": 0.016,
+      "system_seconds": 0.005,
+      "status": "pass"
+    },
+    {
+      "name": "Baker/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Baker/make",
+      "elapsed_seconds": 1428.4470000000001,
+      "user_seconds": 0.013,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "Boyer_Moore/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Boyer_Moore/make",
+      "elapsed_seconds": 17.971,
+      "user_seconds": 0.013,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Cadical/make-test",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Cadical/make-test",
+      "elapsed_seconds": 22.848,
+      "user_seconds": 0.012,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Complex/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Complex/make",
+      "elapsed_seconds": 50.395,
+      "user_seconds": 0.01,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Divstep/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Divstep/make",
+      "elapsed_seconds": 271.989,
+      "user_seconds": 0.013,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "EC/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/EC/make",
+      "elapsed_seconds": 7773.96,
+      "user_seconds": 0.016,
+      "system_seconds": 0.005,
+      "status": "pass"
+    },
+    {
+      "name": "GL/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/GL/make",
+      "elapsed_seconds": 54.701,
+      "user_seconds": 0.013,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Geometric_Algebra/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Geometric_Algebra/make",
+      "elapsed_seconds": 589.514,
+      "user_seconds": 0.013,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "IEEE/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/IEEE/make",
+      "elapsed_seconds": 33.36,
+      "user_seconds": 0.015,
+      "system_seconds": 0.006,
+      "status": "pass"
+    },
+    {
+      "name": "IsabelleLight/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/IsabelleLight/make",
+      "elapsed_seconds": 17.229,
+      "user_seconds": 0.01,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Jordan/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Jordan/make",
+      "elapsed_seconds": 123.215,
+      "user_seconds": 0.009,
+      "system_seconds": 0.014,
+      "status": "pass"
+    },
+    {
+      "name": "Logic/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Logic/make",
+      "elapsed_seconds": 64.968,
+      "user_seconds": 0.01,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "Mizarlight/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Mizarlight/make",
+      "elapsed_seconds": 19.418,
+      "user_seconds": 0.016,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "miz3/make-test",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/miz3/make-test",
+      "elapsed_seconds": 39.361,
+      "user_seconds": 0.014,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Minisat/make-test",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Minisat/make-test",
+      "elapsed_seconds": null,
+      "user_seconds": null,
+      "system_seconds": null,
+      "status": "skip"
+    },
+    {
+      "name": "Model/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Model/make",
+      "elapsed_seconds": 50.451,
+      "user_seconds": 0.012,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/make",
+      "elapsed_seconds": 693.71,
+      "user_seconds": 0.012,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/make_complex",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/make_complex",
+      "elapsed_seconds": 822.372,
+      "user_seconds": 0.013,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "Ntrie/ntrie",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Ntrie/ntrie",
+      "elapsed_seconds": 17.947,
+      "user_seconds": 0.012,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Permutation/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Permutation/make",
+      "elapsed_seconds": 17.612,
+      "user_seconds": 0.014,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Probability/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Probability/make",
+      "elapsed_seconds": 865.5889999999999,
+      "user_seconds": 0.011,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "QBF/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/QBF/make",
+      "elapsed_seconds": 17.573,
+      "user_seconds": 0.016,
+      "system_seconds": 0.006,
+      "status": "pass"
+    },
+    {
+      "name": "Quaternions/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Quaternions/make",
+      "elapsed_seconds": 564.637,
+      "user_seconds": 0.013,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "RichterHilbertAxiomGeometry/miz3/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/RichterHilbertAxiomGeometry/miz3/make",
+      "elapsed_seconds": 65.423,
+      "user_seconds": 0.011,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "RichterHilbertAxiomGeometry/HilbertAxiom_read",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/RichterHilbertAxiomGeometry/HilbertAxiom_read",
+      "elapsed_seconds": 55.698,
+      "user_seconds": 0.011,
+      "system_seconds": 0.013,
+      "status": "pass"
+    },
+    {
+      "name": "Rqe/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Rqe/make",
+      "elapsed_seconds": 63.277,
+      "user_seconds": 0.013,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Sieve/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Sieve/make",
+      "elapsed_seconds": 1141.555,
+      "user_seconds": 0.013,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Unity/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Unity/make",
+      "elapsed_seconds": 20.963,
+      "user_seconds": 0.012,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "WZ/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/WZ/make",
+      "elapsed_seconds": 988.486,
+      "user_seconds": 0.014,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/complex_field",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/complex_field",
+      "elapsed_seconds": 979.484,
+      "user_seconds": 0.011,
+      "system_seconds": 0.014,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/complex_ring",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/complex_ring",
+      "elapsed_seconds": 181.12,
+      "user_seconds": 0.013,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/cross",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/cross",
+      "elapsed_seconds": 284.645,
+      "user_seconds": 0.014,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/cvectors",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/cvectors",
+      "elapsed_seconds": 326.088,
+      "user_seconds": 0.013,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/flyspeck",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/flyspeck",
+      "elapsed_seconds": 751.509,
+      "user_seconds": 0.011,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/gamma",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/gamma",
+      "elapsed_seconds": 822.7090000000001,
+      "user_seconds": 0.012,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/geom",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/geom",
+      "elapsed_seconds": 735.156,
+      "user_seconds": 0.01,
+      "system_seconds": 0.013,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/homology",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/homology",
+      "elapsed_seconds": 257.235,
+      "user_seconds": 0.009,
+      "system_seconds": 0.014,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/infinite_galois",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/infinite_galois",
+      "elapsed_seconds": 404.563,
+      "user_seconds": 0.014,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/lpspaces",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/lpspaces",
+      "elapsed_seconds": 734.082,
+      "user_seconds": 0.013,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/msum",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/msum",
+      "elapsed_seconds": 81.064,
+      "user_seconds": 0.013,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/paracompact",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/paracompact",
+      "elapsed_seconds": 216.524,
+      "user_seconds": 0.01,
+      "system_seconds": 0.013,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/specialtopologies",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/specialtopologies",
+      "elapsed_seconds": 177.898,
+      "user_seconds": 0.01,
+      "system_seconds": 0.013,
+      "status": "pass"
+    },
+    {
+      "name": "Multivariate/tarski",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Multivariate/tarski",
+      "elapsed_seconds": 320.475,
+      "user_seconds": 0.013,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "RichterHilbertAxiomGeometry/Topology",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/RichterHilbertAxiomGeometry/Topology",
+      "elapsed_seconds": 107.7,
+      "user_seconds": 0.011,
+      "system_seconds": 0.013,
+      "status": "pass"
+    },
+    {
+      "name": "RichterHilbertAxiomGeometry/TarskiAxiomGeometry_read",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/RichterHilbertAxiomGeometry/TarskiAxiomGeometry_read",
+      "elapsed_seconds": 19.007,
+      "user_seconds": 0.01,
+      "system_seconds": 0.015,
+      "status": "pass"
+    },
+    {
+      "name": "Functionspaces/make",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Functionspaces/make",
+      "elapsed_seconds": 759.538,
+      "user_seconds": 0.012,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "Formal_ineqs/make-ineqs",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/Formal_ineqs/make-ineqs",
+      "elapsed_seconds": 831.061,
+      "user_seconds": 0.011,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "100/arithmetic_geometric_mean",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/arithmetic_geometric_mean",
+      "elapsed_seconds": 28.154,
+      "user_seconds": 0.011,
+      "system_seconds": 0.014,
+      "status": "pass"
+    },
+    {
+      "name": "100/arithmetic",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/arithmetic",
+      "elapsed_seconds": 16.935,
+      "user_seconds": 0.012,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/ballot",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/ballot",
+      "elapsed_seconds": 18.68,
+      "user_seconds": 0.013,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/bernoulli",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/bernoulli",
+      "elapsed_seconds": 32.894,
+      "user_seconds": 0.016,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "100/bertrand",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/bertrand",
+      "elapsed_seconds": 25.397,
+      "user_seconds": 0.017,
+      "system_seconds": 0.004,
+      "status": "pass"
+    },
+    {
+      "name": "100/birthday",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/birthday",
+      "elapsed_seconds": 17.582,
+      "user_seconds": 0.013,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "100/buffon",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/buffon",
+      "elapsed_seconds": 767.997,
+      "user_seconds": 0.013,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "100/cantor",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/cantor",
+      "elapsed_seconds": 16.983,
+      "user_seconds": 0.014,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/cayley_hamilton",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/cayley_hamilton",
+      "elapsed_seconds": 322.98,
+      "user_seconds": 0.01,
+      "system_seconds": 0.015,
+      "status": "pass"
+    },
+    {
+      "name": "100/ceva",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/ceva",
+      "elapsed_seconds": 359.061,
+      "user_seconds": 0.011,
+      "system_seconds": 0.013,
+      "status": "pass"
+    },
+    {
+      "name": "100/circle",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/circle",
+      "elapsed_seconds": 732.468,
+      "user_seconds": 0.015,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "100/chords",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/chords",
+      "elapsed_seconds": 344.93399999999997,
+      "user_seconds": 0.015,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "100/combinations",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/combinations",
+      "elapsed_seconds": 17.991,
+      "user_seconds": 0.014,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "100/constructible",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/constructible",
+      "elapsed_seconds": 711.082,
+      "user_seconds": 0.016,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/cosine",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/cosine",
+      "elapsed_seconds": 708.7139999999999,
+      "user_seconds": 0.011,
+      "system_seconds": 0.017,
+      "status": "pass"
+    },
+    {
+      "name": "100/cubedissection",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/cubedissection",
+      "elapsed_seconds": 782.634,
+      "user_seconds": 0.012,
+      "system_seconds": 0.014,
+      "status": "pass"
+    },
+    {
+      "name": "100/cubic",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/cubic",
+      "elapsed_seconds": 30.576,
+      "user_seconds": 0.014,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "100/derangements",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/derangements",
+      "elapsed_seconds": 35.354,
+      "user_seconds": 0.016,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/desargues",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/desargues",
+      "elapsed_seconds": 301.086,
+      "user_seconds": 0.015,
+      "system_seconds": 0.013,
+      "status": "pass"
+    },
+    {
+      "name": "100/descartes",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/descartes",
+      "elapsed_seconds": 756.932,
+      "user_seconds": 0.015,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "100/dirichlet",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/dirichlet",
+      "elapsed_seconds": 717.872,
+      "user_seconds": 0.013,
+      "system_seconds": 0.014,
+      "status": "pass"
+    },
+    {
+      "name": "100/div3",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/div3",
+      "elapsed_seconds": 26.05,
+      "user_seconds": 0.017,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "100/divharmonic",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/divharmonic",
+      "elapsed_seconds": 26.962,
+      "user_seconds": 0.012,
+      "system_seconds": 0.016,
+      "status": "pass"
+    },
+    {
+      "name": "100/e_is_transcendental",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/e_is_transcendental",
+      "elapsed_seconds": 52.37,
+      "user_seconds": 0.011,
+      "system_seconds": 0.014,
+      "status": "pass"
+    },
+    {
+      "name": "100/euler",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/euler",
+      "elapsed_seconds": 17.73,
+      "user_seconds": 0.015,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/feuerbach",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/feuerbach",
+      "elapsed_seconds": 332.076,
+      "user_seconds": 0.013,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/fourier",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/fourier",
+      "elapsed_seconds": 740.463,
+      "user_seconds": 0.015,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "100/four_squares",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/four_squares",
+      "elapsed_seconds": 29.068,
+      "user_seconds": 0.015,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "100/friendship",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/friendship",
+      "elapsed_seconds": 29.571,
+      "user_seconds": 0.015,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "100/fta",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/fta",
+      "elapsed_seconds": 22.226,
+      "user_seconds": 0.012,
+      "system_seconds": 0.014,
+      "status": "pass"
+    },
+    {
+      "name": "100/gcd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/gcd",
+      "elapsed_seconds": 21.98,
+      "user_seconds": 0.019,
+      "system_seconds": 0.004,
+      "status": "pass"
+    },
+    {
+      "name": "100/green",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/green",
+      "elapsed_seconds": 821.183,
+      "user_seconds": 0.016,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/heron",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/heron",
+      "elapsed_seconds": 685.206,
+      "user_seconds": 0.013,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/isoperimetric",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/isoperimetric",
+      "elapsed_seconds": 832.691,
+      "user_seconds": 0.014,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "100/inclusion_exclusion",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/inclusion_exclusion",
+      "elapsed_seconds": 17.811,
+      "user_seconds": 0.016,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "100/independence",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/independence",
+      "elapsed_seconds": 825.467,
+      "user_seconds": 0.015,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/isosceles",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/isosceles",
+      "elapsed_seconds": 736.855,
+      "user_seconds": 0.009,
+      "system_seconds": 0.017,
+      "status": "pass"
+    },
+    {
+      "name": "100/konigsberg",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/konigsberg",
+      "elapsed_seconds": 17.818,
+      "user_seconds": 0.013,
+      "system_seconds": 0.013,
+      "status": "pass"
+    },
+    {
+      "name": "100/lagrange",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/lagrange",
+      "elapsed_seconds": 23.904,
+      "user_seconds": 0.016,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "100/leibniz",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/leibniz",
+      "elapsed_seconds": 27.384,
+      "user_seconds": 0.018,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "100/lhopital",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/lhopital",
+      "elapsed_seconds": 21.903,
+      "user_seconds": 0.016,
+      "system_seconds": 0.012,
+      "status": "pass"
+    },
+    {
+      "name": "100/liouville",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/liouville",
+      "elapsed_seconds": 23.929,
+      "user_seconds": 0.012,
+      "system_seconds": 0.015,
+      "status": "pass"
+    },
+    {
+      "name": "100/minkowski",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/minkowski",
+      "elapsed_seconds": 684.971,
+      "user_seconds": 0.016,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/morley",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/morley",
+      "elapsed_seconds": 738.213,
+      "user_seconds": 0.015,
+      "system_seconds": 0.011,
+      "status": "pass"
+    },
+    {
+      "name": "100/pascal",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/pascal",
+      "elapsed_seconds": 579.524,
+      "user_seconds": 0.017,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "100/perfect",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/perfect",
+      "elapsed_seconds": 22.904,
+      "user_seconds": 0.017,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "100/pick",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/pick",
+      "elapsed_seconds": 776.357,
+      "user_seconds": 0.01,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "100/piseries",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/piseries",
+      "elapsed_seconds": 33.273,
+      "user_seconds": 0.012,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "100/platonic",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/platonic",
+      "elapsed_seconds": 942.381,
+      "user_seconds": 0.015,
+      "system_seconds": 0.004,
+      "status": "pass"
+    },
+    {
+      "name": "100/pnt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/pnt",
+      "elapsed_seconds": 832.272,
+      "user_seconds": 0.011,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "100/polyhedron",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/polyhedron",
+      "elapsed_seconds": 514.395,
+      "user_seconds": 0.013,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "100/primerecip",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/primerecip",
+      "elapsed_seconds": 23.106,
+      "user_seconds": 0.014,
+      "system_seconds": 0.006,
+      "status": "pass"
+    },
+    {
+      "name": "100/ptolemy",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/ptolemy",
+      "elapsed_seconds": 705.946,
+      "user_seconds": 0.009,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "100/pythagoras",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/pythagoras",
+      "elapsed_seconds": 80.117,
+      "user_seconds": 0.015,
+      "system_seconds": 0.004,
+      "status": "pass"
+    },
+    {
+      "name": "100/quartic",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/quartic",
+      "elapsed_seconds": 109.259,
+      "user_seconds": 0.011,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "100/ramsey",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/ramsey",
+      "elapsed_seconds": 17.42,
+      "user_seconds": 0.013,
+      "system_seconds": 0.007,
+      "status": "pass"
+    },
+    {
+      "name": "100/ratcountable",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/ratcountable",
+      "elapsed_seconds": 39.358,
+      "user_seconds": 0.013,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "100/realsuncountable",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/realsuncountable",
+      "elapsed_seconds": 43.786,
+      "user_seconds": 0.014,
+      "system_seconds": 0.005,
+      "status": "pass"
+    },
+    {
+      "name": "100/reciprocity",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/reciprocity",
+      "elapsed_seconds": 28.95,
+      "user_seconds": 0.013,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "100/stirling",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/stirling",
+      "elapsed_seconds": 27.812,
+      "user_seconds": 0.009,
+      "system_seconds": 0.01,
+      "status": "pass"
+    },
+    {
+      "name": "100/subsequence",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/subsequence",
+      "elapsed_seconds": 17.138,
+      "user_seconds": 0.016,
+      "system_seconds": 0.004,
+      "status": "pass"
+    },
+    {
+      "name": "100/thales",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/thales",
+      "elapsed_seconds": 319.262,
+      "user_seconds": 0.011,
+      "system_seconds": 0.009,
+      "status": "pass"
+    },
+    {
+      "name": "100/transcendence",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/transcendence",
+      "elapsed_seconds": 1125.245,
+      "user_seconds": 0.011,
+      "system_seconds": 0.008,
+      "status": "pass"
+    },
+    {
+      "name": "100/triangular",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/triangular",
+      "elapsed_seconds": 56.471,
+      "user_seconds": 0.014,
+      "system_seconds": 0.005,
+      "status": "pass"
+    },
+    {
+      "name": "100/two_squares",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/two_squares",
+      "elapsed_seconds": 23.205,
+      "user_seconds": 0.013,
+      "system_seconds": 0.006,
+      "status": "pass"
+    },
+    {
+      "name": "100/unsolvability",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/unsolvability",
+      "elapsed_seconds": 990.153,
+      "user_seconds": 0.015,
+      "system_seconds": 0.004,
+      "status": "pass"
+    },
+    {
+      "name": "100/wilson",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-11-29-19.44.1795981475/holtest-logs/100/wilson",
+      "elapsed_seconds": 26.572,
+      "user_seconds": 0.011,
+      "system_seconds": 0.008,
+      "status": "pass"
+    }
+  ]
+}
