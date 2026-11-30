@@ -87,6 +87,7 @@ function compareReport(label, baselineReport, candidateReport) {
         baseline,
         candidate,
         comparable: false,
+        failing: candidate?.status === "fail",
         reason: `${baseline?.status || "absent"} → ${candidate?.status || "absent"}`,
       };
     }
@@ -130,6 +131,7 @@ function compareReport(label, baselineReport, candidateReport) {
   }
   return {
     label,
+    failing: rows.filter((row) => row.failing).length,
     baselineCommit: benchmarkCommit(baselineReport),
     candidateCommit: benchmarkCommit(candidateReport),
     rows,
@@ -316,6 +318,13 @@ function makeComparisonRow(row) {
     tr.append(makeElement("td", `numeric ${className}`, formatSignedPercent(row.improvement)));
     tr.append(makeElement("td", `numeric ${className}`, formatRatio(row.ratio)));
     tr.append(makeElement("td", className, rowVerdict(row)));
+  } else if (row.failing) {
+    tr.className = "failing-test";
+    tr.append(makeElement("td", "numeric", "—"));
+    tr.append(makeElement("td", "numeric", "—"));
+    const result = makeElement("td", "");
+    result.append(makeElement("span", "status-pill status-fail", row.reason));
+    tr.append(result);
   } else {
     tr.className = "not-comparable";
     tr.append(makeElement("td", "numeric", "—"));
@@ -337,6 +346,8 @@ function sortValue(row, key) {
 
 function sortedRows(rows, sort) {
   return [...rows].sort((left, right) => {
+    // Tests that fail in the comparison run always come first.
+    if (Boolean(left.failing) !== Boolean(right.failing)) return left.failing ? -1 : 1;
     const leftValue = sortValue(left, sort.key);
     const rightValue = sortValue(right, sort.key);
     const leftMissing = leftValue === null || leftValue === undefined;
@@ -423,6 +434,7 @@ function renderBenchmarks() {
 
     const details = makeElement("details", "comparison-suite");
     details.open = Boolean(query) || slowerOnly || state.openSuites.has(comparison.label);
+    if (comparison.failing) details.classList.add("has-failures");
     details.addEventListener("toggle", () => {
       if (query || slowerOnly) return;
       if (details.open) state.openSuites.add(comparison.label);
@@ -434,6 +446,13 @@ function renderBenchmarks() {
       makeElement("strong", "", comparison.label),
       makeElement("span", "", `${comparison.comparable.length} comparable tests`),
     );
+    if (comparison.failing) {
+      summaryMain.append(makeElement(
+        "span",
+        "status-pill status-fail",
+        `${comparison.failing} failing`,
+      ));
+    }
     if (
       comparison.baselineCommit
       && comparison.candidateCommit
@@ -504,6 +523,10 @@ function renderBenchmarks() {
 
 function renderComparison() {
   state.comparisons = buildComparisons(state.baseline, state.candidate);
+  // Expand suites with failing tests so the failures are visible right away.
+  for (const comparison of state.comparisons) {
+    if (comparison.failing) state.openSuites.add(comparison.label);
+  }
   elements.empty.hidden = true;
   elements.comparison.hidden = false;
   renderHeading();
