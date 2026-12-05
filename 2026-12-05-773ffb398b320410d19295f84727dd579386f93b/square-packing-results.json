@@ -1,0 +1,65 @@
+{
+  "square_packing_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-05-12.35.1796474151/SquarePacking",
+  "square_packing_commit": "5507e1c4915593ad19f65afc483e48d3a054db5e",
+  "hol_light_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-05-12.35.1796474151/hol-light",
+  "hol_light_commit": "773ffb398b320410d19295f84727dd579386f93b",
+  "log_file": "/home/ubuntu/holbench-runs/holbench-2026-12-05-12.35.1796474151/logs/square-packing-run.log",
+  "machine": {
+    "architecture": "aarch64",
+    "cpu_brand": "Neoverse-V3",
+    "num_cores": 192,
+    "memory_total_bytes": 404872937472,
+    "memory_total_gib": 377.07
+  },
+  "total": 3,
+  "counts": {
+    "pass": 3,
+    "fail": 0,
+    "skip": 0,
+    "missing": 0
+  },
+  "total_elapsed_seconds": 4457.0,
+  "start_unixtime": 1796501876.0,
+  "end_unixtime": 1796506333.0,
+  "tests": [
+    {
+      "name": "SquarePacking/n5/make.ml",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-05-12.35.1796474151/SquarePacking/n5/make.log",
+      "status": "pass",
+      "elapsed_seconds": 180.0,
+      "start_unixtime": 1796501876.0,
+      "end_unixtime": 1796502056.0,
+      "theorems": [
+        "SQUARE_PACKING_SIDE_5",
+        "PACKS_5"
+      ],
+      "problems": []
+    },
+    {
+      "name": "SquarePacking/n10/make.ml",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-05-12.35.1796474151/SquarePacking/n10/make.log",
+      "status": "pass",
+      "elapsed_seconds": 564.0,
+      "start_unixtime": 1796502056.0,
+      "end_unixtime": 1796502620.0,
+      "theorems": [
+        "SQUARE_PACKING_SIDE_10",
+        "PACKS_10"
+      ],
+      "problems": []
+    },
+    {
+      "name": "SquarePacking/n12/make.ml",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-05-12.35.1796474151/SquarePacking/n12/make.log",
+      "status": "pass",
+      "elapsed_seconds": 3713.0,
+      "start_unixtime": 1796502620.0,
+      "end_unixtime": 1796506333.0,
+      "theorems": [
+        "SQUARE_PACKING_SIDE_12",
+        "PACKS_12"
+      ],
+      "problems": []
+    }
+  ]
+}

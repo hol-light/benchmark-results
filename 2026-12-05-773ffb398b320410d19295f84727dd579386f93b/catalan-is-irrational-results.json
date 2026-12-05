@@ -1,0 +1,41 @@
+{
+  "catalan_is_irrational_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-05-12.35.1796474151/catalan-is-irrational",
+  "catalan_is_irrational_commit": "62ffc02478d72cacc262c57ec387111ccfef316a",
+  "hol_light_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-05-12.35.1796474151/hol-light",
+  "hol_light_commit": "773ffb398b320410d19295f84727dd579386f93b",
+  "log_file": "/home/ubuntu/holbench-runs/holbench-2026-12-05-12.35.1796474151/logs/catalan-is-irrational-run.log",
+  "machine": {
+    "architecture": "aarch64",
+    "cpu_brand": "Neoverse-V3",
+    "num_cores": 192,
+    "memory_total_bytes": 404872937472,
+    "memory_total_gib": 377.07
+  },
+  "total": 1,
+  "counts": {
+    "pass": 1,
+    "fail": 0,
+    "skip": 0,
+    "missing": 0
+  },
+  "total_elapsed_seconds": 1845.0,
+  "start_unixtime": 1796489485.0,
+  "end_unixtime": 1796491330.0,
+  "tests": [
+    {
+      "name": "catalan-is-irrational/make.ml",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-05-12.35.1796474151/logs/catalan-is-irrational-run.log",
+      "status": "pass",
+      "elapsed_seconds": 1831.0,
+      "start_unixtime": 1796489499.0,
+      "end_unixtime": 1796491330.0,
+      "theorems": [
+        "CATALAN_CONSTANT_IRRATIONAL_HEADLINE",
+        "CATALAN_CONSTANT_IRRATIONAL",
+        "CATALAN_IRRATIONAL"
+      ],
+      "axioms_count": 3,
+      "problems": []
+    }
+  ]
+}
