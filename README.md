@@ -34,7 +34,8 @@ as separate reports. A current run looks like this:
 ├── catalan-is-irrational-results.json
 ├── poincare-results.json
 ├── lightcake-results.json
-└── 4ct-results.json
+├── 4ct-results.json
+└── square-packing-results.json
 ```
 
 A manifest may also have a `notes` list of strings, shown under the run

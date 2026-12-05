@@ -56,6 +56,11 @@ const BENCHMARK_REGISTRY = {
       commitField: "lightcake_commit",
       repository: "https://github.com/hol-light-family/LightCake",
     },
+    {
+      name: "SquarePacking",
+      commitField: "square_packing_commit",
+      repository: "https://github.com/hol-light-family/SquarePacking",
+    },
   ],
 
   // The scripts that produced a run; its commit comes from the manifest.
@@ -144,6 +149,16 @@ const BENCHMARK_REGISTRY = {
         "The benchmark loads <code>check.ml</code> in one HOL Light session. It loads <code>make.ml</code>, which loads HOL Light's <code>Library/words.ml</code>, <code>Library/rstc.ml</code>, and <code>Library/iter.ml</code>, then every file of the port, and then checks the headline theorems. The session is single-core.",
       ],
       passCriteria: "The session must print <code>CHECK_OK</code> with no <code>NOT LOADED</code> lines. <code>compilerProof_compile_correct</code> and <code>compile_correct_safe_for_space</code> must have no hypotheses and conclusions alpha-equivalent to the statements in <code>compile_correct_statement.ml</code>, and <code>ag32_compile_correct</code> likewise for <code>ag32_compile_correct_statement.ml</code>. The session must use only HOL Light's three standard axioms. The statement files are part of the port, so the benchmark trusts them.",
+    },
+    {
+      id: "square-packing",
+      title: "Square packing s(n) (SquarePacking)",
+      reports: ["Square packing s(n) (SquarePacking)"],
+      description: [
+        '<a href="https://github.com/hol-light-family/SquarePacking">SquarePacking</a> formalizes solved cases of the <a href="https://squaremath.org/">Squares Project</a>: <em>s(n)</em>, the side of the smallest square that contains <em>n</em> non-overlapping unit squares. Unit squares may be rotated, reflected, and translated, and their boundaries may touch. Each case proves <code>SQUARE_PACKING_SIDE_&lt;N&gt;</code>, <code>|- square_packing_side N = v</code>, and the stronger <code>PACKS_&lt;N&gt;</code>, <code>|- !t. packs N t &lt;=&gt; v &lt;= t</code>, which also says that the bound is attained.',
+        "The benchmark builds three cases, one test each, in a fresh HOL Light session per case: n = 5 (s = 2 + √2/2), n = 10 (s = 3 + √2/2), and n = 12 (s = 4). The n10 and n12 proofs run their proof steps on OCaml 5 domains, and their untrusted NumPy/SciPy search oracles are checked by the kernel. The builds use every core, so this benchmark runs on its own after the others; n12 needs about 30 GB of memory.",
+      ],
+      passCriteria: "The case's <code>shared/build.sh n&lt;N&gt;/make.ml</code> must exit with status 0 and print <code>BUILD OK</code>, and its output must have the line <code>n=&lt;N&gt; STATEMENT CHECKED: |- square_packing_side &lt;N&gt; = &lt;value&gt;</code> with the expected value. <code>n&lt;N&gt;/statement.ml</code> prints that line only after checking that <code>SQUARE_PACKING_SIDE_&lt;N&gt;</code> and <code>PACKS_&lt;N&gt;</code> have no hypotheses and conclusions alpha-equivalent to the expected statements, which use only HOL Light's own notions, and that the session uses only HOL Light's three standard axioms. <code>build.sh</code> also fails the case if the session log has an error line. The generic failure-marker scan is not applied, because the n12 log reports the exceptions of parallel proof steps that were retried alone.",
     },
   ],
 };
