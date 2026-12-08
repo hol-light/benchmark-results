@@ -1,6 +1,15 @@
 {
   "runs": [
     {
+      "id": "2026-12-07-a4e3638841f84c246c7fd58f092f1f2734a0514d",
+      "date": "2026-12-07",
+      "hol_light_label": "HOL Light",
+      "hol_light_commit": "a4e3638841f84c246c7fd58f092f1f2734a0514d",
+      "ocaml_version": "5.5.2",
+      "benchmark_scripts_commit": "e72934d4de960772c68f4517a2ce910c8a7dbff0",
+      "manifest": "2026-12-07-a4e3638841f84c246c7fd58f092f1f2734a0514d/manifest.json"
+    },
+    {
       "id": "2026-12-06-fdba7572c238b2dbfab3e5c8f863e5bdc49a2469",
       "date": "2026-12-06",
       "hol_light_label": "HOL Light (jargh)",
