@@ -47,6 +47,11 @@ const BENCHMARK_REGISTRY = {
       repository: "https://github.com/hol-light-family/catalan-is-irrational",
     },
     {
+      name: "Horned_Sphere",
+      commitField: "horned_sphere_commit",
+      repository: "https://github.com/hol-light-family/Horned_Sphere",
+    },
+    {
       name: "Poincare",
       commitField: "poincare_commit",
       repository: "https://github.com/hol-light-family/Poincare",
@@ -129,6 +134,16 @@ const BENCHMARK_REGISTRY = {
         "The benchmark loads <code>make.ml</code>, which loads HOL Light's <code>100/pnt.ml</code> and <code>Library/ring_det.ml</code> and then the development. Most of the development's own time goes to the exact rational arithmetic of its real-place certificate.",
       ],
       passCriteria: "The session must reach its completion marker; <code>CATALAN_CONSTANT_IRRATIONAL_HEADLINE</code>, <code>CATALAN_CONSTANT_IRRATIONAL</code>, and <code>CATALAN_IRRATIONAL</code> must have no hypotheses and exactly the expected conclusions; and the session must use only HOL Light's three standard axioms. The headline statement is written in the benchmark script using only HOL Light's own notions, so it is checked without trusting the development's definitions.",
+    },
+    {
+      id: "horned-sphere",
+      title: "Alexander's horned sphere (Horned_Sphere)",
+      reports: ["Alexander's horned sphere (Horned_Sphere)"],
+      description: [
+        '<a href="https://github.com/hol-light-family/Horned_Sphere">Horned_Sphere</a> formalizes Alexander\'s horned sphere: an explicit subset of R<sup>3</sup> that is homeomorphic to the 2-sphere, whose unbounded complementary component is not simply connected, so that no homeomorphism of R<sup>3</sup> onto itself maps it onto the round sphere. It follows the blueprint <em>Alexander\'s horned sphere: a blueprint for a formalization in HOL Light</em> (2026).',
+        "The benchmark loads <code>check.ml</code>, which loads <code>make.ml</code> (HOL Light's <code>Multivariate/moretop.ml</code> and then the five files of <code>src/</code>) and prints the main theorems. About 20 of the roughly 26 minutes of single-core time go to HOL Light's <code>Multivariate</code> library.",
+      ],
+      passCriteria: "The session must reach its completion marker; <code>THEOREM_5_12</code>, <code>THEOREM_2_6</code>, <code>THEOREM_3_10</code>, <code>THEOREM_3_11</code>, <code>THEOREM_3_12</code>, <code>THEOREM_4_3</code>, and <code>THEOREM_5_11</code> must have no hypotheses and conclusions that <code>check.ml</code> reports as equal to the statements written in it; and the session must use only HOL Light's three standard axioms.",
     },
     {
       id: "poincare",

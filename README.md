@@ -32,6 +32,7 @@ as separate reports. A current run looks like this:
 ├── flyspeck-results.json
 ├── navier-stokes-results.json
 ├── catalan-is-irrational-results.json
+├── horned-sphere-results.json
 ├── poincare-results.json
 ├── lightcake-results.json
 ├── 4ct-results.json
