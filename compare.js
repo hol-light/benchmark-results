@@ -111,6 +111,10 @@ function compareReport(label, baselineReport, candidateReport) {
   });
   const comparable = rows.filter((row) => row.comparable);
   const counted = comparable.filter((row) => row.counted);
+  // Peak memory of the whole report in each run; a ratio above 1 means the
+  // comparison run used less.
+  const baselineMemory = peakMemory(baselineReport?.data);
+  const candidateMemory = peakMemory(candidateReport?.data);
   const ratio = geometricMean(counted.map((row) => row.ratio));
   const faster = counted.filter((row) => row.improvement > 0.05).length;
   const slower = counted.filter((row) => row.improvement < -0.05).length;
@@ -132,6 +136,11 @@ function compareReport(label, baselineReport, candidateReport) {
   return {
     label,
     failing: rows.filter((row) => row.failing).length,
+    baselineMemory,
+    candidateMemory,
+    memoryRatio: baselineMemory !== null && candidateMemory !== null
+      ? baselineMemory / candidateMemory
+      : null,
     baselineCommit: benchmarkCommit(baselineReport),
     candidateCommit: benchmarkCommit(candidateReport),
     rows,
@@ -281,29 +290,50 @@ function renderOverall() {
   const candidateTotal = comparable.reduce((sum, row) => sum + row.candidateSeconds, 0);
   const aggregateRatio = candidateTotal > 0 ? baselineTotal / candidateTotal : null;
 
+  // Peak memory is compared per report, over the reports that recorded it in
+  // both runs.
+  const withMemory = state.comparisons.filter((comparison) => comparison.memoryRatio !== null);
+  const memoryRatio = geometricMean(withMemory.map((comparison) => comparison.memoryRatio));
+  const baselineMemory = withMemory.reduce((sum, comparison) => sum + comparison.baselineMemory, 0);
+  const candidateMemory = withMemory.reduce((sum, comparison) => sum + comparison.candidateMemory, 0);
+  const aggregateMemoryRatio = candidateMemory > 0 ? baselineMemory / candidateMemory : null;
+  const memoryClass = (value) => (value === null ? "" : performanceClass(improvementFromRatio(value)));
+
   elements.overall.append(
-    metricCard(
-      "Average improvement",
-      improvement === null ? "—" : formatSignedPercent(improvement),
-      `Geometric mean over ${counted.length.toLocaleString()} tests that changed by more than ${TIME_NOISE_SECONDS} s`,
-      improvement === null ? "" : performanceClass(improvement),
-    ),
-    metricCard(
-      "Geometric mean speed ratio",
-      ratio === null ? "—" : formatRatio(ratio),
-      "Above 1.0× means the comparison is faster",
-      improvement === null ? "" : performanceClass(improvement),
-    ),
     metricCard(
       "Comparable tests",
       comparable.length.toLocaleString(),
       `${faster} faster · ${slower} slower · ${comparable.length - faster - slower} unchanged`,
     ),
     metricCard(
+      "Geometric mean speed ratio",
+      ratio === null ? "—" : formatRatio(ratio),
+      ratio === null
+        ? `No test changed by more than ${TIME_NOISE_SECONDS} s`
+        : `${formatSignedPercent(improvement)} over ${counted.length.toLocaleString()} tests that changed by more than ${TIME_NOISE_SECONDS} s. Above 1.0× means the comparison is faster`,
+      improvement === null ? "" : performanceClass(improvement),
+    ),
+    metricCard(
+      "Geometric mean max. memory ratio",
+      memoryRatio === null ? "—" : formatRatio(memoryRatio),
+      memoryRatio === null
+        ? "Peak memory was not recorded in both runs"
+        : `Over ${withMemory.length} reports. Above 1.0× means the comparison uses less memory`,
+      memoryClass(memoryRatio),
+    ),
+    metricCard(
       "Aggregate time ratio",
       aggregateRatio === null ? "—" : formatRatio(aggregateRatio),
       `${formatDuration(baselineTotal)} → ${formatDuration(candidateTotal)}`,
       aggregateRatio === null ? "" : performanceClass(improvementFromRatio(aggregateRatio)),
+    ),
+    metricCard(
+      "Aggregate max. memory ratio",
+      aggregateMemoryRatio === null ? "—" : formatRatio(aggregateMemoryRatio),
+      aggregateMemoryRatio === null
+        ? "Peak memory was not recorded in both runs"
+        : `${formatPeakMemory(baselineMemory)} → ${formatPeakMemory(candidateMemory)}, summed over the reports' peaks`,
+      memoryClass(aggregateMemoryRatio),
     ),
   );
 }
@@ -470,12 +500,22 @@ function renderBenchmarks() {
       "span",
       `comparison-summary-metric ${comparison.improvement === null ? "" : performanceClass(comparison.improvement)}`,
       comparison.improvement !== null
-        ? `${formatSignedPercent(comparison.improvement)} average · ${formatRatio(comparison.ratio)}`
+        ? `${formatSignedPercent(comparison.improvement)} · ${formatRatio(comparison.ratio)}`
         : comparison.comparable.length
           ? `No change beyond ${TIME_NOISE_SECONDS} s`
           : "No comparable timing",
     );
-    summary.append(summaryMain, summaryMetric);
+    const memoryMetric = makeElement(
+      "span",
+      `comparison-summary-metric ${comparison.memoryRatio === null ? "" : performanceClass(improvementFromRatio(comparison.memoryRatio))}`,
+      comparison.memoryRatio === null
+        ? "Max. memory —"
+        : `Max. memory ${formatPeakMemory(comparison.baselineMemory)} → ${formatPeakMemory(comparison.candidateMemory)} · ${formatRatio(comparison.memoryRatio)}`,
+    );
+    if (comparison.memoryRatio === null) memoryMetric.title = "Peak memory was not recorded in both runs";
+    const summaryMetrics = makeElement("span", "comparison-summary-metrics");
+    summaryMetrics.append(summaryMetric, memoryMetric);
+    summary.append(summaryMain, summaryMetrics);
     details.append(summary);
 
     const stats = makeElement("div", "comparison-suite-stats");

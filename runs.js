@@ -230,7 +230,11 @@ function renderSummary() {
       if (count) counts.append(statusPill(status, count));
     }
     totals.tests += Number(data.total ?? data.tests.length);
-    card.append(counts, makeElement("p", "card-time", `Σ test time ${formatDuration(data.total_elapsed_seconds)}`));
+    card.append(
+      counts,
+      makeElement("p", "card-time", `Σ test time ${formatDuration(data.total_elapsed_seconds)}`),
+      makeElement("p", "card-time", `Max. memory ${formatPeakMemory(peakMemory(data))}`),
+    );
     elements.summaryCards.append(card);
   }
 

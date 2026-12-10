@@ -137,6 +137,22 @@ function reportSpeedChange(baselineData, candidateData) {
   };
 }
 
+function formatPeakMemory(bytes) {
+  const value = Number(bytes);
+  if (bytes === null || bytes === undefined || !Number.isFinite(value) || value < 0) return "—";
+  const gib = value / 1024 ** 3;
+  if (gib >= 1) return `${gib.toFixed(gib >= 100 ? 0 : 1)} GiB`;
+  return `${Math.round(value / 1024 ** 2)} MiB`;
+}
+
+// Peak memory of a report, in bytes, or null when the run did not record it.
+function peakMemory(data) {
+  const value = data?.peak_memory_bytes;
+  return value === null || value === undefined || !Number.isFinite(Number(value)) || Number(value) <= 0
+    ? null
+    : Number(value);
+}
+
 function formatRatio(ratio) {
   return Number.isFinite(ratio) ? `${ratio.toFixed(3)}×` : "—";
 }

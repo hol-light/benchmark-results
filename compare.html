@@ -62,7 +62,7 @@
 
       <section class="method-note" aria-labelledby="method-title">
         <h2 id="method-title">Calculation</h2>
-        <p>Speed ratio is <code>baseline time / comparison time</code>. Values above 1.0× are faster. Average improvement uses the geometric mean of per-test speed ratios, which gives equal weight to proportional changes in fast and slow tests. Only tests that passed and have positive elapsed times in both runs are compared. A test whose time changed by 3 seconds or less counts as unchanged and is left out of the averages and the faster/slower counts; the aggregate time ratio still includes it.</p>
+        <p>Speed ratio is <code>baseline time / comparison time</code>. Values above 1.0× are faster. The geometric mean speed ratio uses the per-test speed ratios, which gives equal weight to proportional changes in fast and slow tests. Only tests that passed and have positive elapsed times in both runs are compared. A test whose time changed by 3 seconds or less counts as unchanged and is left out of the averages and the faster/slower counts; the aggregate time ratio still includes it. Max. memory is the peak memory of a whole benchmark in a run, and its ratio is <code>baseline memory / comparison memory</code>, so a value above 1.0× means the comparison uses less. The geometric mean max. memory ratio takes the benchmarks' ratios, and the aggregate ratio divides the sums of their peaks. Benchmarks without a recorded peak in both runs are left out.</p>
       </section>
     </section>
 

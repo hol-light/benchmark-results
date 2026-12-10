@@ -341,7 +341,7 @@ footer {
   font-size: 12px;
 }
 .commit-difference { color: #6d5007; font: 12px var(--mono); }
-.comparison-overall { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 32px; }
+.comparison-overall { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-bottom: 32px; }
 .metric-card { display: grid; gap: 3px; padding: 11px 12px; border: 1px solid var(--border); border-radius: 4px; }
 .metric-label, .metric-detail { color: var(--muted); font-size: 11px; }
 .metric-value { font-size: 20px; font-variant-numeric: tabular-nums; }
@@ -363,7 +363,8 @@ footer {
 }
 .comparison-summary-main { display: flex; align-items: baseline; gap: 9px; }
 .comparison-summary-main span { color: var(--muted); }
-.comparison-summary-metric { margin-left: auto; font-weight: 650; font-variant-numeric: tabular-nums; }
+.comparison-summary-metrics { display: flex; align-items: baseline; gap: 18px; margin-left: auto; white-space: nowrap; }
+.comparison-summary-metric { font-weight: 650; font-variant-numeric: tabular-nums; }
 .comparison-suite-stats { display: flex; flex-wrap: wrap; gap: 18px; padding: 8px 12px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12px; }
 .comparison-table-wrap { border-width: 1px 0 0; border-radius: 0; }
 .comparison-table .not-comparable { color: var(--muted); background: #fafafa; }
@@ -446,5 +447,5 @@ footer {
   .comparison-arrow { transform: rotate(90deg); }
   .comparison-overall { grid-template-columns: 1fr; }
   .comparison-suite > summary { align-items: flex-start; flex-direction: column; }
-  .comparison-summary-metric { margin-left: 0; }
+  .comparison-summary-metrics { margin-left: 0; flex-wrap: wrap; white-space: normal; }
 }
