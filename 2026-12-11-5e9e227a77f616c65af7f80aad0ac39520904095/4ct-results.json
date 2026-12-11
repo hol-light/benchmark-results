@@ -1,0 +1,39 @@
+{
+  "hol_light_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-11-01.30.1796952627/hol-light",
+  "hol_light_commit": "5e9e227a77f616c65af7f80aad0ac39520904095",
+  "log_file": "/home/ubuntu/holbench-runs/holbench-2026-12-11-01.30.1796952627/logs/4ct-run.log",
+  "machine": {
+    "architecture": "aarch64",
+    "cpu_brand": "Neoverse-V3",
+    "num_cores": 192,
+    "memory_total_bytes": 404872867840,
+    "memory_total_gib": 377.07
+  },
+  "total": 1,
+  "counts": {
+    "pass": 1,
+    "fail": 0,
+    "skip": 0,
+    "missing": 0
+  },
+  "total_elapsed_seconds": 2461.0,
+  "peak_memory_bytes": 58611658752,
+  "peak_memory_gib": 54.59,
+  "peak_memory_method": "cgroup",
+  "tests": [
+    {
+      "name": "4CT/four_color",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-11-01.30.1796952627/logs/4ct-run.log",
+      "status": "pass",
+      "elapsed_seconds": 2461.0,
+      "start_unixtime": 1796965605.0,
+      "end_unixtime": 1796968066.0,
+      "domains": 128,
+      "theorems": [
+        "FOUR_COLOR",
+        "FOUR_COLOR_PLANAR_GRAPH",
+        "FOUR_COLOR_MAP"
+      ]
+    }
+  ]
+}
