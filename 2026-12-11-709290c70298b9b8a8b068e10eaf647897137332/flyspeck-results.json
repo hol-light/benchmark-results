@@ -1,0 +1,35 @@
+{
+  "flyspeck_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-11-09.25.1796981131/Flyspeck",
+  "flyspeck_commit": "5915ddc0eeaa3f29470c8d5b594798e4b6aea29a",
+  "hol_light_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-11-09.25.1796981131/hol-light",
+  "hol_light_commit": "709290c70298b9b8a8b068e10eaf647897137332",
+  "log_file": "/home/ubuntu/holbench-runs/holbench-2026-12-11-09.25.1796981131/logs/flyspeck-run.log",
+  "machine": {
+    "architecture": "aarch64",
+    "cpu_brand": "Neoverse-V3",
+    "num_cores": 192,
+    "memory_total_bytes": 404872867840,
+    "memory_total_gib": 377.07
+  },
+  "total": 1,
+  "counts": {
+    "pass": 1,
+    "fail": 0,
+    "skip": 0,
+    "missing": 0
+  },
+  "total_elapsed_seconds": 12544.0,
+  "peak_memory_bytes": 5200371712,
+  "peak_memory_gib": 4.84,
+  "peak_memory_method": "cgroup",
+  "tests": [
+    {
+      "name": "Flyspeck/Build.build_sequence_full",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-11-09.25.1796981131/logs/flyspeck-run.log",
+      "status": "pass",
+      "elapsed_seconds": 12544.0,
+      "start_unixtime": 1796981283.0,
+      "end_unixtime": 1796993827.0
+    }
+  ]
+}

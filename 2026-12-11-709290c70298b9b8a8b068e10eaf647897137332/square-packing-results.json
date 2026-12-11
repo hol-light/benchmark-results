@@ -1,0 +1,68 @@
+{
+  "square_packing_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-11-09.25.1796981131/SquarePacking",
+  "square_packing_commit": "d5187e7313a03f7b267151eacd7a338bfdd9e533",
+  "hol_light_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-11-09.25.1796981131/hol-light",
+  "hol_light_commit": "709290c70298b9b8a8b068e10eaf647897137332",
+  "log_file": "/home/ubuntu/holbench-runs/holbench-2026-12-11-09.25.1796981131/logs/square-packing-run.log",
+  "machine": {
+    "architecture": "aarch64",
+    "cpu_brand": "Neoverse-V3",
+    "num_cores": 192,
+    "memory_total_bytes": 404872867840,
+    "memory_total_gib": 377.07
+  },
+  "total": 3,
+  "counts": {
+    "pass": 3,
+    "fail": 0,
+    "skip": 0,
+    "missing": 0
+  },
+  "total_elapsed_seconds": 4442.0,
+  "peak_memory_bytes": 57106165760,
+  "peak_memory_gib": 53.18,
+  "peak_memory_method": "cgroup",
+  "start_unixtime": 1796999492.0,
+  "end_unixtime": 1797003934.0,
+  "tests": [
+    {
+      "name": "SquarePacking/n5/make.ml",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-11-09.25.1796981131/SquarePacking/n5/make.log",
+      "status": "pass",
+      "elapsed_seconds": 179.0,
+      "start_unixtime": 1796999492.0,
+      "end_unixtime": 1796999671.0,
+      "theorems": [
+        "SQUARE_PACKING_SIDE_5",
+        "PACKS_5"
+      ],
+      "problems": []
+    },
+    {
+      "name": "SquarePacking/n10/make.ml",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-11-09.25.1796981131/SquarePacking/n10/make.log",
+      "status": "pass",
+      "elapsed_seconds": 562.0,
+      "start_unixtime": 1796999671.0,
+      "end_unixtime": 1797000233.0,
+      "theorems": [
+        "SQUARE_PACKING_SIDE_10",
+        "PACKS_10"
+      ],
+      "problems": []
+    },
+    {
+      "name": "SquarePacking/n12/make.ml",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-11-09.25.1796981131/SquarePacking/n12/make.log",
+      "status": "pass",
+      "elapsed_seconds": 3701.0,
+      "start_unixtime": 1797000233.0,
+      "end_unixtime": 1797003934.0,
+      "theorems": [
+        "SQUARE_PACKING_SIDE_12",
+        "PACKS_12"
+      ],
+      "problems": []
+    }
+  ]
+}
