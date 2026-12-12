@@ -1,7 +1,8 @@
 "use strict";
 
 // Per-benchmark view: the latest official HOL Light runs of every report,
-// newest first. Fork runs ("HOL Light (<owner>)") are left out.
+// newest first. Fork runs ("HOL Light (<owner>)") and runs marked
+// on_main_branch: false (commits not on the default branch) are left out.
 
 const HISTORY_LENGTH = 8;
 // Load at most this many of the newest runs. A report that appears in fewer
@@ -292,7 +293,7 @@ function render() {
 
 async function initialize() {
   try {
-    state.runs = (await fetchRuns()).filter((run) => !runOwner(run));
+    state.runs = (await fetchRuns()).filter((run) => !runOwner(run) && run.on_main_branch !== false);
   } catch (error) {
     elements.history.replaceChildren();
     showNotice(`Could not load runs.json: ${error.message}`, true);

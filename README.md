@@ -19,6 +19,12 @@ A run directory contains the unmodified result JSON files and a
 maps source names to their repository URLs so commit links work for forks.
 `runs.json` is the root index used by the webpage.
 
+A run of a HOL Light commit that is not on the default branch of its repository
+(for example a feature branch) is marked `"on_main_branch": false` in both its
+manifest and its `runs.json` entry, which `run-all.sh` writes. The per-benchmark
+page leaves such runs out; the other pages still list them. A run without the
+field is treated as on the main branch.
+
 A run contains one result file per report listed in its manifest. Benchmarks
 added later are simply absent from older runs; s2n-bignum records ARM and x86
 as separate reports. A current run looks like this:
