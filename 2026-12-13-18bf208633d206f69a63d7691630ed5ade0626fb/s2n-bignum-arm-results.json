@@ -20,9 +20,6 @@
     "missing": 0
   },
   "total_elapsed_seconds": 69548.97,
-  "peak_memory_bytes": 4126924800,
-  "peak_memory_gib": 3.84,
-  "peak_memory_method": "max-rss",
   "tests": [
     {
       "name": "curve25519/curve25519_ladderstep",

@@ -19,9 +19,6 @@
     "missing": 0
   },
   "total_elapsed_seconds": 4966.0,
-  "peak_memory_bytes": 3224936448,
-  "peak_memory_gib": 3.0,
-  "peak_memory_method": "max-rss",
   "start_unixtime": 1797182085.0,
   "end_unixtime": 1797187051.0,
   "tests": [

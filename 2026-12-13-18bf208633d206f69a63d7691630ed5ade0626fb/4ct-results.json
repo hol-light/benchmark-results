@@ -17,9 +17,6 @@
     "missing": 0
   },
   "total_elapsed_seconds": 2452.0,
-  "peak_memory_bytes": 24248320,
-  "peak_memory_gib": 0.02,
-  "peak_memory_method": "max-rss",
   "tests": [
     {
       "name": "4CT/four_color",

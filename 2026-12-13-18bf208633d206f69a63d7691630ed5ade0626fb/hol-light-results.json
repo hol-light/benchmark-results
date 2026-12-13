@@ -17,9 +17,6 @@
     "missing": 0
   },
   "total_elapsed_seconds": 43990.04,
-  "peak_memory_bytes": 27664384,
-  "peak_memory_gib": 0.03,
-  "peak_memory_method": "max-rss",
   "tests": [
     {
       "name": "Library/agm",
