@@ -18,7 +18,8 @@
     "Poincare": "https://github.com/hol-light-family/Poincare",
     "LightCake": "https://github.com/hol-light-family/LightCake",
     "SquarePacking": "https://github.com/hol-light-family/SquarePacking",
-    "benchmark-scripts": "https://github.com/hol-light-family/benchmark-scripts"
+    "benchmark-scripts": "https://github.com/hol-light-family/benchmark-scripts",
+    "Fermat": "https://github.com/hol-light-family/Fermat"
   },
   "reports": [
     {
@@ -64,6 +65,17 @@
     {
       "label": "Square packing s(n) (SquarePacking)",
       "file": "square-packing-results.json"
+    },
+    {
+      "label": "Fermat's Last Theorem (Fermat)",
+      "file": "fermat-results.json"
+    }
+  ],
+  "added_reports": [
+    {
+      "file": "fermat-results.json",
+      "benchmark": "fermat",
+      "benchmark_scripts_commit": "03535c989a1dc9627a2f3b3246b4dd2132a8a366"
     }
   ]
 }
