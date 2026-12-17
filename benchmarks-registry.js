@@ -37,6 +37,11 @@ const BENCHMARK_REGISTRY = {
       repository: "https://github.com/hol-light-family/Flyspeck",
     },
     {
+      name: "Fermat",
+      commitField: "fermat_commit",
+      repository: "https://github.com/hol-light-family/Fermat",
+    },
+    {
       name: "Navier-Stokes",
       commitField: "navier_stokes_commit",
       repository: "https://github.com/hol-light-family/Navier_Stokes",
@@ -104,6 +109,16 @@ const BENCHMARK_REGISTRY = {
         "The run verifies the archived linear-program certificates and loads the text formalization. The nonlinear inequalities are imported against recorded digests rather than recomputed; their original recomputation required a large external Azure workload. The tame-hypermap classification is verified separately in Isabelle, as documented by Flyspeck.",
       ],
       passCriteria: "The session must reach its completion marker.",
+    },
+    {
+      id: "fermat",
+      title: "Fermat's Last Theorem (Fermat)",
+      reports: ["Fermat's Last Theorem (Fermat)"],
+      description: [
+        '<a href="https://github.com/hol-light-family/Fermat">Fermat</a> is a formal proof of Fermat\'s Last Theorem in HOL Light: for natural numbers <code>n</code>, <code>x</code>, <code>y</code>, <code>z</code> with <code>3 &lt;= n</code> and <code>x</code>, <code>y</code>, <code>z</code> nonzero, <code>x EXP n + y EXP n = z EXP n</code> is false. The proof follows the strategy of Wiles.',
+        "The benchmark loads <code>make.ml</code>, which loads 3,014 files with 4.67 million lines: 2,834 files of the repository and 180 files of HOL Light's own library. The session is single-core. Upstream reports about four hours and 7 GB of memory.",
+      ],
+      passCriteria: "The session must reach its completion marker; <code>FERMAT_LAST_THEOREM</code> must have no hypotheses and exactly the expected conclusion; and the session must use only HOL Light's three standard axioms. The statement is written in the benchmark script using only HOL Light's own notions (natural numbers and <code>EXP</code>), so it is checked without trusting the development's definitions.",
     },
     {
       id: "four-colour",
