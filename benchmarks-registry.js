@@ -118,7 +118,7 @@ const BENCHMARK_REGISTRY = {
       reports: ["Catalan's constant irrational"],
       description: [
         '<a href="https://github.com/hol-light-family/catalan-is-irrational">catalan-is-irrational</a> proves that Catalan\'s constant G = 1 − 1/3² + 1/5² − 1/7² + ⋯ is irrational, following the paper <em>Catalan\'s constant is irrational</em> (OpenAI, 2026).',
-        "The benchmark loads <code>make.ml</code>, which loads HOL Light's <code>100/pnt.ml</code> and <code>Library/ring_det.ml</code> and then the development.",
+        "The benchmark loads <code>make.ml</code>, which loads HOL Light's <code>100/pnt.ml</code> and then the development, which also loads <code>Library/ring_det.ml</code>.",
       ],
       passCriteria: "The session must reach its completion marker; <code>CATALAN_CONSTANT_IRRATIONAL_HEADLINE</code>, <code>CATALAN_CONSTANT_IRRATIONAL</code>, and <code>CATALAN_IRRATIONAL</code> must have no hypotheses and exactly the expected conclusions; and the session must use only HOL Light's three standard axioms. The headline statement is written in the benchmark script using only HOL Light's own notions, so it is checked without trusting the development's definitions.",
     },
@@ -138,7 +138,7 @@ const BENCHMARK_REGISTRY = {
       reports: ["Flyspeck"],
       description: [
         '<a href="https://github.com/hol-light-family/Flyspeck">Flyspeck</a> is the formal proof of the Kepler conjecture. The benchmark loads <code>load_flyspeck.ml</code> and evaluates the complete <code>Build.build_sequence_full</code>.',
-        "The run verifies the archived linear-program bounds, loads the theorem that imports the nonlinear inequalities against their recorded digests, and reaches the Kepler-conjecture result. The inequalities themselves are not recomputed. The remaining tame-classification assumption is verified separately in Isabelle, as documented by Flyspeck.",
+        "The run verifies the archived linear-program bounds, imports the nonlinear inequalities against their recorded digests, and proves <code>import_tame_classification ==> the_kepler_conjecture</code>. The inequalities themselves are not recomputed, so the result rests on a deserialization axiom as well as HOL Light's three. The tame classification is verified separately in Isabelle, as documented by Flyspeck.",
       ],
       passCriteria: "The session must reach its completion marker.",
     },
@@ -148,7 +148,7 @@ const BENCHMARK_REGISTRY = {
       reports: ["Four Colour Theorem"],
       description: [
         'HOL Light\'s <a href="https://github.com/jrh13/hol-light/tree/master/4CT"><code>4CT/</code> development</a> proves the Four Colour Theorem for hypermaps, planar graphs, and plane maps.',
-        "The benchmark uses the OCaml 5 parallel bytecode route. Its proof-producing computations (the side conditions of the presentation scripts and the 633 reducibility checks) run in parallel over OCaml domains.",
+        "The benchmark uses the OCaml 5 parallel bytecode route. Its proof-producing computations are the side conditions of the presentation scripts and the 633 reducibility checks.",
       ],
       passCriteria: "The session must reach its completion marker and bind <code>FOUR_COLOR</code>, <code>FOUR_COLOR_PLANAR_GRAPH</code>, and <code>FOUR_COLOR_MAP</code>.",
     },
