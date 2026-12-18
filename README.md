@@ -27,23 +27,7 @@ field is treated as on the main branch.
 
 A run contains one result file per report listed in its manifest. Benchmarks
 added later are simply absent from older runs; s2n-bignum records ARM and x86
-as separate reports. A current run looks like this:
-
-```text
-<run>/
-├── manifest.json
-├── hol-light-results.json
-├── s2n-bignum-arm-results.json
-├── s2n-bignum-x86-results.json
-├── flyspeck-results.json
-├── navier-stokes-results.json
-├── catalan-is-irrational-results.json
-├── horned-sphere-results.json
-├── poincare-results.json
-├── lightcake-results.json
-├── 4ct-results.json
-└── square-packing-results.json
-```
+as separate reports.
 
 A manifest may also have a `notes` list of strings, shown under the run
 heading on the results and comparison pages. Use it to record anything about
