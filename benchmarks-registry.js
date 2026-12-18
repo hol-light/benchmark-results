@@ -19,6 +19,8 @@
 //   description  paragraphs (trusted HTML).
 //   passCriteria what a passing result requires beyond the shared failure
 //                markers (trusted HTML).
+// Keep `sources` and `benchmarks` in alphabetical order (HOL Light first):
+// the pages show benchmarks in the order of this file.
 const BENCHMARK_REGISTRY = {
   sources: [
     {
@@ -27,14 +29,9 @@ const BENCHMARK_REGISTRY = {
       repository: "https://github.com/jrh13/hol-light",
     },
     {
-      name: "s2n-bignum",
-      commitField: "s2n_bignum_commit",
-      repository: "https://github.com/awslabs/s2n-bignum",
-    },
-    {
-      name: "Flyspeck",
-      commitField: "flyspeck_commit",
-      repository: "https://github.com/hol-light-family/Flyspeck",
+      name: "catalan-is-irrational",
+      commitField: "catalan_is_irrational_commit",
+      repository: "https://github.com/hol-light-family/catalan-is-irrational",
     },
     {
       name: "Fermat",
@@ -42,14 +39,9 @@ const BENCHMARK_REGISTRY = {
       repository: "https://github.com/hol-light-family/Fermat",
     },
     {
-      name: "Navier-Stokes",
-      commitField: "navier_stokes_commit",
-      repository: "https://github.com/hol-light-family/Navier_Stokes",
-    },
-    {
-      name: "catalan-is-irrational",
-      commitField: "catalan_is_irrational_commit",
-      repository: "https://github.com/hol-light-family/catalan-is-irrational",
+      name: "Flyspeck",
+      commitField: "flyspeck_commit",
+      repository: "https://github.com/hol-light-family/Flyspeck",
     },
     {
       name: "Horned_Sphere",
@@ -57,14 +49,24 @@ const BENCHMARK_REGISTRY = {
       repository: "https://github.com/hol-light-family/Horned_Sphere",
     },
     {
+      name: "LightCake",
+      commitField: "lightcake_commit",
+      repository: "https://github.com/hol-light-family/LightCake",
+    },
+    {
+      name: "Navier-Stokes",
+      commitField: "navier_stokes_commit",
+      repository: "https://github.com/hol-light-family/Navier_Stokes",
+    },
+    {
       name: "Poincare",
       commitField: "poincare_commit",
       repository: "https://github.com/hol-light-family/Poincare",
     },
     {
-      name: "LightCake",
-      commitField: "lightcake_commit",
-      repository: "https://github.com/hol-light-family/LightCake",
+      name: "s2n-bignum",
+      commitField: "s2n_bignum_commit",
+      repository: "https://github.com/awslabs/s2n-bignum",
     },
     {
       name: "SquarePacking",
@@ -91,24 +93,34 @@ const BENCHMARK_REGISTRY = {
       passCriteria: "Each test must also produce its <code>.ready</code> file.",
     },
     {
-      id: "s2n-bignum",
-      title: "s2n-bignum: ARM and x86",
-      reports: ["s2n-bignum ARM", "s2n-bignum x86"],
+      id: "horned-sphere",
+      title: "Alexander's horned sphere (Horned_Sphere)",
+      reports: ["Alexander's horned sphere (Horned_Sphere)"],
       description: [
-        '<a href="https://github.com/awslabs/s2n-bignum">s2n-bignum</a> contains optimized assembly routines for cryptographic big-integer arithmetic, together with HOL Light proofs of functional correctness and related safety properties.',
-        "ARM and x86 are separate reports. The runner assembles each architecture's source and checks the proof against the resulting object code. Foreign machine code is not executed, so the non-native architecture only needs a cross-assembler rather than an emulator. Proof binaries are built and checked concurrently with a memory-based job limit.",
+        '<a href="https://github.com/hol-light-family/Horned_Sphere">Horned_Sphere</a> formalizes Alexander\'s horned sphere: an explicit subset of R<sup>3</sup> that is homeomorphic to the 2-sphere, whose unbounded complementary component is not simply connected, so that no homeomorphism of R<sup>3</sup> onto itself maps it onto the round sphere. It follows the blueprint <em>Alexander\'s horned sphere: a blueprint for a formalization in HOL Light</em> (2026).',
+        "The benchmark loads <code>check.ml</code>, which loads <code>make.ml</code> (HOL Light's <code>Multivariate/moretop.ml</code> and then the five files of <code>src/</code>) and prints the main theorems. About 20 of the roughly 26 minutes of single-core time go to HOL Light's <code>Multivariate</code> library.",
       ],
-      passCriteria: "Each proof log must also end with its <code>Running time</code> line. A proof that fails to build is reported as failed; the run keeps going past it.",
+      passCriteria: "The session must reach its completion marker; <code>THEOREM_5_12</code>, <code>THEOREM_2_6</code>, <code>THEOREM_3_10</code>, <code>THEOREM_3_11</code>, <code>THEOREM_3_12</code>, <code>THEOREM_4_3</code>, and <code>THEOREM_5_11</code> must have no hypotheses and conclusions that <code>check.ml</code> reports as equal to the statements written in it; and the session must use only HOL Light's three standard axioms.",
     },
     {
-      id: "flyspeck",
-      title: "Flyspeck",
-      reports: ["Flyspeck"],
+      id: "lightcake",
+      title: "CakeML compiler correctness (LightCake)",
+      reports: ["CakeML compiler correctness (LightCake)"],
       description: [
-        '<a href="https://github.com/hol-light-family/Flyspeck">Flyspeck</a> is the formal proof of the Kepler conjecture. The benchmark loads <code>load_flyspeck.ml</code> and evaluates the complete <code>Build.build_sequence_full</code>.',
-        "The run verifies the archived linear-program certificates and loads the text formalization. The nonlinear inequalities are imported against recorded digests rather than recomputed; their original recomputation required a large external Azure workload. The tame-hypermap classification is verified separately in Isabelle, as documented by Flyspeck.",
+        '<a href="https://github.com/hol-light-family/LightCake">LightCake</a> is a HOL Light port of the CakeML compiler correctness proof: HOL4\'s <code>compilerProofTheory.compile_correct</code> and its ag32 instance <code>ag32_configProofTheory.ag32_compile_correct</code>.',
+        "The benchmark loads <code>check.ml</code> in one HOL Light session. It loads <code>make.ml</code>, which loads HOL Light's <code>Library/words.ml</code>, <code>Library/rstc.ml</code>, and <code>Library/iter.ml</code>, then every file of the port, and then checks the headline theorems. The session is single-core.",
       ],
-      passCriteria: "The session must reach its completion marker.",
+      passCriteria: "The session must print <code>CHECK_OK</code> with no <code>NOT LOADED</code> lines. <code>compilerProof_compile_correct</code> and <code>compile_correct_safe_for_space</code> must have no hypotheses and conclusions alpha-equivalent to the statements in <code>compile_correct_statement.ml</code>, and <code>ag32_compile_correct</code> likewise for <code>ag32_compile_correct_statement.ml</code>. The session must use only HOL Light's three standard axioms. The statement files are part of the port, so the benchmark trusts them.",
+    },
+    {
+      id: "catalan-is-irrational",
+      title: "Catalan's constant is irrational",
+      reports: ["Catalan's constant irrational"],
+      description: [
+        '<a href="https://github.com/hol-light-family/catalan-is-irrational">catalan-is-irrational</a> proves that Catalan\'s constant G = 1 − 1/3² + 1/5² − 1/7² + ⋯ is irrational, following the paper <em>Catalan\'s constant is irrational</em> (OpenAI, 2026).',
+        "The benchmark loads <code>make.ml</code>, which loads HOL Light's <code>100/pnt.ml</code> and <code>Library/ring_det.ml</code> and then the development. Most of the development's own time goes to the exact rational arithmetic of its real-place certificate.",
+      ],
+      passCriteria: "The session must reach its completion marker; <code>CATALAN_CONSTANT_IRRATIONAL_HEADLINE</code>, <code>CATALAN_CONSTANT_IRRATIONAL</code>, and <code>CATALAN_IRRATIONAL</code> must have no hypotheses and exactly the expected conclusions; and the session must use only HOL Light's three standard axioms. The headline statement is written in the benchmark script using only HOL Light's own notions, so it is checked without trusting the development's definitions.",
     },
     {
       id: "fermat",
@@ -119,6 +131,16 @@ const BENCHMARK_REGISTRY = {
         "The benchmark loads <code>make.ml</code>, which loads 3,014 files with 4.67 million lines: 2,834 files of the repository and 180 files of HOL Light's own library. The session is single-core. Upstream reports about four hours and 7 GB of memory.",
       ],
       passCriteria: "The session must reach its completion marker; <code>FERMAT_LAST_THEOREM</code> must have no hypotheses and exactly the expected conclusion; and the session must use only HOL Light's three standard axioms. The statement is written in the benchmark script using only HOL Light's own notions (natural numbers and <code>EXP</code>), so it is checked without trusting the development's definitions.",
+    },
+    {
+      id: "flyspeck",
+      title: "Flyspeck",
+      reports: ["Flyspeck"],
+      description: [
+        '<a href="https://github.com/hol-light-family/Flyspeck">Flyspeck</a> is the formal proof of the Kepler conjecture. The benchmark loads <code>load_flyspeck.ml</code> and evaluates the complete <code>Build.build_sequence_full</code>.',
+        "The run verifies the archived linear-program certificates and loads the text formalization. The nonlinear inequalities are imported against recorded digests rather than recomputed; their original recomputation required a large external Azure workload. The tame-hypermap classification is verified separately in Isabelle, as documented by Flyspeck.",
+      ],
+      passCriteria: "The session must reach its completion marker.",
     },
     {
       id: "four-colour",
@@ -141,26 +163,6 @@ const BENCHMARK_REGISTRY = {
       passCriteria: "Each stage must reach its completion marker, each reported theorem must have no hypotheses and the expected conclusion, and the session must use only HOL Light's three standard axioms.",
     },
     {
-      id: "catalan-is-irrational",
-      title: "Catalan's constant is irrational",
-      reports: ["Catalan's constant irrational"],
-      description: [
-        '<a href="https://github.com/hol-light-family/catalan-is-irrational">catalan-is-irrational</a> proves that Catalan\'s constant G = 1 − 1/3² + 1/5² − 1/7² + ⋯ is irrational, following the paper <em>Catalan\'s constant is irrational</em> (OpenAI, 2026).',
-        "The benchmark loads <code>make.ml</code>, which loads HOL Light's <code>100/pnt.ml</code> and <code>Library/ring_det.ml</code> and then the development. Most of the development's own time goes to the exact rational arithmetic of its real-place certificate.",
-      ],
-      passCriteria: "The session must reach its completion marker; <code>CATALAN_CONSTANT_IRRATIONAL_HEADLINE</code>, <code>CATALAN_CONSTANT_IRRATIONAL</code>, and <code>CATALAN_IRRATIONAL</code> must have no hypotheses and exactly the expected conclusions; and the session must use only HOL Light's three standard axioms. The headline statement is written in the benchmark script using only HOL Light's own notions, so it is checked without trusting the development's definitions.",
-    },
-    {
-      id: "horned-sphere",
-      title: "Alexander's horned sphere (Horned_Sphere)",
-      reports: ["Alexander's horned sphere (Horned_Sphere)"],
-      description: [
-        '<a href="https://github.com/hol-light-family/Horned_Sphere">Horned_Sphere</a> formalizes Alexander\'s horned sphere: an explicit subset of R<sup>3</sup> that is homeomorphic to the 2-sphere, whose unbounded complementary component is not simply connected, so that no homeomorphism of R<sup>3</sup> onto itself maps it onto the round sphere. It follows the blueprint <em>Alexander\'s horned sphere: a blueprint for a formalization in HOL Light</em> (2026).',
-        "The benchmark loads <code>check.ml</code>, which loads <code>make.ml</code> (HOL Light's <code>Multivariate/moretop.ml</code> and then the five files of <code>src/</code>) and prints the main theorems. About 20 of the roughly 26 minutes of single-core time go to HOL Light's <code>Multivariate</code> library.",
-      ],
-      passCriteria: "The session must reach its completion marker; <code>THEOREM_5_12</code>, <code>THEOREM_2_6</code>, <code>THEOREM_3_10</code>, <code>THEOREM_3_11</code>, <code>THEOREM_3_12</code>, <code>THEOREM_4_3</code>, and <code>THEOREM_5_11</code> must have no hypotheses and conclusions that <code>check.ml</code> reports as equal to the statements written in it; and the session must use only HOL Light's three standard axioms.",
-    },
-    {
       id: "poincare",
       title: "Poincare conjecture",
       reports: ["Poincare conjecture"],
@@ -171,14 +173,14 @@ const BENCHMARK_REGISTRY = {
       passCriteria: "Each stage must reach its completion marker. For <code>check.ml</code>, <code>POINCARE_TOP</code>, <code>POINCARE_SMOOTH</code>, and <code>POINCARE_EMBEDDED</code> must have no hypotheses and conclude exactly their statement constant applied to <code>(:A)</code> for a type variable <code>A</code>; <code>MOI_SST_HEADLINE</code> must have no hypotheses and conclude <code>!u:A-&gt;bool. MOISE_SMOOTHING_STATEMENT u</code>. For <code>audit/check.ml</code>, the two equivalence theorems and the two proved independent statements must have no hypotheses and the expected conclusions, and every sanity theorem no hypotheses. The session must use only HOL Light's three standard axioms.",
     },
     {
-      id: "lightcake",
-      title: "CakeML compiler correctness (LightCake)",
-      reports: ["CakeML compiler correctness (LightCake)"],
+      id: "s2n-bignum",
+      title: "s2n-bignum: ARM and x86",
+      reports: ["s2n-bignum ARM", "s2n-bignum x86"],
       description: [
-        '<a href="https://github.com/hol-light-family/LightCake">LightCake</a> is a HOL Light port of the CakeML compiler correctness proof: HOL4\'s <code>compilerProofTheory.compile_correct</code> and its ag32 instance <code>ag32_configProofTheory.ag32_compile_correct</code>.',
-        "The benchmark loads <code>check.ml</code> in one HOL Light session. It loads <code>make.ml</code>, which loads HOL Light's <code>Library/words.ml</code>, <code>Library/rstc.ml</code>, and <code>Library/iter.ml</code>, then every file of the port, and then checks the headline theorems. The session is single-core.",
+        '<a href="https://github.com/awslabs/s2n-bignum">s2n-bignum</a> contains optimized assembly routines for cryptographic big-integer arithmetic, together with HOL Light proofs of functional correctness and related safety properties.',
+        "ARM and x86 are separate reports. The runner assembles each architecture's source and checks the proof against the resulting object code. Foreign machine code is not executed, so the non-native architecture only needs a cross-assembler rather than an emulator. Proof binaries are built and checked concurrently with a memory-based job limit.",
       ],
-      passCriteria: "The session must print <code>CHECK_OK</code> with no <code>NOT LOADED</code> lines. <code>compilerProof_compile_correct</code> and <code>compile_correct_safe_for_space</code> must have no hypotheses and conclusions alpha-equivalent to the statements in <code>compile_correct_statement.ml</code>, and <code>ag32_compile_correct</code> likewise for <code>ag32_compile_correct_statement.ml</code>. The session must use only HOL Light's three standard axioms. The statement files are part of the port, so the benchmark trusts them.",
+      passCriteria: "Each proof log must also end with its <code>Running time</code> line. A proof that fails to build is reported as failed; the run keeps going past it.",
     },
     {
       id: "square-packing",
