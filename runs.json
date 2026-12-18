@@ -21,16 +21,6 @@
       "manifest": "2026-12-13-ee3ae6c312957253244224957cce9f7d981d23cb/manifest.json"
     },
     {
-      "id": "2026-12-13-18bf208633d206f69a63d7691630ed5ade0626fb",
-      "date": "2026-12-13",
-      "hol_light_label": "HOL Light",
-      "hol_light_commit": "18bf208633d206f69a63d7691630ed5ade0626fb",
-      "on_main_branch": true,
-      "ocaml_version": "5.5.2",
-      "benchmark_scripts_commit": "7a7ece3f67b33be33e6948580cf07d84d1974f19",
-      "manifest": "2026-12-13-18bf208633d206f69a63d7691630ed5ade0626fb/manifest.json"
-    },
-    {
       "id": "2026-12-12-9f8e79a0a4fa972d4bdab4716f7ce81e2fe5ea90",
       "date": "2026-12-12",
       "hol_light_label": "HOL Light",
