@@ -1,0 +1,42 @@
+{
+  "fermat_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-26-09.22.1798276955/Fermat",
+  "fermat_commit": "f93f0a0cbbf5e21961d1a59b69d98ee25002d515",
+  "hol_light_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-26-09.22.1798276955/hol-light",
+  "hol_light_commit": "b8b746625f9de78d5ae88a668204613cda51ea61",
+  "log_file": "/home/ubuntu/holbench-runs/holbench-2026-12-26-09.22.1798276955/logs/fermat-run.log",
+  "machine": {
+    "architecture": "aarch64",
+    "cpu_brand": "Neoverse-V3",
+    "num_cores": 192,
+    "memory_total_bytes": 404872871936,
+    "memory_total_gib": 377.07
+  },
+  "total": 1,
+  "counts": {
+    "pass": 1,
+    "fail": 0,
+    "skip": 0,
+    "missing": 0
+  },
+  "total_elapsed_seconds": 13508.0,
+  "peak_memory_bytes": 6624722944,
+  "peak_memory_gib": 6.17,
+  "peak_memory_method": "cgroup",
+  "start_unixtime": 1798277110.0,
+  "end_unixtime": 1798290618.0,
+  "tests": [
+    {
+      "name": "fermat/make.ml",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-26-09.22.1798276955/logs/fermat-run.log",
+      "status": "pass",
+      "elapsed_seconds": 13495.0,
+      "start_unixtime": 1798277123.0,
+      "end_unixtime": 1798290618.0,
+      "theorems": [
+        "FERMAT_LAST_THEOREM"
+      ],
+      "axioms_count": 3,
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "horned_sphere_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-26-09.22.1798276955/Horned_Sphere",
+  "horned_sphere_commit": "9fde3bbf78c07a9117f415aabe7751c9fc64f030",
+  "hol_light_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-26-09.22.1798276955/hol-light",
+  "hol_light_commit": "b8b746625f9de78d5ae88a668204613cda51ea61",
+  "log_file": "/home/ubuntu/holbench-runs/holbench-2026-12-26-09.22.1798276955/logs/horned-sphere-run.log",
+  "machine": {
+    "architecture": "aarch64",
+    "cpu_brand": "Neoverse-V3",
+    "num_cores": 192,
+    "memory_total_bytes": 404872871936,
+    "memory_total_gib": 377.07
+  },
+  "total": 1,
+  "counts": {
+    "pass": 1,
+    "fail": 0,
+    "skip": 0,
+    "missing": 0
+  },
+  "total_elapsed_seconds": 440.0,
+  "peak_memory_bytes": 1272852480,
+  "peak_memory_gib": 1.19,
+  "peak_memory_method": "cgroup",
+  "start_unixtime": 1798294138.0,
+  "end_unixtime": 1798294578.0,
+  "tests": [
+    {
+      "name": "Horned_Sphere/check.ml",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-26-09.22.1798276955/logs/horned-sphere-run.log",
+      "status": "pass",
+      "elapsed_seconds": 427.0,
+      "start_unixtime": 1798294151.0,
+      "end_unixtime": 1798294578.0,
+      "theorems": [
+        "THEOREM_5_12",
+        "THEOREM_2_6",
+        "THEOREM_3_10",
+        "THEOREM_3_11",
+        "THEOREM_3_12",
+        "THEOREM_4_3",
+        "THEOREM_5_11"
+      ],
+      "axioms_count": 3,
+      "problems": []
+    }
+  ]
+}
