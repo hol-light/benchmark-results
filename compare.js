@@ -40,8 +40,8 @@ function rowVerdict(row) {
 }
 
 function verdict(improvement) {
-  if (improvement > 0.05) return `${improvement.toFixed(2)}% faster`;
-  if (improvement < -0.05) return `${Math.abs(improvement).toFixed(2)}% slower`;
+  if (improvement > 0.05) return `${improvement.toFixed(2)}% less time`;
+  if (improvement < -0.05) return `${Math.abs(improvement).toFixed(2)}% more time`;
   return "No material change";
 }
 
