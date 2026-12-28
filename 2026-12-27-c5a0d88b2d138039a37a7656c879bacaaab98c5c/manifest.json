@@ -19,7 +19,8 @@
     "Poincare": "https://github.com/hol-light-family/Poincare",
     "LightCake": "https://github.com/hol-light-family/LightCake",
     "SquarePacking": "https://github.com/hol-light-family/SquarePacking",
-    "benchmark-scripts": "https://github.com/hol-light-family/benchmark-scripts"
+    "benchmark-scripts": "https://github.com/hol-light-family/benchmark-scripts",
+    "ATG": "https://github.com/hol-light-family/ATG"
   },
   "reports": [
     {
@@ -69,9 +70,20 @@
     {
       "label": "Square packing s(n) (SquarePacking)",
       "file": "square-packing-results.json"
+    },
+    {
+      "label": "Arithmetic tensor geometry (ATG)",
+      "file": "atg-results.json"
     }
   ],
   "notes": [
     "Failed steps: Fermat (exit 1); Fermat collection (exit 1)."
+  ],
+  "added_reports": [
+    {
+      "file": "atg-results.json",
+      "benchmark": "atg",
+      "benchmark_scripts_commit": "39f78d6457b836ec7cc87ee4b049161824a2d919"
+    }
   ]
 }
