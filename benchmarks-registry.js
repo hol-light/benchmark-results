@@ -29,6 +29,11 @@ const BENCHMARK_REGISTRY = {
       repository: "https://github.com/jrh13/hol-light",
     },
     {
+      name: "ATG",
+      commitField: "atg_commit",
+      repository: "https://github.com/hol-light-family/ATG",
+    },
+    {
       name: "catalan-is-irrational",
       commitField: "catalan_is_irrational_commit",
       repository: "https://github.com/hol-light-family/catalan-is-irrational",
@@ -101,6 +106,16 @@ const BENCHMARK_REGISTRY = {
         "The benchmark loads <code>check.ml</code>, which loads <code>make.ml</code> (HOL Light's <code>Multivariate/moretop.ml</code> and then the five files of <code>src/</code>) and prints the main theorems.",
       ],
       passCriteria: "The session must reach its completion marker; <code>THEOREM_5_12</code>, <code>THEOREM_2_6</code>, <code>THEOREM_3_10</code>, <code>THEOREM_3_11</code>, <code>THEOREM_3_12</code>, <code>THEOREM_4_3</code>, and <code>THEOREM_5_11</code> must have no hypotheses and conclusions that <code>check.ml</code> reports as equal to the statements written in it; and the session must use only HOL Light's three standard axioms.",
+    },
+    {
+      id: "atg",
+      title: "Arithmetic tensor geometry (ATG)",
+      reports: ["Arithmetic tensor geometry (ATG)"],
+      description: [
+        '<a href="https://github.com/hol-light-family/ATG">ATG</a> is a HOL Light formalization of arithmetic tensor geometry and its applications: the Riemann hypothesis, the extended Riemann hypothesis for Dedekind zeta functions of number fields and forms of the generalized Riemann hypothesis, the abc conjecture, Beal\'s conjecture with Fermat\'s Last Theorem as a corollary, and Hilbert\'s tenth problem over Q. The proofs of the first four follow OpenAI\'s preprints and Lean 4 proofs.',
+        "The benchmark loads <code>make.ml</code>, which loads the five proofs in one session, and then checks the 88 theorems that <code>check.ml</code> prints.",
+      ],
+      passCriteria: "The session must reach its completion marker; all 88 theorems that <code>check.ml</code> prints must have no hypotheses; <code>RH_MAIN_RIEMANN_ZETA_ZEROS</code> and <code>BEAL_FERMAT_DIRECT</code> must have exactly the expected conclusions; and the session must use only HOL Light's three standard axioms. The two statements are written in the benchmark script using only HOL Light's own notions, so they are checked without trusting the development's definitions. The other theorems are stated with constants that ATG defines, so for them the check is that the theorem exists and has no hypotheses.",
     },
     {
       id: "lightcake",
