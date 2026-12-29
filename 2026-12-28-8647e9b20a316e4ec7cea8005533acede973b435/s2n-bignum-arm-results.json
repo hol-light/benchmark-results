@@ -1,0 +1,4229 @@
+{
+  "s2n_bignum_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum",
+  "s2n_bignum_commit": "8426974d94b1d64539658dffcba70ae8eca135f0",
+  "hol_light_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/hol-light",
+  "hol_light_commit": "8647e9b20a316e4ec7cea8005533acede973b435",
+  "arch": "arm",
+  "arch_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm",
+  "machine": {
+    "architecture": "aarch64",
+    "cpu_brand": "Neoverse-V3",
+    "num_cores": 192,
+    "memory_total_bytes": 404872871936,
+    "memory_total_gib": 377.07
+  },
+  "total": 366,
+  "counts": {
+    "pass": 366,
+    "fail": 0,
+    "skip": 0,
+    "missing": 0
+  },
+  "total_elapsed_seconds": 97647.91,
+  "peak_memory_bytes": 226289770496,
+  "peak_memory_gib": 210.75,
+  "peak_memory_method": "cgroup",
+  "tests": [
+    {
+      "name": "curve25519/curve25519_ladderstep",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_ladderstep.correct",
+      "elapsed_seconds": 123.549757,
+      "start_unixtime": 1798501802.735685,
+      "end_unixtime": 1798501926.285442,
+      "specs": [
+        "CURVE25519_LADDERSTEP_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/curve25519_ladderstep_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_ladderstep_alt.correct",
+      "elapsed_seconds": 137.278284,
+      "start_unixtime": 1798501802.71802,
+      "end_unixtime": 1798501939.996304,
+      "specs": [
+        "CURVE25519_LADDERSTEP_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/curve25519_pxscalarmul",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_pxscalarmul.correct",
+      "elapsed_seconds": 127.836226,
+      "start_unixtime": 1798501802.738204,
+      "end_unixtime": 1798501930.57443,
+      "specs": [
+        "CURVE25519_PXSCALARMUL_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/curve25519_pxscalarmul_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_pxscalarmul_alt.correct",
+      "elapsed_seconds": 140.142522,
+      "start_unixtime": 1798501802.727552,
+      "end_unixtime": 1798501942.870074,
+      "specs": [
+        "CURVE25519_PXSCALARMUL_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/curve25519_x25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_x25519.correct",
+      "elapsed_seconds": 761.818124,
+      "start_unixtime": 1798501802.737817,
+      "end_unixtime": 1798502564.555941,
+      "specs": [
+        "CURVE25519_X25519_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/curve25519_x25519_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_x25519_alt.correct",
+      "elapsed_seconds": 442.69384,
+      "start_unixtime": 1798501802.726341,
+      "end_unixtime": 1798502245.420181,
+      "specs": [
+        "CURVE25519_X25519_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/curve25519_x25519_byte",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_x25519_byte.correct",
+      "elapsed_seconds": 815.696396,
+      "start_unixtime": 1798501802.736179,
+      "end_unixtime": 1798502618.432575,
+      "specs": [
+        "CURVE25519_X25519_BYTE_SUBROUTINE_CORRECT",
+        "CURVE25519_X25519_BYTE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/curve25519_x25519_byte_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_x25519_byte_alt.correct",
+      "elapsed_seconds": 549.70616,
+      "start_unixtime": 1798501802.737401,
+      "end_unixtime": 1798502352.443561,
+      "specs": [
+        "CURVE25519_X25519_BYTE_ALT_SUBROUTINE_CORRECT",
+        "CURVE25519_X25519_BYTE_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/curve25519_x25519base",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_x25519base.correct",
+      "elapsed_seconds": 506.328101,
+      "start_unixtime": 1798501802.754403,
+      "end_unixtime": 1798502309.082504,
+      "specs": [
+        "CURVE25519_X25519BASE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/curve25519_x25519base_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_x25519base_alt.correct",
+      "elapsed_seconds": 508.299284,
+      "start_unixtime": 1798501802.724014,
+      "end_unixtime": 1798502311.023298,
+      "specs": [
+        "CURVE25519_X25519BASE_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/curve25519_x25519base_byte",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_x25519base_byte.correct",
+      "elapsed_seconds": 594.980614,
+      "start_unixtime": 1798501802.734171,
+      "end_unixtime": 1798502397.714785,
+      "specs": [
+        "CURVE25519_X25519BASE_BYTE_SUBROUTINE_CORRECT",
+        "CURVE25519_X25519BASE_BYTE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/curve25519_x25519base_byte_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/curve25519_x25519base_byte_alt.correct",
+      "elapsed_seconds": 571.274846,
+      "start_unixtime": 1798501802.784894,
+      "end_unixtime": 1798502374.05974,
+      "specs": [
+        "CURVE25519_X25519BASE_BYTE_ALT_SUBROUTINE_CORRECT",
+        "CURVE25519_X25519BASE_BYTE_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_decode",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_decode.correct",
+      "elapsed_seconds": 137.768167,
+      "start_unixtime": 1798501802.762887,
+      "end_unixtime": 1798501940.531054,
+      "specs": [
+        "EDWARDS25519_DECODE_SUBROUTINE_CORRECT",
+        "EDWARDS25519_DECODE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_decode_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_decode_alt.correct",
+      "elapsed_seconds": 141.655185,
+      "start_unixtime": 1798501802.796506,
+      "end_unixtime": 1798501944.451691,
+      "specs": [
+        "EDWARDS25519_DECODE_ALT_SUBROUTINE_CORRECT",
+        "EDWARDS25519_DECODE_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_encode",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_encode.correct",
+      "elapsed_seconds": 17.843092,
+      "start_unixtime": 1798501802.754395,
+      "end_unixtime": 1798501820.597487,
+      "specs": [
+        "EDWARDS25519_ENCODE_SUBROUTINE_CORRECT",
+        "EDWARDS25519_ENCODE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_epadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_epadd.correct",
+      "elapsed_seconds": 138.668597,
+      "start_unixtime": 1798501802.782437,
+      "end_unixtime": 1798501941.451034,
+      "specs": [
+        "EDWARDS25519_EPADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_epadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_epadd_alt.correct",
+      "elapsed_seconds": 151.446669,
+      "start_unixtime": 1798501802.753014,
+      "end_unixtime": 1798501954.199683,
+      "specs": [
+        "EDWARDS25519_EPADD_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_epdouble",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_epdouble.correct",
+      "elapsed_seconds": 125.170646,
+      "start_unixtime": 1798501802.730576,
+      "end_unixtime": 1798501927.901222,
+      "specs": [
+        "EDWARDS25519_EPDOUBLE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_epdouble_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_epdouble_alt.correct",
+      "elapsed_seconds": 136.111004,
+      "start_unixtime": 1798501802.727204,
+      "end_unixtime": 1798501938.838208,
+      "specs": [
+        "EDWARDS25519_EPDOUBLE_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_pdouble",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_pdouble.correct",
+      "elapsed_seconds": 128.443026,
+      "start_unixtime": 1798501803.052115,
+      "end_unixtime": 1798501931.495141,
+      "specs": [
+        "EDWARDS25519_PDOUBLE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_pdouble_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_pdouble_alt.correct",
+      "elapsed_seconds": 130.45471,
+      "start_unixtime": 1798501802.763455,
+      "end_unixtime": 1798501933.218165,
+      "specs": [
+        "EDWARDS25519_PDOUBLE_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_pepadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_pepadd.correct",
+      "elapsed_seconds": 128.286878,
+      "start_unixtime": 1798501802.784638,
+      "end_unixtime": 1798501931.071516,
+      "specs": [
+        "EDWARDS25519_PEPADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_pepadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_pepadd_alt.correct",
+      "elapsed_seconds": 137.986885,
+      "start_unixtime": 1798501802.747418,
+      "end_unixtime": 1798501940.734303,
+      "specs": [
+        "EDWARDS25519_PEPADD_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_scalarmulbase",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_scalarmulbase.correct",
+      "elapsed_seconds": 527.50668,
+      "start_unixtime": 1798501802.736084,
+      "end_unixtime": 1798502330.242764,
+      "specs": [
+        "EDWARDS25519_SCALARMULBASE_SUBROUTINE_CORRECT",
+        "EDWARDS25519_SCALARMULBASE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_scalarmulbase_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_scalarmulbase_alt.correct",
+      "elapsed_seconds": 513.135867,
+      "start_unixtime": 1798501802.738161,
+      "end_unixtime": 1798502315.874028,
+      "specs": [
+        "EDWARDS25519_SCALARMULBASE_ALT_SUBROUTINE_CORRECT",
+        "EDWARDS25519_SCALARMULBASE_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_scalarmuldouble",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_scalarmuldouble.correct",
+      "elapsed_seconds": 756.987205,
+      "start_unixtime": 1798501802.749791,
+      "end_unixtime": 1798502559.736996,
+      "specs": [
+        "EDWARDS25519_SCALARMULDOUBLE_SUBROUTINE_CORRECT",
+        "EDWARDS25519_SCALARMULDOUBLE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/edwards25519_scalarmuldouble_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/edwards25519_scalarmuldouble_alt.correct",
+      "elapsed_seconds": 660.533324,
+      "start_unixtime": 1798501802.751384,
+      "end_unixtime": 1798502463.284708,
+      "specs": [
+        "EDWARDS25519_SCALARMULDOUBLE_ALT_SUBROUTINE_CORRECT",
+        "EDWARDS25519_SCALARMULDOUBLE_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_montjadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_montjadd.correct",
+      "elapsed_seconds": 631.56327,
+      "start_unixtime": 1798501802.716504,
+      "end_unixtime": 1798502434.279774,
+      "specs": [
+        "P256_MONTJADD_SUBROUTINE_CORRECT",
+        "P256_MONTJADD_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_montjadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_montjadd_alt.correct",
+      "elapsed_seconds": 221.589615,
+      "start_unixtime": 1798501802.734837,
+      "end_unixtime": 1798502024.324452,
+      "specs": [
+        "P256_MONTJADD_ALT_SUBROUTINE_CORRECT",
+        "P256_MONTJADD_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_montjdouble",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_montjdouble.correct",
+      "elapsed_seconds": 341.125582,
+      "start_unixtime": 1798501802.796783,
+      "end_unixtime": 1798502143.922365,
+      "specs": [
+        "P256_MONTJDOUBLE_SUBROUTINE_CORRECT",
+        "P256_MONTJDOUBLE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_montjdouble_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_montjdouble_alt.correct",
+      "elapsed_seconds": 154.148,
+      "start_unixtime": 1798501802.797867,
+      "end_unixtime": 1798501956.945867,
+      "specs": [
+        "P256_MONTJDOUBLE_ALT_SUBROUTINE_CORRECT",
+        "P256_MONTJDOUBLE_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_montjmixadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_montjmixadd.correct",
+      "elapsed_seconds": 178.0457,
+      "start_unixtime": 1798501802.735003,
+      "end_unixtime": 1798501980.780703,
+      "specs": [
+        "P256_MONTJMIXADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_montjmixadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_montjmixadd_alt.correct",
+      "elapsed_seconds": 160.851139,
+      "start_unixtime": 1798501802.762141,
+      "end_unixtime": 1798501963.61328,
+      "specs": [
+        "P256_MONTJMIXADD_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_montjscalarmul",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_montjscalarmul.correct",
+      "elapsed_seconds": 939.257526,
+      "start_unixtime": 1798501802.746068,
+      "end_unixtime": 1798502742.003594,
+      "specs": [
+        "P256_MONTJSCALARMUL_SUBROUTINE_CORRECT",
+        "P256_MONTJSCALARMUL_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_montjscalarmul_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_montjscalarmul_alt.correct",
+      "elapsed_seconds": 395.769893,
+      "start_unixtime": 1798501802.737358,
+      "end_unixtime": 1798502198.507251,
+      "specs": [
+        "P256_MONTJSCALARMUL_ALT_SUBROUTINE_CORRECT",
+        "P256_MONTJSCALARMUL_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_scalarmul",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_scalarmul.correct",
+      "elapsed_seconds": 1261.351379,
+      "start_unixtime": 1798501802.739579,
+      "end_unixtime": 1798503064.090958,
+      "specs": [
+        "P256_SCALARMUL_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_scalarmul_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_scalarmul_alt.correct",
+      "elapsed_seconds": 712.885884,
+      "start_unixtime": 1798501802.783297,
+      "end_unixtime": 1798502515.669181,
+      "specs": [
+        "P256_SCALARMUL_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_scalarmulbase",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_scalarmulbase.correct",
+      "elapsed_seconds": 514.322138,
+      "start_unixtime": 1798501802.718656,
+      "end_unixtime": 1798502317.040794,
+      "specs": [
+        "P256_SCALARMULBASE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/p256_scalarmulbase_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/p256_scalarmulbase_alt.correct",
+      "elapsed_seconds": 447.093618,
+      "start_unixtime": 1798501802.773247,
+      "end_unixtime": 1798502249.866865,
+      "specs": [
+        "P256_SCALARMULBASE_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jadd.correct",
+      "elapsed_seconds": 873.131554,
+      "start_unixtime": 1798501802.741342,
+      "end_unixtime": 1798502675.872896,
+      "specs": [
+        "P384_JADD_SUBROUTINE_CORRECT",
+        "P384_JADD_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jadd_alt.correct",
+      "elapsed_seconds": 526.277584,
+      "start_unixtime": 1798501802.767455,
+      "end_unixtime": 1798502329.045039,
+      "specs": [
+        "P384_JADD_ALT_SUBROUTINE_CORRECT",
+        "P384_JADD_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jdouble",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jdouble.correct",
+      "elapsed_seconds": 452.303787,
+      "start_unixtime": 1798501802.785558,
+      "end_unixtime": 1798502255.089345,
+      "specs": [
+        "P384_JDOUBLE_SUBROUTINE_CORRECT",
+        "P384_JDOUBLE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jdouble_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jdouble_alt.correct",
+      "elapsed_seconds": 341.201869,
+      "start_unixtime": 1798501802.753523,
+      "end_unixtime": 1798502143.955392,
+      "specs": [
+        "P384_JDOUBLE_ALT_SUBROUTINE_CORRECT",
+        "P384_JDOUBLE_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jmixadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jmixadd.correct",
+      "elapsed_seconds": 642.33552,
+      "start_unixtime": 1798501802.762213,
+      "end_unixtime": 1798502445.097733,
+      "specs": [
+        "P384_JMIXADD_SUBROUTINE_CORRECT",
+        "P384_JMIXADD_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jmixadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jmixadd_alt.correct",
+      "elapsed_seconds": 420.961355,
+      "start_unixtime": 1798501802.768509,
+      "end_unixtime": 1798502223.729864,
+      "specs": [
+        "P384_JMIXADD_ALT_SUBROUTINE_CORRECT",
+        "P384_JMIXADD_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jscalarmul",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jscalarmul.correct",
+      "elapsed_seconds": 3430.907209,
+      "start_unixtime": 1798501802.756585,
+      "end_unixtime": 1798505233.663794,
+      "specs": [
+        "P384_JSCALARMUL_SUBROUTINE_CORRECT",
+        "P384_JSCALARMUL_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jscalarmul_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jscalarmul_alt.correct",
+      "elapsed_seconds": 2712.01809,
+      "start_unixtime": 1798501802.751722,
+      "end_unixtime": 1798504514.769812,
+      "specs": [
+        "P384_JSCALARMUL_ALT_SUBROUTINE_CORRECT",
+        "P384_JSCALARMUL_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jscalarmulbase",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jscalarmulbase.correct",
+      "elapsed_seconds": 1343.611037,
+      "start_unixtime": 1798501802.830272,
+      "end_unixtime": 1798503146.441309,
+      "specs": [
+        "P384_JSCALARMULBASE_SUBROUTINE_CORRECT",
+        "P384_JSCALARMULBASE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jscalarmulbase_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jscalarmulbase_alt.correct",
+      "elapsed_seconds": 967.296438,
+      "start_unixtime": 1798501802.812723,
+      "end_unixtime": 1798502770.109161,
+      "specs": [
+        "P384_JSCALARMULBASE_ALT_SUBROUTINE_CORRECT",
+        "P384_JSCALARMULBASE_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jscalarmuldouble_VARIABLE_TIME",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jscalarmuldouble_VARIABLE_TIME.correct",
+      "elapsed_seconds": 2181.485426,
+      "start_unixtime": 1798501802.796435,
+      "end_unixtime": 1798503984.281861,
+      "specs": [
+        "P384_JSCALARMULDOUBLE_VARIABLE_TIME_SUBROUTINE_CORRECT",
+        "P384_JSCALARMULDOUBLE_VARIABLE_TIME_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_jscalarmuldouble_VARIABLE_TIME_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_jscalarmuldouble_VARIABLE_TIME_alt.correct",
+      "elapsed_seconds": 1485.727427,
+      "start_unixtime": 1798501802.76865,
+      "end_unixtime": 1798503288.496077,
+      "specs": [
+        "P384_JSCALARMULDOUBLE_VARIABLE_TIME_ALT_SUBROUTINE_CORRECT",
+        "P384_JSCALARMULDOUBLE_VARIABLE_TIME_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjadd.correct",
+      "elapsed_seconds": 2136.989867,
+      "start_unixtime": 1798501802.751883,
+      "end_unixtime": 1798503939.74175,
+      "specs": [
+        "P384_MONTJADD_SUBROUTINE_CORRECT",
+        "P384_MONTJADD_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjadd_alt.correct",
+      "elapsed_seconds": 668.664639,
+      "start_unixtime": 1798501802.774955,
+      "end_unixtime": 1798502471.439594,
+      "specs": [
+        "P384_MONTJADD_ALT_SUBROUTINE_CORRECT",
+        "P384_MONTJADD_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjdouble",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjdouble.correct",
+      "elapsed_seconds": 886.607945,
+      "start_unixtime": 1798501802.749985,
+      "end_unixtime": 1798502689.35793,
+      "specs": [
+        "P384_MONTJDOUBLE_SUBROUTINE_CORRECT",
+        "P384_MONTJDOUBLE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjdouble_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjdouble_alt.correct",
+      "elapsed_seconds": 440.907161,
+      "start_unixtime": 1798501802.794934,
+      "end_unixtime": 1798502243.702095,
+      "specs": [
+        "P384_MONTJDOUBLE_ALT_SUBROUTINE_CORRECT",
+        "P384_MONTJDOUBLE_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjmixadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjmixadd.correct",
+      "elapsed_seconds": 461.252155,
+      "start_unixtime": 1798501802.750852,
+      "end_unixtime": 1798502264.003007,
+      "specs": [
+        "P384_MONTJMIXADD_SUBROUTINE_CORRECT",
+        "P384_MONTJMIXADD_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjmixadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjmixadd_alt.correct",
+      "elapsed_seconds": 531.077974,
+      "start_unixtime": 1798501802.75601,
+      "end_unixtime": 1798502333.833984,
+      "specs": [
+        "P384_MONTJMIXADD_ALT_SUBROUTINE_CORRECT",
+        "P384_MONTJMIXADD_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjscalarmul",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjscalarmul.correct",
+      "elapsed_seconds": 4777.022127,
+      "start_unixtime": 1798501802.738624,
+      "end_unixtime": 1798506579.760751,
+      "specs": [
+        "P384_MONTJSCALARMUL_SUBROUTINE_CORRECT",
+        "P384_MONTJSCALARMUL_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjscalarmul_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjscalarmul_alt.correct",
+      "elapsed_seconds": 2966.082254,
+      "start_unixtime": 1798501802.745883,
+      "end_unixtime": 1798504768.828137,
+      "specs": [
+        "P384_MONTJSCALARMUL_ALT_SUBROUTINE_CORRECT",
+        "P384_MONTJSCALARMUL_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjscalarmulbase",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjscalarmulbase.correct",
+      "elapsed_seconds": 1679.171364,
+      "start_unixtime": 1798501802.759598,
+      "end_unixtime": 1798503481.930962,
+      "specs": [
+        "P384_MONTJSCALARMULBASE_SUBROUTINE_CORRECT",
+        "P384_MONTJSCALARMULBASE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjscalarmulbase_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjscalarmulbase_alt.correct",
+      "elapsed_seconds": 1189.037982,
+      "start_unixtime": 1798501802.862905,
+      "end_unixtime": 1798502991.900887,
+      "specs": [
+        "P384_MONTJSCALARMULBASE_ALT_SUBROUTINE_CORRECT",
+        "P384_MONTJSCALARMULBASE_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjscalarmuldouble_VARIABLE_TIME",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjscalarmuldouble_VARIABLE_TIME.correct",
+      "elapsed_seconds": 3579.885811,
+      "start_unixtime": 1798501802.781567,
+      "end_unixtime": 1798505382.667378,
+      "specs": [
+        "P384_MONTJSCALARMULDOUBLE_VARIABLE_TIME_SUBROUTINE_CORRECT",
+        "P384_MONTJSCALARMULDOUBLE_VARIABLE_TIME_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/p384_montjscalarmuldouble_VARIABLE_TIME_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/p384_montjscalarmuldouble_VARIABLE_TIME_alt.correct",
+      "elapsed_seconds": 1736.491874,
+      "start_unixtime": 1798501824.316817,
+      "end_unixtime": 1798503560.808691,
+      "specs": [
+        "P384_MONTJSCALARMULDOUBLE_VARIABLE_TIME_ALT_SUBROUTINE_CORRECT",
+        "P384_MONTJSCALARMULDOUBLE_VARIABLE_TIME_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/p521_jadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/p521_jadd.correct",
+      "elapsed_seconds": 663.815906,
+      "start_unixtime": 1798501930.051313,
+      "end_unixtime": 1798502593.867219,
+      "specs": [
+        "P521_JADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/p521_jadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/p521_jadd_alt.correct",
+      "elapsed_seconds": 1046.978655,
+      "start_unixtime": 1798501931.648022,
+      "end_unixtime": 1798502978.626677,
+      "specs": [
+        "P521_JADD_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/p521_jdouble",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/p521_jdouble.correct",
+      "elapsed_seconds": 705.925769,
+      "start_unixtime": 1798501934.309178,
+      "end_unixtime": 1798502640.234947,
+      "specs": [
+        "P521_JDOUBLE_SUBROUTINE_CORRECT",
+        "P521_JDOUBLE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/p521_jdouble_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/p521_jdouble_alt.correct",
+      "elapsed_seconds": 681.021404,
+      "start_unixtime": 1798501934.900408,
+      "end_unixtime": 1798502615.921812,
+      "specs": [
+        "P521_JDOUBLE_ALT_SUBROUTINE_CORRECT",
+        "P521_JDOUBLE_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/p521_jmixadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/p521_jmixadd.correct",
+      "elapsed_seconds": 1131.592698,
+      "start_unixtime": 1798501935.243941,
+      "end_unixtime": 1798503066.836639,
+      "specs": [
+        "P521_JMIXADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/p521_jmixadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/p521_jmixadd_alt.correct",
+      "elapsed_seconds": 834.192812,
+      "start_unixtime": 1798501936.980038,
+      "end_unixtime": 1798502771.17285,
+      "specs": [
+        "P521_JMIXADD_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/p521_jscalarmul",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/p521_jscalarmul.correct",
+      "elapsed_seconds": 1265.622072,
+      "start_unixtime": 1798501942.589641,
+      "end_unixtime": 1798503208.211713,
+      "specs": [
+        "P521_JSCALARMUL_SUBROUTINE_CORRECT",
+        "P521_JSCALARMUL_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/p521_jscalarmul_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/p521_jscalarmul_alt.correct",
+      "elapsed_seconds": 1011.928903,
+      "start_unixtime": 1798501943.777407,
+      "end_unixtime": 1798502955.70631,
+      "specs": [
+        "P521_JSCALARMUL_ALT_SUBROUTINE_CORRECT",
+        "P521_JSCALARMUL_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/secp256k1_jadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/secp256k1_jadd.correct",
+      "elapsed_seconds": 175.235572,
+      "start_unixtime": 1798501944.337323,
+      "end_unixtime": 1798502119.572895,
+      "specs": [
+        "SECP256K1_JADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/secp256k1_jadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/secp256k1_jadd_alt.correct",
+      "elapsed_seconds": 166.333675,
+      "start_unixtime": 1798501944.486964,
+      "end_unixtime": 1798502110.820639,
+      "specs": [
+        "SECP256K1_JADD_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/secp256k1_jdouble",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/secp256k1_jdouble.correct",
+      "elapsed_seconds": 123.887589,
+      "start_unixtime": 1798501945.212636,
+      "end_unixtime": 1798502069.100225,
+      "specs": [
+        "SECP256K1_JDOUBLE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/secp256k1_jdouble_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/secp256k1_jdouble_alt.correct",
+      "elapsed_seconds": 120.085324,
+      "start_unixtime": 1798501946.646477,
+      "end_unixtime": 1798502066.731801,
+      "specs": [
+        "SECP256K1_JDOUBLE_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/secp256k1_jmixadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/secp256k1_jmixadd.correct",
+      "elapsed_seconds": 146.341466,
+      "start_unixtime": 1798501948.238845,
+      "end_unixtime": 1798502094.580311,
+      "specs": [
+        "SECP256K1_JMIXADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/secp256k1_jmixadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/secp256k1_jmixadd_alt.correct",
+      "elapsed_seconds": 141.676131,
+      "start_unixtime": 1798501957.955102,
+      "end_unixtime": 1798502099.631233,
+      "specs": [
+        "SECP256K1_JMIXADD_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/sm2_montjadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/sm2_montjadd.correct",
+      "elapsed_seconds": 220.906859,
+      "start_unixtime": 1798501960.727162,
+      "end_unixtime": 1798502181.634021,
+      "specs": [
+        "SM2_MONTJADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/sm2_montjadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/sm2_montjadd_alt.correct",
+      "elapsed_seconds": 196.062885,
+      "start_unixtime": 1798501967.366619,
+      "end_unixtime": 1798502163.429504,
+      "specs": [
+        "SM2_MONTJADD_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/sm2_montjdouble",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/sm2_montjdouble.correct",
+      "elapsed_seconds": 152.626986,
+      "start_unixtime": 1798501984.54626,
+      "end_unixtime": 1798502137.173246,
+      "specs": [
+        "SM2_MONTJDOUBLE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/sm2_montjdouble_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/sm2_montjdouble_alt.correct",
+      "elapsed_seconds": 144.291888,
+      "start_unixtime": 1798502028.129932,
+      "end_unixtime": 1798502172.42182,
+      "specs": [
+        "SM2_MONTJDOUBLE_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/sm2_montjmixadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/sm2_montjmixadd.correct",
+      "elapsed_seconds": 180.717954,
+      "start_unixtime": 1798502070.54556,
+      "end_unixtime": 1798502251.263514,
+      "specs": [
+        "SM2_MONTJMIXADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/sm2_montjmixadd_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/sm2_montjmixadd_alt.correct",
+      "elapsed_seconds": 160.613623,
+      "start_unixtime": 1798502072.851289,
+      "end_unixtime": 1798502233.464912,
+      "specs": [
+        "SM2_MONTJMIXADD_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/sm2_montjscalarmul",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/sm2_montjscalarmul.correct",
+      "elapsed_seconds": 372.277376,
+      "start_unixtime": 1798502098.35097,
+      "end_unixtime": 1798502470.628346,
+      "specs": [
+        "SM2_MONTJSCALARMUL_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/sm2_montjscalarmul_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/sm2_montjscalarmul_alt.correct",
+      "elapsed_seconds": 324.66168,
+      "start_unixtime": 1798502103.361085,
+      "end_unixtime": 1798502428.022765,
+      "specs": [
+        "SM2_MONTJSCALARMUL_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_add_p25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_add_p25519.correct",
+      "elapsed_seconds": 16.256745,
+      "start_unixtime": 1798502114.585288,
+      "end_unixtime": 1798502130.842033,
+      "specs": [
+        "BIGNUM_ADD_P25519_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_cmul_p25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_cmul_p25519.correct",
+      "elapsed_seconds": 16.515286,
+      "start_unixtime": 1798502123.347649,
+      "end_unixtime": 1798502139.862935,
+      "specs": [
+        "BIGNUM_CMUL_P25519_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_double_p25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_double_p25519.correct",
+      "elapsed_seconds": 15.778647,
+      "start_unixtime": 1798502134.569287,
+      "end_unixtime": 1798502150.347934,
+      "specs": [
+        "BIGNUM_DOUBLE_P25519_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_inv_p25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_inv_p25519.correct",
+      "elapsed_seconds": 202.647794,
+      "start_unixtime": 1798502140.97122,
+      "end_unixtime": 1798502343.619014,
+      "specs": [
+        "BIGNUM_INV_P25519_SUBROUTINE_CORRECT",
+        "BIGNUM_INV_P25519_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_invsqrt_p25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_invsqrt_p25519.correct",
+      "elapsed_seconds": 40.67744,
+      "start_unixtime": 1798502143.619844,
+      "end_unixtime": 1798502184.297284,
+      "specs": [
+        "BIGNUM_INVSQRT_P25519_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_invsqrt_p25519_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_invsqrt_p25519_alt.correct",
+      "elapsed_seconds": 41.337085,
+      "start_unixtime": 1798502147.716689,
+      "end_unixtime": 1798502189.053774,
+      "specs": [
+        "BIGNUM_INVSQRT_P25519_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_madd_n25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_madd_n25519.correct",
+      "elapsed_seconds": 27.839732,
+      "start_unixtime": 1798502147.71699,
+      "end_unixtime": 1798502175.556722,
+      "specs": [
+        "BIGNUM_MADD_N25519_SUBROUTINE_CORRECT",
+        "BIGNUM_MADD_N25519_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_madd_n25519_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_madd_n25519_alt.correct",
+      "elapsed_seconds": 27.047826,
+      "start_unixtime": 1798502154.059042,
+      "end_unixtime": 1798502181.106868,
+      "specs": [
+        "BIGNUM_MADD_N25519_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_MADD_N25519_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_mod_m25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_mod_m25519.correct",
+      "elapsed_seconds": 20.082383,
+      "start_unixtime": 1798502167.319402,
+      "end_unixtime": 1798502187.401785,
+      "specs": [
+        "BIGNUM_MOD_M25519_SUBROUTINE_CORRECT",
+        "BIGNUM_MOD_M25519_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_mod_m25519_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_mod_m25519_4.correct",
+      "elapsed_seconds": 15.935736,
+      "start_unixtime": 1798502176.188064,
+      "end_unixtime": 1798502192.1238,
+      "specs": [
+        "BIGNUM_MOD_M25519_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_mod_n25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_mod_n25519.correct",
+      "elapsed_seconds": 20.06254,
+      "start_unixtime": 1798502179.327523,
+      "end_unixtime": 1798502199.390063,
+      "specs": [
+        "BIGNUM_MOD_N25519_SUBROUTINE_CORRECT",
+        "BIGNUM_MOD_N25519_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_mod_n25519_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_mod_n25519_4.correct",
+      "elapsed_seconds": 16.642668,
+      "start_unixtime": 1798502184.899828,
+      "end_unixtime": 1798502201.542496,
+      "specs": [
+        "BIGNUM_MOD_N25519_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_mod_p25519_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_mod_p25519_4.correct",
+      "elapsed_seconds": 15.845774,
+      "start_unixtime": 1798502185.38335,
+      "end_unixtime": 1798502201.229124,
+      "specs": [
+        "BIGNUM_MOD_P25519_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_mul_p25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_mul_p25519.correct",
+      "elapsed_seconds": 20.461699,
+      "start_unixtime": 1798502188.068088,
+      "end_unixtime": 1798502208.529787,
+      "specs": [
+        "BIGNUM_MUL_P25519_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_mul_p25519_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_mul_p25519_alt.correct",
+      "elapsed_seconds": 21.64141,
+      "start_unixtime": 1798502191.145458,
+      "end_unixtime": 1798502212.786868,
+      "specs": [
+        "BIGNUM_MUL_P25519_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_neg_p25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_neg_p25519.correct",
+      "elapsed_seconds": 15.898658,
+      "start_unixtime": 1798502192.804022,
+      "end_unixtime": 1798502208.70268,
+      "specs": [
+        "BIGNUM_NEG_P25519_SUBROUTINE_CORRECT",
+        "BIGNUM_NEG_P25519_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_optneg_p25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_optneg_p25519.correct",
+      "elapsed_seconds": 15.801397,
+      "start_unixtime": 1798502195.874285,
+      "end_unixtime": 1798502211.675682,
+      "specs": [
+        "BIGNUM_OPTNEG_P25519_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_sqr_p25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_sqr_p25519.correct",
+      "elapsed_seconds": 19.049233,
+      "start_unixtime": 1798502202.290985,
+      "end_unixtime": 1798502221.340218,
+      "specs": [
+        "BIGNUM_SQR_P25519_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_sqr_p25519_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_sqr_p25519_alt.correct",
+      "elapsed_seconds": 20.079692,
+      "start_unixtime": 1798502203.140264,
+      "end_unixtime": 1798502223.219956,
+      "specs": [
+        "BIGNUM_SQR_P25519_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_sqrt_p25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_sqrt_p25519.correct",
+      "elapsed_seconds": 36.971892,
+      "start_unixtime": 1798502204.980826,
+      "end_unixtime": 1798502241.952718,
+      "specs": [
+        "BIGNUM_SQRT_P25519_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_sqrt_p25519_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_sqrt_p25519_alt.correct",
+      "elapsed_seconds": 40.470033,
+      "start_unixtime": 1798502205.35369,
+      "end_unixtime": 1798502245.823723,
+      "specs": [
+        "BIGNUM_SQRT_P25519_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "curve25519/bignum_sub_p25519",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/curve25519/bignum_sub_p25519.correct",
+      "elapsed_seconds": 15.95018,
+      "start_unixtime": 1798502212.295662,
+      "end_unixtime": 1798502228.245842,
+      "specs": [
+        "BIGNUM_SUB_P25519_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_emontredc_8n",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_emontredc_8n.correct",
+      "elapsed_seconds": 1363.905069,
+      "start_unixtime": 1798502212.446883,
+      "end_unixtime": 1798503576.351952,
+      "specs": [
+        "BIGNUM_EMONTREDC_8N_SUBROUTINE_CORRECT",
+        "BIGNUM_EMONTREDC_8N_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_emontredc_8n_cdiff",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_emontredc_8n_cdiff.correct",
+      "elapsed_seconds": 593.486543,
+      "start_unixtime": 1798502215.439894,
+      "end_unixtime": 1798502808.926437,
+      "specs": [
+        "BIGNUM_EMONTREDC_8N_CDIFF_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_kmul_16_32",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_kmul_16_32.correct",
+      "elapsed_seconds": 758.582083,
+      "start_unixtime": 1798502216.544533,
+      "end_unixtime": 1798502975.126616,
+      "specs": [
+        "BIGNUM_KMUL_16_32_SUBROUTINE_CORRECT",
+        "BIGNUM_KMUL_16_32_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_kmul_32_64",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_kmul_32_64.correct",
+      "elapsed_seconds": 861.028197,
+      "start_unixtime": 1798502225.121775,
+      "end_unixtime": 1798503086.149972,
+      "specs": [
+        "BIGNUM_KMUL_32_64_SUBROUTINE_CORRECT",
+        "BIGNUM_KMUL_32_64_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_ksqr_16_32",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_ksqr_16_32.correct",
+      "elapsed_seconds": 274.065173,
+      "start_unixtime": 1798502226.989637,
+      "end_unixtime": 1798502501.05481,
+      "specs": [
+        "BIGNUM_KSQR_16_32_SUBROUTINE_CORRECT",
+        "BIGNUM_KSQR_16_32_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_ksqr_32_64",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_ksqr_32_64.correct",
+      "elapsed_seconds": 351.532091,
+      "start_unixtime": 1798502227.528936,
+      "end_unixtime": 1798502579.061027,
+      "specs": [
+        "BIGNUM_KSQR_32_64_SUBROUTINE_CORRECT",
+        "BIGNUM_KSQR_32_64_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_mul_4_8",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_mul_4_8.correct",
+      "elapsed_seconds": 19.482556,
+      "start_unixtime": 1798502232.060919,
+      "end_unixtime": 1798502251.543475,
+      "specs": [
+        "BIGNUM_MUL_4_8_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_mul_4_8_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_mul_4_8_alt.correct",
+      "elapsed_seconds": 18.844021,
+      "start_unixtime": 1798502237.244602,
+      "end_unixtime": 1798502256.088623,
+      "specs": [
+        "BIGNUM_MUL_4_8_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_mul_6_12",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_mul_6_12.correct",
+      "elapsed_seconds": 45.869195,
+      "start_unixtime": 1798502245.732478,
+      "end_unixtime": 1798502291.601673,
+      "specs": [
+        "BIGNUM_MUL_6_12_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_mul_6_12_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_mul_6_12_alt.correct",
+      "elapsed_seconds": 29.379136,
+      "start_unixtime": 1798502247.494323,
+      "end_unixtime": 1798502276.873459,
+      "specs": [
+        "BIGNUM_MUL_6_12_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_mul_8_16",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_mul_8_16.correct",
+      "elapsed_seconds": 743.540938,
+      "start_unixtime": 1798502249.168752,
+      "end_unixtime": 1798502992.70969,
+      "specs": [
+        "BIGNUM_MUL_8_16_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_mul_8_16_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_mul_8_16_alt.correct",
+      "elapsed_seconds": 62.145037,
+      "start_unixtime": 1798502249.643498,
+      "end_unixtime": 1798502311.788535,
+      "specs": [
+        "BIGNUM_MUL_8_16_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_sqr_4_8",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_sqr_4_8.correct",
+      "elapsed_seconds": 17.851209,
+      "start_unixtime": 1798502253.644178,
+      "end_unixtime": 1798502271.495387,
+      "specs": [
+        "BIGNUM_SQR_4_8_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_sqr_4_8_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_sqr_4_8_alt.correct",
+      "elapsed_seconds": 17.454816,
+      "start_unixtime": 1798502255.041286,
+      "end_unixtime": 1798502272.496102,
+      "specs": [
+        "BIGNUM_SQR_4_8_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_sqr_6_12",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_sqr_6_12.correct",
+      "elapsed_seconds": 87.395662,
+      "start_unixtime": 1798502255.292696,
+      "end_unixtime": 1798502342.688358,
+      "specs": [
+        "BIGNUM_SQR_6_12_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_sqr_6_12_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_sqr_6_12_alt.correct",
+      "elapsed_seconds": 23.66481,
+      "start_unixtime": 1798502258.857151,
+      "end_unixtime": 1798502282.521961,
+      "specs": [
+        "BIGNUM_SQR_6_12_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_sqr_8_16",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_sqr_8_16.correct",
+      "elapsed_seconds": 249.405293,
+      "start_unixtime": 1798502259.808513,
+      "end_unixtime": 1798502509.213806,
+      "specs": [
+        "BIGNUM_SQR_8_16_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "fastmul/bignum_sqr_8_16_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/fastmul/bignum_sqr_8_16_alt.correct",
+      "elapsed_seconds": 37.542386,
+      "start_unixtime": 1798502267.824558,
+      "end_unixtime": 1798502305.366944,
+      "specs": [
+        "BIGNUM_SQR_8_16_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_add",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_add.correct",
+      "elapsed_seconds": 17.931519,
+      "start_unixtime": 1798502275.308113,
+      "end_unixtime": 1798502293.239632,
+      "specs": [
+        "BIGNUM_ADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_amontifier",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_amontifier.correct",
+      "elapsed_seconds": 20.966799,
+      "start_unixtime": 1798502276.238329,
+      "end_unixtime": 1798502297.205128,
+      "specs": [
+        "BIGNUM_AMONTIFIER_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_amontmul",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_amontmul.correct",
+      "elapsed_seconds": 17.598423,
+      "start_unixtime": 1798502280.606907,
+      "end_unixtime": 1798502298.20533,
+      "specs": [
+        "BIGNUM_AMONTMUL_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_amontredc",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_amontredc.correct",
+      "elapsed_seconds": 18.146588,
+      "start_unixtime": 1798502286.316893,
+      "end_unixtime": 1798502304.463481,
+      "specs": [
+        "BIGNUM_AMONTREDC_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_amontsqr",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_amontsqr.correct",
+      "elapsed_seconds": 17.543404,
+      "start_unixtime": 1798502295.319604,
+      "end_unixtime": 1798502312.863008,
+      "specs": [
+        "BIGNUM_AMONTSQR_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_bitfield",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_bitfield.correct",
+      "elapsed_seconds": 15.697206,
+      "start_unixtime": 1798502296.928369,
+      "end_unixtime": 1798502312.625575,
+      "specs": [
+        "BIGNUM_BITFIELD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_bitsize",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_bitsize.correct",
+      "elapsed_seconds": 15.512989,
+      "start_unixtime": 1798502300.933319,
+      "end_unixtime": 1798502316.446308,
+      "specs": [
+        "BIGNUM_BITSIZE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_cdiv",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_cdiv.correct",
+      "elapsed_seconds": 19.740108,
+      "start_unixtime": 1798502301.942202,
+      "end_unixtime": 1798502321.68231,
+      "specs": [
+        "BIGNUM_CDIV_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_cdiv_exact",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_cdiv_exact.correct",
+      "elapsed_seconds": 16.814831,
+      "start_unixtime": 1798502308.202489,
+      "end_unixtime": 1798502325.01732,
+      "specs": [
+        "BIGNUM_CDIV_EXACT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_cld",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_cld.correct",
+      "elapsed_seconds": 15.407023,
+      "start_unixtime": 1798502309.095119,
+      "end_unixtime": 1798502324.502142,
+      "specs": [
+        "BIGNUM_CLD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_clz",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_clz.correct",
+      "elapsed_seconds": 15.597791,
+      "start_unixtime": 1798502312.811954,
+      "end_unixtime": 1798502328.409745,
+      "specs": [
+        "BIGNUM_CLZ_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_cmadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_cmadd.correct",
+      "elapsed_seconds": 16.388442,
+      "start_unixtime": 1798502314.762021,
+      "end_unixtime": 1798502331.150463,
+      "specs": [
+        "BIGNUM_CMADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_cmnegadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_cmnegadd.correct",
+      "elapsed_seconds": 16.503376,
+      "start_unixtime": 1798502315.494441,
+      "end_unixtime": 1798502331.997817,
+      "specs": [
+        "BIGNUM_CMNEGADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_cmod",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_cmod.correct",
+      "elapsed_seconds": 17.905875,
+      "start_unixtime": 1798502316.340873,
+      "end_unixtime": 1798502334.246748,
+      "specs": [
+        "BIGNUM_CMOD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_cmul",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_cmul.correct",
+      "elapsed_seconds": 16.141993,
+      "start_unixtime": 1798502316.557239,
+      "end_unixtime": 1798502332.699232,
+      "specs": [
+        "BIGNUM_CMUL_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_coprime",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_coprime.correct",
+      "elapsed_seconds": 25.791743,
+      "start_unixtime": 1798502319.615889,
+      "end_unixtime": 1798502345.407632,
+      "specs": [
+        "BIGNUM_COPRIME_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_copy",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_copy.correct",
+      "elapsed_seconds": 15.692811,
+      "start_unixtime": 1798502320.16741,
+      "end_unixtime": 1798502335.860221,
+      "specs": [
+        "BIGNUM_COPY_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_copy_row_from_table",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_copy_row_from_table.correct",
+      "elapsed_seconds": 21.352616,
+      "start_unixtime": 1798502320.777669,
+      "end_unixtime": 1798502342.130285,
+      "specs": [
+        "BIGNUM_COPY_ROW_FROM_TABLE_SUBROUTINE_CORRECT",
+        "BIGNUM_COPY_ROW_FROM_TABLE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_copy_row_from_table_8n",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_copy_row_from_table_8n.correct",
+      "elapsed_seconds": 23.236663,
+      "start_unixtime": 1798502325.419104,
+      "end_unixtime": 1798502348.655767,
+      "specs": [
+        "BIGNUM_COPY_ROW_FROM_TABLE_8N_SUBROUTINE_CORRECT",
+        "BIGNUM_COPY_ROW_FROM_TABLE_8N_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_copy_row_from_table_16",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_copy_row_from_table_16.correct",
+      "elapsed_seconds": 18.506873,
+      "start_unixtime": 1798502328.246454,
+      "end_unixtime": 1798502346.753327,
+      "specs": [
+        "BIGNUM_COPY_ROW_FROM_TABLE_16_SUBROUTINE_CORRECT",
+        "BIGNUM_COPY_ROW_FROM_TABLE_16_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_copy_row_from_table_32",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_copy_row_from_table_32.correct",
+      "elapsed_seconds": 20.828941,
+      "start_unixtime": 1798502328.794866,
+      "end_unixtime": 1798502349.623807,
+      "specs": [
+        "BIGNUM_COPY_ROW_FROM_TABLE_32_SUBROUTINE_CORRECT",
+        "BIGNUM_COPY_ROW_FROM_TABLE_32_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_ctd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_ctd.correct",
+      "elapsed_seconds": 15.501295,
+      "start_unixtime": 1798502332.15629,
+      "end_unixtime": 1798502347.657585,
+      "specs": [
+        "BIGNUM_CTD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_ctz",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_ctz.correct",
+      "elapsed_seconds": 15.755417,
+      "start_unixtime": 1798502332.845105,
+      "end_unixtime": 1798502348.600522,
+      "specs": [
+        "BIGNUM_CTZ_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_demont",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_demont.correct",
+      "elapsed_seconds": 17.142701,
+      "start_unixtime": 1798502333.997056,
+      "end_unixtime": 1798502351.139757,
+      "specs": [
+        "BIGNUM_DEMONT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_digit",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_digit.correct",
+      "elapsed_seconds": 15.511928,
+      "start_unixtime": 1798502334.912228,
+      "end_unixtime": 1798502350.424156,
+      "specs": [
+        "BIGNUM_DIGIT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_digitsize",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_digitsize.correct",
+      "elapsed_seconds": 15.679153,
+      "start_unixtime": 1798502335.747779,
+      "end_unixtime": 1798502351.426932,
+      "specs": [
+        "BIGNUM_DIGITSIZE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_divmod10",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_divmod10.correct",
+      "elapsed_seconds": 15.731445,
+      "start_unixtime": 1798502336.440925,
+      "end_unixtime": 1798502352.17237,
+      "specs": [
+        "BIGNUM_DIVMOD10_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_emontredc",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_emontredc.correct",
+      "elapsed_seconds": 16.619221,
+      "start_unixtime": 1798502337.600299,
+      "end_unixtime": 1798502354.21952,
+      "specs": [
+        "BIGNUM_EMONTREDC_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_eq",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_eq.correct",
+      "elapsed_seconds": 15.942702,
+      "start_unixtime": 1798502338.014144,
+      "end_unixtime": 1798502353.956846,
+      "specs": [
+        "BIGNUM_EQ_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_even",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_even.correct",
+      "elapsed_seconds": 15.568867,
+      "start_unixtime": 1798502339.666115,
+      "end_unixtime": 1798502355.234982,
+      "specs": [
+        "BIGNUM_EVEN_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_ge",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_ge.correct",
+      "elapsed_seconds": 16.856831,
+      "start_unixtime": 1798502345.873144,
+      "end_unixtime": 1798502362.729975,
+      "specs": [
+        "BIGNUM_GE_SUBROUTINE_CORRECT",
+        "BIGNUM_GE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_gt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_gt.correct",
+      "elapsed_seconds": 16.615912,
+      "start_unixtime": 1798502346.491714,
+      "end_unixtime": 1798502363.107626,
+      "specs": [
+        "BIGNUM_GT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_iszero",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_iszero.correct",
+      "elapsed_seconds": 15.325198,
+      "start_unixtime": 1798502347.330538,
+      "end_unixtime": 1798502362.655736,
+      "specs": [
+        "BIGNUM_ISZERO_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_le",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_le.correct",
+      "elapsed_seconds": 16.578031,
+      "start_unixtime": 1798502349.178165,
+      "end_unixtime": 1798502365.756196,
+      "specs": [
+        "BIGNUM_LE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_lt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_lt.correct",
+      "elapsed_seconds": 16.466723,
+      "start_unixtime": 1798502350.525192,
+      "end_unixtime": 1798502366.991915,
+      "specs": [
+        "BIGNUM_LT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_madd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_madd.correct",
+      "elapsed_seconds": 16.521022,
+      "start_unixtime": 1798502351.391242,
+      "end_unixtime": 1798502367.912264,
+      "specs": [
+        "BIGNUM_MADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_modadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_modadd.correct",
+      "elapsed_seconds": 16.265279,
+      "start_unixtime": 1798502352.367341,
+      "end_unixtime": 1798502368.63262,
+      "specs": [
+        "BIGNUM_MODADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_moddouble",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_moddouble.correct",
+      "elapsed_seconds": 15.943693,
+      "start_unixtime": 1798502352.387647,
+      "end_unixtime": 1798502368.33134,
+      "specs": [
+        "BIGNUM_MODDOUBLE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_modexp",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_modexp.correct",
+      "elapsed_seconds": 42.771372,
+      "start_unixtime": 1798502353.397677,
+      "end_unixtime": 1798502396.169049,
+      "specs": [
+        "BIGNUM_MODEXP_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_modifier",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_modifier.correct",
+      "elapsed_seconds": 22.505879,
+      "start_unixtime": 1798502354.199182,
+      "end_unixtime": 1798502376.705061,
+      "specs": [
+        "BIGNUM_MODIFIER_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_modinv",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_modinv.correct",
+      "elapsed_seconds": 36.029665,
+      "start_unixtime": 1798502354.891219,
+      "end_unixtime": 1798502390.920884,
+      "specs": [
+        "BIGNUM_MODINV_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_modoptneg",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_modoptneg.correct",
+      "elapsed_seconds": 15.780422,
+      "start_unixtime": 1798502355.165747,
+      "end_unixtime": 1798502370.946169,
+      "specs": [
+        "BIGNUM_MODOPTNEG_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_modsub",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_modsub.correct",
+      "elapsed_seconds": 15.829063,
+      "start_unixtime": 1798502355.90012,
+      "end_unixtime": 1798502371.729183,
+      "specs": [
+        "BIGNUM_MODSUB_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_montifier",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_montifier.correct",
+      "elapsed_seconds": 22.334881,
+      "start_unixtime": 1798502356.205231,
+      "end_unixtime": 1798502378.540112,
+      "specs": [
+        "BIGNUM_MONTIFIER_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_montmul",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_montmul.correct",
+      "elapsed_seconds": 17.725428,
+      "start_unixtime": 1798502357.663518,
+      "end_unixtime": 1798502375.388946,
+      "specs": [
+        "BIGNUM_MONTMUL_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_montredc",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_montredc.correct",
+      "elapsed_seconds": 18.321663,
+      "start_unixtime": 1798502357.967818,
+      "end_unixtime": 1798502376.289481,
+      "specs": [
+        "BIGNUM_MONTREDC_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_montsqr",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_montsqr.correct",
+      "elapsed_seconds": 17.651119,
+      "start_unixtime": 1798502358.956428,
+      "end_unixtime": 1798502376.607547,
+      "specs": [
+        "BIGNUM_MONTSQR_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_mul",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_mul.correct",
+      "elapsed_seconds": 17.232099,
+      "start_unixtime": 1798502366.388128,
+      "end_unixtime": 1798502383.620227,
+      "specs": [
+        "BIGNUM_MUL_SUBROUTINE_CORRECT",
+        "BIGNUM_MUL_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_muladd10",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_muladd10.correct",
+      "elapsed_seconds": 15.680712,
+      "start_unixtime": 1798502366.453285,
+      "end_unixtime": 1798502382.133997,
+      "specs": [
+        "BIGNUM_MULADD10_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_mux",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_mux.correct",
+      "elapsed_seconds": 15.522534,
+      "start_unixtime": 1798502366.839526,
+      "end_unixtime": 1798502382.36206,
+      "specs": [
+        "BIGNUM_MUX_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_mux16",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_mux16.correct",
+      "elapsed_seconds": 42.145298,
+      "start_unixtime": 1798502369.45767,
+      "end_unixtime": 1798502411.602968,
+      "specs": [
+        "BIGNUM_MUX16_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_negmodinv",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_negmodinv.correct",
+      "elapsed_seconds": 16.919192,
+      "start_unixtime": 1798502370.749057,
+      "end_unixtime": 1798502387.668249,
+      "specs": [
+        "BIGNUM_NEGMODINV_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_nonzero",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_nonzero.correct",
+      "elapsed_seconds": 15.410522,
+      "start_unixtime": 1798502371.633163,
+      "end_unixtime": 1798502387.043685,
+      "specs": [
+        "BIGNUM_NONZERO_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_normalize",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_normalize.correct",
+      "elapsed_seconds": 16.354417,
+      "start_unixtime": 1798502372.061654,
+      "end_unixtime": 1798502388.416071,
+      "specs": [
+        "BIGNUM_NORMALIZE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_odd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_odd.correct",
+      "elapsed_seconds": 15.331426,
+      "start_unixtime": 1798502372.377224,
+      "end_unixtime": 1798502387.70865,
+      "specs": [
+        "BIGNUM_ODD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_of_word",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_of_word.correct",
+      "elapsed_seconds": 15.435601,
+      "start_unixtime": 1798502374.665794,
+      "end_unixtime": 1798502390.101395,
+      "specs": [
+        "BIGNUM_OF_WORD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_optadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_optadd.correct",
+      "elapsed_seconds": 15.738078,
+      "start_unixtime": 1798502375.492069,
+      "end_unixtime": 1798502391.230147,
+      "specs": [
+        "BIGNUM_OPTADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_optneg",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_optneg.correct",
+      "elapsed_seconds": 15.582871,
+      "start_unixtime": 1798502377.788679,
+      "end_unixtime": 1798502393.37155,
+      "specs": [
+        "BIGNUM_OPTNEG_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_optsub",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_optsub.correct",
+      "elapsed_seconds": 15.969315,
+      "start_unixtime": 1798502379.153126,
+      "end_unixtime": 1798502395.122441,
+      "specs": [
+        "BIGNUM_OPTSUB_SUBROUTINE_CORRECT",
+        "BIGNUM_OPTSUB_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_optsubadd",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_optsubadd.correct",
+      "elapsed_seconds": 15.868144,
+      "start_unixtime": 1798502380.027509,
+      "end_unixtime": 1798502395.895653,
+      "specs": [
+        "BIGNUM_OPTSUBADD_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_pow2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_pow2.correct",
+      "elapsed_seconds": 15.523082,
+      "start_unixtime": 1798502380.331436,
+      "end_unixtime": 1798502395.854518,
+      "specs": [
+        "BIGNUM_POW2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_shl_small",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_shl_small.correct",
+      "elapsed_seconds": 16.07749,
+      "start_unixtime": 1798502380.416227,
+      "end_unixtime": 1798502396.493717,
+      "specs": [
+        "BIGNUM_SHL_SMALL_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_shr_small",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_shr_small.correct",
+      "elapsed_seconds": 15.917298,
+      "start_unixtime": 1798502382.239259,
+      "end_unixtime": 1798502398.156557,
+      "specs": [
+        "BIGNUM_SHR_SMALL_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_sqr",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_sqr.correct",
+      "elapsed_seconds": 17.988596,
+      "start_unixtime": 1798502385.879291,
+      "end_unixtime": 1798502403.867887,
+      "specs": [
+        "BIGNUM_SQR_SUBROUTINE_CORRECT",
+        "BIGNUM_SQR_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/bignum_sub",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/bignum_sub.correct",
+      "elapsed_seconds": 17.684403,
+      "start_unixtime": 1798502386.123103,
+      "end_unixtime": 1798502403.807506,
+      "specs": [
+        "BIGNUM_SUB_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/word_bytereverse",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/word_bytereverse.correct",
+      "elapsed_seconds": 15.47799,
+      "start_unixtime": 1798502387.315237,
+      "end_unixtime": 1798502402.793227,
+      "specs": [
+        "WORD_BYTEREVERSE_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/word_clz",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/word_clz.correct",
+      "elapsed_seconds": 15.206671,
+      "start_unixtime": 1798502390.747258,
+      "end_unixtime": 1798502405.953929,
+      "specs": [
+        "WORD_CLZ_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/word_ctz",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/word_ctz.correct",
+      "elapsed_seconds": 15.319302,
+      "start_unixtime": 1798502391.400302,
+      "end_unixtime": 1798502406.719604,
+      "specs": [
+        "WORD_CTZ_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/word_divstep59",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/word_divstep59.correct",
+      "elapsed_seconds": 28.470577,
+      "start_unixtime": 1798502391.442934,
+      "end_unixtime": 1798502419.913511,
+      "specs": [
+        "WORD_DIVSTEP59_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/word_max",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/word_max.correct",
+      "elapsed_seconds": 15.118507,
+      "start_unixtime": 1798502392.095328,
+      "end_unixtime": 1798502407.213835,
+      "specs": [
+        "WORD_MAX_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/word_min",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/word_min.correct",
+      "elapsed_seconds": 15.281023,
+      "start_unixtime": 1798502393.84452,
+      "end_unixtime": 1798502409.125543,
+      "specs": [
+        "WORD_MIN_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/word_negmodinv",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/word_negmodinv.correct",
+      "elapsed_seconds": 15.446409,
+      "start_unixtime": 1798502394.65751,
+      "end_unixtime": 1798502410.103919,
+      "specs": [
+        "WORD_NEGMODINV_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/word_popcount",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/word_popcount.correct",
+      "elapsed_seconds": 18.602006,
+      "start_unixtime": 1798502394.978651,
+      "end_unixtime": 1798502413.580657,
+      "specs": [
+        "WORD_POPCOUNT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "generic/word_recip",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/generic/word_recip.correct",
+      "elapsed_seconds": 16.942564,
+      "start_unixtime": 1798502397.124758,
+      "end_unixtime": 1798502414.067322,
+      "specs": [
+        "WORD_RECIP_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_caddq",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_caddq.correct",
+      "elapsed_seconds": 68.35119,
+      "start_unixtime": 1798502398.817075,
+      "end_unixtime": 1798502467.168265,
+      "specs": [
+        "MLDSA_CADDQ_SUBROUTINE_CORRECT",
+        "MLDSA_CADDQ_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_chknorm",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_chknorm.correct",
+      "elapsed_seconds": 38.483899,
+      "start_unixtime": 1798502399.566619,
+      "end_unixtime": 1798502438.050518,
+      "specs": [
+        "MLDSA_CHKNORM_SUBROUTINE_CORRECT",
+        "MLDSA_CHKNORM_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_decompose_32",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_decompose_32.correct",
+      "elapsed_seconds": 131.020088,
+      "start_unixtime": 1798502399.6046,
+      "end_unixtime": 1798502530.624688,
+      "specs": [
+        "MLDSA_DECOMPOSE_32_SUBROUTINE_CORRECT",
+        "MLDSA_DECOMPOSE_32_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_decompose_88",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_decompose_88.correct",
+      "elapsed_seconds": 131.108641,
+      "start_unixtime": 1798502399.900998,
+      "end_unixtime": 1798502531.009639,
+      "specs": [
+        "MLDSA_DECOMPOSE_88_SUBROUTINE_CORRECT",
+        "MLDSA_DECOMPOSE_88_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_intt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_intt.correct",
+      "elapsed_seconds": 1124.953849,
+      "start_unixtime": 1798502400.229058,
+      "end_unixtime": 1798503525.182907,
+      "specs": [
+        "MLDSA_INTT_SUBROUTINE_CORRECT",
+        "MLDSA_INTT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_pointwise_acc_l4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_pointwise_acc_l4.correct",
+      "elapsed_seconds": 1458.572862,
+      "start_unixtime": 1798502401.459812,
+      "end_unixtime": 1798503860.032674,
+      "specs": [
+        "MLDSA_POINTWISE_ACC_L4_SUBROUTINE_CORRECT",
+        "MLDSA_POINTWISE_ACC_L4_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_pointwise_acc_l5",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_pointwise_acc_l5.correct",
+      "elapsed_seconds": 1170.17621,
+      "start_unixtime": 1798502401.854834,
+      "end_unixtime": 1798503572.031044,
+      "specs": [
+        "MLDSA_POINTWISE_ACC_L5_SUBROUTINE_CORRECT",
+        "MLDSA_POINTWISE_ACC_L5_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_pointwise_acc_l7",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_pointwise_acc_l7.correct",
+      "elapsed_seconds": 2418.006323,
+      "start_unixtime": 1798502406.510698,
+      "end_unixtime": 1798504824.517021,
+      "specs": [
+        "MLDSA_POINTWISE_ACC_L7_SUBROUTINE_CORRECT",
+        "MLDSA_POINTWISE_ACC_L7_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_ntt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_ntt.correct",
+      "elapsed_seconds": 1040.760116,
+      "start_unixtime": 1798502407.503228,
+      "end_unixtime": 1798503448.263344,
+      "specs": [
+        "MLDSA_NTT_SUBROUTINE_CORRECT",
+        "MLDSA_NTT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_pointwise",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_pointwise.correct",
+      "elapsed_seconds": 287.719855,
+      "start_unixtime": 1798502407.596082,
+      "end_unixtime": 1798502695.315937,
+      "specs": [
+        "MLDSA_POINTWISE_SUBROUTINE_CORRECT",
+        "MLDSA_POINTWISE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_poly_use_hint_32",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_poly_use_hint_32.correct",
+      "elapsed_seconds": 372.927195,
+      "start_unixtime": 1798502409.688968,
+      "end_unixtime": 1798502782.616163,
+      "specs": [
+        "MLDSA_USE_HINT_32_SUBROUTINE_CORRECT",
+        "MLDSA_USE_HINT_32_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_poly_use_hint_88",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_poly_use_hint_88.correct",
+      "elapsed_seconds": 572.34376,
+      "start_unixtime": 1798502410.459819,
+      "end_unixtime": 1798502982.803579,
+      "specs": [
+        "MLDSA_USE_HINT_88_SUBROUTINE_CORRECT",
+        "MLDSA_USE_HINT_88_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_polyz_unpack_17",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_polyz_unpack_17.correct",
+      "elapsed_seconds": 97.696315,
+      "start_unixtime": 1798502410.938819,
+      "end_unixtime": 1798502508.635134,
+      "specs": [
+        "MLDSA_POLYZ_UNPACK_17_SUBROUTINE_CORRECT",
+        "MLDSA_POLYZ_UNPACK_17_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_polyz_unpack_19",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_polyz_unpack_19.correct",
+      "elapsed_seconds": 97.598745,
+      "start_unixtime": 1798502412.855529,
+      "end_unixtime": 1798502510.454274,
+      "specs": [
+        "MLDSA_POLYZ_UNPACK_19_SUBROUTINE_CORRECT",
+        "MLDSA_POLYZ_UNPACK_19_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_rej_uniform_eta2_VARIABLE_TIME",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_rej_uniform_eta2_VARIABLE_TIME.correct",
+      "elapsed_seconds": 426.462755,
+      "start_unixtime": 1798502413.818593,
+      "end_unixtime": 1798502840.281348,
+      "specs": [
+        "MLDSA_REJ_UNIFORM_ETA2_SUBROUTINE_CORRECT",
+        "MLDSA_REJ_UNIFORM_ETA2_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_rej_uniform_eta4_VARIABLE_TIME",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_rej_uniform_eta4_VARIABLE_TIME.correct",
+      "elapsed_seconds": 306.774627,
+      "start_unixtime": 1798502415.340548,
+      "end_unixtime": 1798502722.115175,
+      "specs": [
+        "MLDSA_REJ_UNIFORM_ETA4_SUBROUTINE_CORRECT",
+        "MLDSA_REJ_UNIFORM_ETA4_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mlkem/mlkem_basemul_k2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mlkem/mlkem_basemul_k2.correct",
+      "elapsed_seconds": 222.260784,
+      "start_unixtime": 1798502417.288688,
+      "end_unixtime": 1798502639.549472,
+      "specs": [
+        "MLKEM_BASEMUL_K2_SUBROUTINE_CORRECT",
+        "MLKEM_BASEMUL_K2_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mlkem/mlkem_basemul_k3",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mlkem/mlkem_basemul_k3.correct",
+      "elapsed_seconds": 442.807372,
+      "start_unixtime": 1798502417.788514,
+      "end_unixtime": 1798502860.595886,
+      "specs": [
+        "MLKEM_BASEMUL_K3_SUBROUTINE_CORRECT",
+        "MLKEM_BASEMUL_K3_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mlkem/mlkem_basemul_k4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mlkem/mlkem_basemul_k4.correct",
+      "elapsed_seconds": 779.860132,
+      "start_unixtime": 1798502423.649534,
+      "end_unixtime": 1798503203.509666,
+      "specs": [
+        "MLKEM_BASEMUL_K4_SUBROUTINE_CORRECT",
+        "MLKEM_BASEMUL_K4_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mlkem/mlkem_intt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mlkem/mlkem_intt.correct",
+      "elapsed_seconds": 583.17663,
+      "start_unixtime": 1798502431.769492,
+      "end_unixtime": 1798503014.946122,
+      "specs": [
+        "MLKEM_INTT_SUBROUTINE_CORRECT",
+        "MLKEM_INTT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mlkem/mlkem_mulcache_compute",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mlkem/mlkem_mulcache_compute.correct",
+      "elapsed_seconds": 39.412339,
+      "start_unixtime": 1798502438.080543,
+      "end_unixtime": 1798502477.492882,
+      "specs": [
+        "MLKEM_MULCACHE_COMPUTE_SUBROUTINE_CORRECT",
+        "MLKEM_MULCACHE_COMPUTE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mlkem/mlkem_ntt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mlkem/mlkem_ntt.correct",
+      "elapsed_seconds": 335.061419,
+      "start_unixtime": 1798502441.779906,
+      "end_unixtime": 1798502776.841325,
+      "specs": [
+        "MLKEM_NTT_SUBROUTINE_CORRECT",
+        "MLKEM_NTT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mlkem/mlkem_reduce",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mlkem/mlkem_reduce.correct",
+      "elapsed_seconds": 36.295437,
+      "start_unixtime": 1798502448.851312,
+      "end_unixtime": 1798502485.146749,
+      "specs": [
+        "MLKEM_REDUCE_SUBROUTINE_CORRECT",
+        "MLKEM_REDUCE_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mlkem/mlkem_tobytes",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mlkem/mlkem_tobytes.correct",
+      "elapsed_seconds": 44.949378,
+      "start_unixtime": 1798502467.040714,
+      "end_unixtime": 1798502511.990092,
+      "specs": [
+        "MLKEM_TOBYTES_SUBROUTINE_CORRECT",
+        "MLKEM_TOBYTES_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mlkem/mlkem_tomont",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mlkem/mlkem_tomont.correct",
+      "elapsed_seconds": 31.179225,
+      "start_unixtime": 1798502470.911093,
+      "end_unixtime": 1798502502.090318,
+      "specs": [
+        "MLKEM_TOMONT_SUBROUTINE_CORRECT",
+        "MLKEM_TOMONT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mlkem/mlkem_rej_uniform_VARIABLE_TIME",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mlkem/mlkem_rej_uniform_VARIABLE_TIME.correct",
+      "elapsed_seconds": 679.19357,
+      "start_unixtime": 1798502474.378798,
+      "end_unixtime": 1798503153.572368,
+      "specs": [
+        "MLKEM_REJ_UNIFORM_SUBROUTINE_CORRECT",
+        "MLKEM_REJ_UNIFORM_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "mldsa/mldsa_rej_uniform_VARIABLE_TIME",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/mldsa/mldsa_rej_uniform_VARIABLE_TIME.correct",
+      "elapsed_seconds": 130.708866,
+      "start_unixtime": 1798502475.169576,
+      "end_unixtime": 1798502605.878442,
+      "specs": [
+        "MLDSA_REJ_UNIFORM_SUBROUTINE_CORRECT",
+        "MLDSA_REJ_UNIFORM_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_add_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_add_p256.correct",
+      "elapsed_seconds": 15.838179,
+      "start_unixtime": 1798502481.197034,
+      "end_unixtime": 1798502497.035213,
+      "specs": [
+        "BIGNUM_ADD_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_bigendian_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_bigendian_4.correct",
+      "elapsed_seconds": 16.946491,
+      "start_unixtime": 1798502488.852172,
+      "end_unixtime": 1798502505.798663,
+      "specs": [
+        "BIGNUM_BIGENDIAN_4_SUBROUTINE_CORRECT",
+        "BIGNUM_FROMBEBYTES_4_SUBROUTINE_CORRECT",
+        "BIGNUM_TOBEBYTES_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_cmul_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_cmul_p256.correct",
+      "elapsed_seconds": 16.794031,
+      "start_unixtime": 1798502500.779719,
+      "end_unixtime": 1798502517.57375,
+      "specs": [
+        "BIGNUM_CMUL_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_deamont_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_deamont_p256.correct",
+      "elapsed_seconds": 16.837087,
+      "start_unixtime": 1798502504.770352,
+      "end_unixtime": 1798502521.607439,
+      "specs": [
+        "BIGNUM_DEAMONT_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_demont_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_demont_p256.correct",
+      "elapsed_seconds": 16.5457,
+      "start_unixtime": 1798502505.824676,
+      "end_unixtime": 1798502522.370376,
+      "specs": [
+        "BIGNUM_DEMONT_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_double_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_double_p256.correct",
+      "elapsed_seconds": 16.033025,
+      "start_unixtime": 1798502509.529824,
+      "end_unixtime": 1798502525.562849,
+      "specs": [
+        "BIGNUM_DOUBLE_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_half_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_half_p256.correct",
+      "elapsed_seconds": 15.745332,
+      "start_unixtime": 1798502512.359887,
+      "end_unixtime": 1798502528.105219,
+      "specs": [
+        "BIGNUM_HALF_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_inv_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_inv_p256.correct",
+      "elapsed_seconds": 210.421739,
+      "start_unixtime": 1798502512.955973,
+      "end_unixtime": 1798502723.377712,
+      "specs": [
+        "BIGNUM_INV_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_littleendian_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_littleendian_4.correct",
+      "elapsed_seconds": 17.127589,
+      "start_unixtime": 1798502514.185436,
+      "end_unixtime": 1798502531.313025,
+      "specs": [
+        "BIGNUM_FROMLEBYTES_4_SUBROUTINE_CORRECT",
+        "BIGNUM_LITTLEENDIAN_4_SUBROUTINE_CORRECT",
+        "BIGNUM_TOLEBYTES_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_mod_n256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_mod_n256.correct",
+      "elapsed_seconds": 17.577371,
+      "start_unixtime": 1798502515.687778,
+      "end_unixtime": 1798502533.265149,
+      "specs": [
+        "BIGNUM_MOD_N256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_mod_n256_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_mod_n256_4.correct",
+      "elapsed_seconds": 15.803343,
+      "start_unixtime": 1798502519.400739,
+      "end_unixtime": 1798502535.204082,
+      "specs": [
+        "BIGNUM_MOD_N256_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_mod_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_mod_p256.correct",
+      "elapsed_seconds": 17.228663,
+      "start_unixtime": 1798502521.24988,
+      "end_unixtime": 1798502538.478543,
+      "specs": [
+        "BIGNUM_MOD_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_mod_p256_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_mod_p256_4.correct",
+      "elapsed_seconds": 15.726277,
+      "start_unixtime": 1798502525.331519,
+      "end_unixtime": 1798502541.057796,
+      "specs": [
+        "BIGNUM_MOD_P256_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_montinv_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_montinv_p256.correct",
+      "elapsed_seconds": 221.212867,
+      "start_unixtime": 1798502526.066396,
+      "end_unixtime": 1798502747.279263,
+      "specs": [
+        "BIGNUM_MONTINV_P256_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTINV_P256_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_montmul_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_montmul_p256.correct",
+      "elapsed_seconds": 55.544893,
+      "start_unixtime": 1798502529.268812,
+      "end_unixtime": 1798502584.813705,
+      "specs": [
+        "BIGNUM_AMONTMUL_P256_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTMUL_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_montmul_p256_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_montmul_p256_alt.correct",
+      "elapsed_seconds": 26.782353,
+      "start_unixtime": 1798502531.846534,
+      "end_unixtime": 1798502558.628887,
+      "specs": [
+        "BIGNUM_AMONTMUL_P256_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTMUL_P256_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_montsqr_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_montsqr_p256.correct",
+      "elapsed_seconds": 42.786993,
+      "start_unixtime": 1798502534.355239,
+      "end_unixtime": 1798502577.142232,
+      "specs": [
+        "BIGNUM_AMONTSQR_P256_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTSQR_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_montsqr_p256_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_montsqr_p256_alt.correct",
+      "elapsed_seconds": 22.701568,
+      "start_unixtime": 1798502534.711029,
+      "end_unixtime": 1798502557.412597,
+      "specs": [
+        "BIGNUM_AMONTSQR_P256_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTSQR_P256_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_mux_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_mux_4.correct",
+      "elapsed_seconds": 15.728817,
+      "start_unixtime": 1798502535.052307,
+      "end_unixtime": 1798502550.781124,
+      "specs": [
+        "BIGNUM_MUX_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_neg_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_neg_p256.correct",
+      "elapsed_seconds": 15.56221,
+      "start_unixtime": 1798502536.985305,
+      "end_unixtime": 1798502552.547515,
+      "specs": [
+        "BIGNUM_NEG_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_nonzero_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_nonzero_4.correct",
+      "elapsed_seconds": 15.373298,
+      "start_unixtime": 1798502538.927834,
+      "end_unixtime": 1798502554.301132,
+      "specs": [
+        "BIGNUM_NONZERO_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_optneg_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_optneg_p256.correct",
+      "elapsed_seconds": 16.110578,
+      "start_unixtime": 1798502542.255827,
+      "end_unixtime": 1798502558.366405,
+      "specs": [
+        "BIGNUM_OPTNEG_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_sub_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_sub_p256.correct",
+      "elapsed_seconds": 15.759836,
+      "start_unixtime": 1798502544.765525,
+      "end_unixtime": 1798502560.525361,
+      "specs": [
+        "BIGNUM_SUB_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_tomont_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_tomont_p256.correct",
+      "elapsed_seconds": 18.320822,
+      "start_unixtime": 1798502554.50276,
+      "end_unixtime": 1798502572.823582,
+      "specs": [
+        "BIGNUM_TOMONT_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p256/bignum_triple_p256",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p256/bignum_triple_p256.correct",
+      "elapsed_seconds": 16.056022,
+      "start_unixtime": 1798502556.249248,
+      "end_unixtime": 1798502572.30527,
+      "specs": [
+        "BIGNUM_TRIPLE_P256_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_add_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_add_p384.correct",
+      "elapsed_seconds": 17.288227,
+      "start_unixtime": 1798502558.057901,
+      "end_unixtime": 1798502575.346128,
+      "specs": [
+        "BIGNUM_ADD_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_ADD_P384_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_bigendian_6",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_bigendian_6.correct",
+      "elapsed_seconds": 18.149204,
+      "start_unixtime": 1798502561.148008,
+      "end_unixtime": 1798502579.297212,
+      "specs": [
+        "BIGNUM_BIGENDIAN_6_SUBROUTINE_CORRECT",
+        "BIGNUM_FROMBEBYTES_6_SUBROUTINE_CORRECT",
+        "BIGNUM_TOBEBYTES_6_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_cmul_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_cmul_p384.correct",
+      "elapsed_seconds": 17.14339,
+      "start_unixtime": 1798502562.063059,
+      "end_unixtime": 1798502579.206449,
+      "specs": [
+        "BIGNUM_CMUL_P384_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_deamont_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_deamont_p384.correct",
+      "elapsed_seconds": 19.10813,
+      "start_unixtime": 1798502562.363767,
+      "end_unixtime": 1798502581.471897,
+      "specs": [
+        "BIGNUM_DEAMONT_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_DEAMONT_P384_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_demont_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_demont_p384.correct",
+      "elapsed_seconds": 17.791071,
+      "start_unixtime": 1798502563.474056,
+      "end_unixtime": 1798502581.265127,
+      "specs": [
+        "BIGNUM_DEMONT_P384_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_double_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_double_p384.correct",
+      "elapsed_seconds": 16.543637,
+      "start_unixtime": 1798502564.247518,
+      "end_unixtime": 1798502580.791155,
+      "specs": [
+        "BIGNUM_DOUBLE_P384_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_half_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_half_p384.correct",
+      "elapsed_seconds": 15.874058,
+      "start_unixtime": 1798502568.329408,
+      "end_unixtime": 1798502584.203466,
+      "specs": [
+        "BIGNUM_HALF_P384_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_inv_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_inv_p384.correct",
+      "elapsed_seconds": 286.558705,
+      "start_unixtime": 1798502576.001643,
+      "end_unixtime": 1798502862.560348,
+      "specs": [
+        "BIGNUM_INV_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_INV_P384_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_littleendian_6",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_littleendian_6.correct",
+      "elapsed_seconds": 18.887187,
+      "start_unixtime": 1798502576.594337,
+      "end_unixtime": 1798502595.481524,
+      "specs": [
+        "BIGNUM_FROMLEBYTES_6_SUBROUTINE_CORRECT",
+        "BIGNUM_LITTLEENDIAN_6_SUBROUTINE_CORRECT",
+        "BIGNUM_LITTLEENDIAN_6_SUBROUTINE_SAFE",
+        "BIGNUM_TOLEBYTES_6_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_mod_n384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_mod_n384.correct",
+      "elapsed_seconds": 19.000632,
+      "start_unixtime": 1798502579.076807,
+      "end_unixtime": 1798502598.077439,
+      "specs": [
+        "BIGNUM_MOD_N384_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_mod_n384_6",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_mod_n384_6.correct",
+      "elapsed_seconds": 16.159167,
+      "start_unixtime": 1798502580.844299,
+      "end_unixtime": 1798502597.003466,
+      "specs": [
+        "BIGNUM_MOD_N384_6_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_mod_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_mod_p384.correct",
+      "elapsed_seconds": 18.647474,
+      "start_unixtime": 1798502582.796179,
+      "end_unixtime": 1798502601.443653,
+      "specs": [
+        "BIGNUM_MOD_P384_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_mod_p384_6",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_mod_p384_6.correct",
+      "elapsed_seconds": 16.037462,
+      "start_unixtime": 1798502582.895921,
+      "end_unixtime": 1798502598.933383,
+      "specs": [
+        "BIGNUM_MOD_P384_6_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_montinv_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_montinv_p384.correct",
+      "elapsed_seconds": 287.376983,
+      "start_unixtime": 1798502583.005818,
+      "end_unixtime": 1798502870.382801,
+      "specs": [
+        "BIGNUM_MONTINV_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTINV_P384_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_montmul_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_montmul_p384.correct",
+      "elapsed_seconds": 145.300941,
+      "start_unixtime": 1798502584.506409,
+      "end_unixtime": 1798502729.80735,
+      "specs": [
+        "BIGNUM_AMONTMUL_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTMUL_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTMUL_P384_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_montmul_p384_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_montmul_p384_alt.correct",
+      "elapsed_seconds": 70.465713,
+      "start_unixtime": 1798502585.010363,
+      "end_unixtime": 1798502655.476076,
+      "specs": [
+        "BIGNUM_AMONTMUL_P384_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTMUL_P384_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTMUL_P384_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_montsqr_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_montsqr_p384.correct",
+      "elapsed_seconds": 86.695147,
+      "start_unixtime": 1798502585.136847,
+      "end_unixtime": 1798502671.831994,
+      "specs": [
+        "BIGNUM_AMONTSQR_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTSQR_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTSQR_P384_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_montsqr_p384_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_montsqr_p384_alt.correct",
+      "elapsed_seconds": 50.816902,
+      "start_unixtime": 1798502587.920175,
+      "end_unixtime": 1798502638.737077,
+      "specs": [
+        "BIGNUM_AMONTSQR_P384_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTSQR_P384_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTSQR_P384_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_mul_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_mul_p384.correct",
+      "elapsed_seconds": 55.117627,
+      "start_unixtime": 1798502588.510167,
+      "end_unixtime": 1798502643.627794,
+      "specs": [
+        "BIGNUM_MUL_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_MUL_P384_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_mul_p384_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_mul_p384_alt.correct",
+      "elapsed_seconds": 39.828765,
+      "start_unixtime": 1798502597.639435,
+      "end_unixtime": 1798502637.4682,
+      "specs": [
+        "BIGNUM_MUL_P384_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_MUL_P384_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_mux_6",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_mux_6.correct",
+      "elapsed_seconds": 15.700598,
+      "start_unixtime": 1798502599.171648,
+      "end_unixtime": 1798502614.872246,
+      "specs": [
+        "BIGNUM_MUX_6_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_neg_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_neg_p384.correct",
+      "elapsed_seconds": 15.961713,
+      "start_unixtime": 1798502600.716605,
+      "end_unixtime": 1798502616.678318,
+      "specs": [
+        "BIGNUM_NEG_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_NEG_P384_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_nonzero_6",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_nonzero_6.correct",
+      "elapsed_seconds": 15.467808,
+      "start_unixtime": 1798502601.771175,
+      "end_unixtime": 1798502617.238983,
+      "specs": [
+        "BIGNUM_NONZERO_6_SUBROUTINE_CORRECT",
+        "BIGNUM_NONZERO_6_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_optneg_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_optneg_p384.correct",
+      "elapsed_seconds": 15.910625,
+      "start_unixtime": 1798502602.645801,
+      "end_unixtime": 1798502618.556426,
+      "specs": [
+        "BIGNUM_OPTNEG_P384_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_sqr_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_sqr_p384.correct",
+      "elapsed_seconds": 35.001366,
+      "start_unixtime": 1798502605.177033,
+      "end_unixtime": 1798502640.178399,
+      "specs": [
+        "BIGNUM_SQR_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_SQR_P384_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_sqr_p384_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_sqr_p384_alt.correct",
+      "elapsed_seconds": 32.343235,
+      "start_unixtime": 1798502609.587257,
+      "end_unixtime": 1798502641.930492,
+      "specs": [
+        "BIGNUM_SQR_P384_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_SQR_P384_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_sub_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_sub_p384.correct",
+      "elapsed_seconds": 16.5954,
+      "start_unixtime": 1798502618.601363,
+      "end_unixtime": 1798502635.196763,
+      "specs": [
+        "BIGNUM_SUB_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_SUB_P384_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_tomont_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_tomont_p384.correct",
+      "elapsed_seconds": 21.17023,
+      "start_unixtime": 1798502619.661714,
+      "end_unixtime": 1798502640.831944,
+      "specs": [
+        "BIGNUM_TOMONT_P384_SUBROUTINE_CORRECT",
+        "BIGNUM_TOMONT_P384_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p384/bignum_triple_p384",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p384/bignum_triple_p384.correct",
+      "elapsed_seconds": 16.693752,
+      "start_unixtime": 1798502620.415819,
+      "end_unixtime": 1798502637.109571,
+      "specs": [
+        "BIGNUM_TRIPLE_P384_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_add_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_add_p521.correct",
+      "elapsed_seconds": 17.237156,
+      "start_unixtime": 1798502620.97408,
+      "end_unixtime": 1798502638.211236,
+      "specs": [
+        "BIGNUM_ADD_P521_SUBROUTINE_CORRECT",
+        "BIGNUM_ADD_P521_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_cmul_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_cmul_p521.correct",
+      "elapsed_seconds": 18.096169,
+      "start_unixtime": 1798502622.194961,
+      "end_unixtime": 1798502640.29113,
+      "specs": [
+        "BIGNUM_CMUL_P521_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_deamont_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_deamont_p521.correct",
+      "elapsed_seconds": 16.799201,
+      "start_unixtime": 1798502622.285175,
+      "end_unixtime": 1798502639.084376,
+      "specs": [
+        "BIGNUM_DEAMONT_P521_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_demont_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_demont_p521.correct",
+      "elapsed_seconds": 21.466876,
+      "start_unixtime": 1798502638.915969,
+      "end_unixtime": 1798502660.382845,
+      "specs": [
+        "BIGNUM_DEMONT_P521_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_double_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_double_p521.correct",
+      "elapsed_seconds": 15.75231,
+      "start_unixtime": 1798502640.792322,
+      "end_unixtime": 1798502656.544632,
+      "specs": [
+        "BIGNUM_DOUBLE_P521_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_fromlebytes_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_fromlebytes_p521.correct",
+      "elapsed_seconds": 19.843226,
+      "start_unixtime": 1798502641.144128,
+      "end_unixtime": 1798502660.987354,
+      "specs": [
+        "BIGNUM_FROMLEBYTES_P521_SUBROUTINE_CORRECT",
+        "BIGNUM_FROMLEBYTES_P521_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_half_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_half_p521.correct",
+      "elapsed_seconds": 16.744292,
+      "start_unixtime": 1798502642.000045,
+      "end_unixtime": 1798502658.744337,
+      "specs": [
+        "BIGNUM_HALF_P521_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_inv_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_inv_p521.correct",
+      "elapsed_seconds": 355.356666,
+      "start_unixtime": 1798502642.448167,
+      "end_unixtime": 1798502997.804833,
+      "specs": [
+        "BIGNUM_INV_P521_SUBROUTINE_CORRECT",
+        "BIGNUM_INV_P521_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_mod_n521_9",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_mod_n521_9.correct",
+      "elapsed_seconds": 17.831758,
+      "start_unixtime": 1798502642.777065,
+      "end_unixtime": 1798502660.608823,
+      "specs": [
+        "BIGNUM_MOD_N521_9_SUBROUTINE_CORRECT",
+        "BIGNUM_MOD_N521_9_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_mod_p521_9",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_mod_p521_9.correct",
+      "elapsed_seconds": 18.230617,
+      "start_unixtime": 1798502643.290129,
+      "end_unixtime": 1798502661.520746,
+      "specs": [
+        "BIGNUM_MOD_P521_9_SUBROUTINE_CORRECT",
+        "BIGNUM_MOD_P521_9_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_montmul_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_montmul_p521.correct",
+      "elapsed_seconds": 738.455175,
+      "start_unixtime": 1798502643.880959,
+      "end_unixtime": 1798503382.336134,
+      "specs": [
+        "BIGNUM_MONTMUL_P521_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_montmul_p521_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_montmul_p521_alt.correct",
+      "elapsed_seconds": 121.585188,
+      "start_unixtime": 1798502643.955361,
+      "end_unixtime": 1798502765.540549,
+      "specs": [
+        "BIGNUM_MONTMUL_P521_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_montsqr_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_montsqr_p521.correct",
+      "elapsed_seconds": 315.920959,
+      "start_unixtime": 1798502644.007842,
+      "end_unixtime": 1798502959.928801,
+      "specs": [
+        "BIGNUM_MONTSQR_P521_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_montsqr_p521_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_montsqr_p521_alt.correct",
+      "elapsed_seconds": 62.227792,
+      "start_unixtime": 1798502644.546386,
+      "end_unixtime": 1798502706.774178,
+      "specs": [
+        "BIGNUM_MONTSQR_P521_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_mul_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_mul_p521.correct",
+      "elapsed_seconds": 216.084253,
+      "start_unixtime": 1798502645.625543,
+      "end_unixtime": 1798502861.709796,
+      "specs": [
+        "BIGNUM_MUL_P521_SUBROUTINE_CORRECT",
+        "BIGNUM_MUL_P521_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_mul_p521_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_mul_p521_alt.correct",
+      "elapsed_seconds": 107.6544,
+      "start_unixtime": 1798502647.335173,
+      "end_unixtime": 1798502754.989573,
+      "specs": [
+        "BIGNUM_MUL_P521_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_MUL_P521_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_neg_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_neg_p521.correct",
+      "elapsed_seconds": 16.337174,
+      "start_unixtime": 1798502659.21116,
+      "end_unixtime": 1798502675.548334,
+      "specs": [
+        "BIGNUM_NEG_P521_SUBROUTINE_CORRECT",
+        "BIGNUM_NEG_P521_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_optneg_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_optneg_p521.correct",
+      "elapsed_seconds": 16.082066,
+      "start_unixtime": 1798502660.26414,
+      "end_unixtime": 1798502676.346206,
+      "specs": [
+        "BIGNUM_OPTNEG_P521_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_sqr_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_sqr_p521.correct",
+      "elapsed_seconds": 132.750186,
+      "start_unixtime": 1798502662.475402,
+      "end_unixtime": 1798502795.225588,
+      "specs": [
+        "BIGNUM_SQR_P521_SUBROUTINE_CORRECT",
+        "BIGNUM_SQR_P521_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_sqr_p521_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_sqr_p521_alt.correct",
+      "elapsed_seconds": 49.817943,
+      "start_unixtime": 1798502664.100881,
+      "end_unixtime": 1798502713.918824,
+      "specs": [
+        "BIGNUM_SQR_P521_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_SQR_P521_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_sub_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_sub_p521.correct",
+      "elapsed_seconds": 17.482236,
+      "start_unixtime": 1798502664.399069,
+      "end_unixtime": 1798502681.881305,
+      "specs": [
+        "BIGNUM_SUB_P521_SUBROUTINE_CORRECT",
+        "BIGNUM_SUB_P521_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_tolebytes_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_tolebytes_p521.correct",
+      "elapsed_seconds": 22.56513,
+      "start_unixtime": 1798502664.762273,
+      "end_unixtime": 1798502687.327403,
+      "specs": [
+        "BIGNUM_TOLEBYTES_P521_SUBROUTINE_CORRECT",
+        "BIGNUM_TOLEBYTES_P521_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_tomont_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_tomont_p521.correct",
+      "elapsed_seconds": 21.650228,
+      "start_unixtime": 1798502665.244986,
+      "end_unixtime": 1798502686.895214,
+      "specs": [
+        "BIGNUM_TOMONT_P521_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "p521/bignum_triple_p521",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/p521/bignum_triple_p521.correct",
+      "elapsed_seconds": 17.451786,
+      "start_unixtime": 1798502675.562408,
+      "end_unixtime": 1798502693.014194,
+      "specs": [
+        "BIGNUM_TRIPLE_P521_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_add_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_add_p256k1.correct",
+      "elapsed_seconds": 15.905739,
+      "start_unixtime": 1798502679.26281,
+      "end_unixtime": 1798502695.168549,
+      "specs": [
+        "BIGNUM_ADD_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_cmul_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_cmul_p256k1.correct",
+      "elapsed_seconds": 16.253944,
+      "start_unixtime": 1798502679.603938,
+      "end_unixtime": 1798502695.857882,
+      "specs": [
+        "BIGNUM_CMUL_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_deamont_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_deamont_p256k1.correct",
+      "elapsed_seconds": 16.481228,
+      "start_unixtime": 1798502680.052115,
+      "end_unixtime": 1798502696.533343,
+      "specs": [
+        "BIGNUM_DEAMONT_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_demont_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_demont_p256k1.correct",
+      "elapsed_seconds": 16.064432,
+      "start_unixtime": 1798502685.579584,
+      "end_unixtime": 1798502701.644016,
+      "specs": [
+        "BIGNUM_DEMONT_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_double_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_double_p256k1.correct",
+      "elapsed_seconds": 15.920994,
+      "start_unixtime": 1798502690.62163,
+      "end_unixtime": 1798502706.542624,
+      "specs": [
+        "BIGNUM_DOUBLE_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_half_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_half_p256k1.correct",
+      "elapsed_seconds": 15.685076,
+      "start_unixtime": 1798502691.060795,
+      "end_unixtime": 1798502706.745871,
+      "specs": [
+        "BIGNUM_HALF_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_mod_n256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_mod_n256k1.correct",
+      "elapsed_seconds": 17.390285,
+      "start_unixtime": 1798502693.136904,
+      "end_unixtime": 1798502710.527189,
+      "specs": [
+        "BIGNUM_MOD_N256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_mod_n256k1_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_mod_n256k1_4.correct",
+      "elapsed_seconds": 15.822746,
+      "start_unixtime": 1798502696.748213,
+      "end_unixtime": 1798502712.570959,
+      "specs": [
+        "BIGNUM_MOD_N256K1_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_mod_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_mod_p256k1.correct",
+      "elapsed_seconds": 17.031738,
+      "start_unixtime": 1798502698.890906,
+      "end_unixtime": 1798502715.922644,
+      "specs": [
+        "BIGNUM_MOD_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_mod_p256k1_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_mod_p256k1_4.correct",
+      "elapsed_seconds": 15.58307,
+      "start_unixtime": 1798502699.042928,
+      "end_unixtime": 1798502714.625998,
+      "specs": [
+        "BIGNUM_MOD_P256K1_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_montmul_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_montmul_p256k1.correct",
+      "elapsed_seconds": 22.676358,
+      "start_unixtime": 1798502699.60352,
+      "end_unixtime": 1798502722.279878,
+      "specs": [
+        "BIGNUM_MONTMUL_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_montmul_p256k1_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_montmul_p256k1_alt.correct",
+      "elapsed_seconds": 21.493558,
+      "start_unixtime": 1798502700.247585,
+      "end_unixtime": 1798502721.741143,
+      "specs": [
+        "BIGNUM_MONTMUL_P256K1_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_montsqr_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_montsqr_p256k1.correct",
+      "elapsed_seconds": 21.635799,
+      "start_unixtime": 1798502705.420463,
+      "end_unixtime": 1798502727.056262,
+      "specs": [
+        "BIGNUM_MONTSQR_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_montsqr_p256k1_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_montsqr_p256k1_alt.correct",
+      "elapsed_seconds": 18.689648,
+      "start_unixtime": 1798502710.266184,
+      "end_unixtime": 1798502728.955832,
+      "specs": [
+        "BIGNUM_MONTSQR_P256K1_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_mul_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_mul_p256k1.correct",
+      "elapsed_seconds": 19.920493,
+      "start_unixtime": 1798502710.45902,
+      "end_unixtime": 1798502730.379513,
+      "specs": [
+        "BIGNUM_MUL_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_mul_p256k1_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_mul_p256k1_alt.correct",
+      "elapsed_seconds": 19.729715,
+      "start_unixtime": 1798502710.479735,
+      "end_unixtime": 1798502730.20945,
+      "specs": [
+        "BIGNUM_MUL_P256K1_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_neg_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_neg_p256k1.correct",
+      "elapsed_seconds": 15.971088,
+      "start_unixtime": 1798502714.299208,
+      "end_unixtime": 1798502730.270296,
+      "specs": [
+        "BIGNUM_NEG_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_optneg_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_optneg_p256k1.correct",
+      "elapsed_seconds": 15.624798,
+      "start_unixtime": 1798502716.270699,
+      "end_unixtime": 1798502731.895497,
+      "specs": [
+        "BIGNUM_OPTNEG_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_sqr_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_sqr_p256k1.correct",
+      "elapsed_seconds": 19.020367,
+      "start_unixtime": 1798502717.665672,
+      "end_unixtime": 1798502736.686039,
+      "specs": [
+        "BIGNUM_SQR_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_sqr_p256k1_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_sqr_p256k1_alt.correct",
+      "elapsed_seconds": 18.668151,
+      "start_unixtime": 1798502718.409271,
+      "end_unixtime": 1798502737.077422,
+      "specs": [
+        "BIGNUM_SQR_P256K1_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_sub_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_sub_p256k1.correct",
+      "elapsed_seconds": 15.803012,
+      "start_unixtime": 1798502719.639115,
+      "end_unixtime": 1798502735.442127,
+      "specs": [
+        "BIGNUM_SUB_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_tomont_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_tomont_p256k1.correct",
+      "elapsed_seconds": 16.386215,
+      "start_unixtime": 1798502725.518777,
+      "end_unixtime": 1798502741.904992,
+      "specs": [
+        "BIGNUM_TOMONT_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "secp256k1/bignum_triple_p256k1",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/secp256k1/bignum_triple_p256k1.correct",
+      "elapsed_seconds": 16.039931,
+      "start_unixtime": 1798502725.88065,
+      "end_unixtime": 1798502741.920581,
+      "specs": [
+        "BIGNUM_TRIPLE_P256K1_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sha3/sha3_keccak_f1600",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sha3/sha3_keccak_f1600.correct",
+      "elapsed_seconds": 93.676471,
+      "start_unixtime": 1798502726.011129,
+      "end_unixtime": 1798502819.6876,
+      "specs": [
+        "SHA3_KECCAK_F1600_SUBROUTINE_CORRECT",
+        "SHA3_KECCAK_F1600_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sha3/sha3_keccak_f1600_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sha3/sha3_keccak_f1600_alt.correct",
+      "elapsed_seconds": 50.685655,
+      "start_unixtime": 1798502727.120473,
+      "end_unixtime": 1798502777.806128,
+      "specs": [
+        "SHA3_KECCAK_F1600_ALT_SUBROUTINE_CORRECT",
+        "SHA3_KECCAK_F1600_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sha3/sha3_keccak_f1600_alt2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sha3/sha3_keccak_f1600_alt2.correct",
+      "elapsed_seconds": 214.121145,
+      "start_unixtime": 1798502730.780997,
+      "end_unixtime": 1798502944.902142,
+      "specs": [
+        "SHA3_KECCAK_F1600_ALT2_SUBROUTINE_CORRECT",
+        "SHA3_KECCAK_F1600_ALT2_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sha3/sha3_keccak2_f1600",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sha3/sha3_keccak2_f1600.correct",
+      "elapsed_seconds": 130.45951,
+      "start_unixtime": 1798502732.680218,
+      "end_unixtime": 1798502863.139728,
+      "specs": [
+        "SHA3_KECCAK2_F1600_SUBROUTINE_CORRECT",
+        "SHA3_KECCAK2_F1600_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sha3/sha3_keccak2_f1600_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sha3/sha3_keccak2_f1600_alt.correct",
+      "elapsed_seconds": 84.116219,
+      "start_unixtime": 1798502733.536102,
+      "end_unixtime": 1798502817.652321,
+      "specs": [
+        "SHA3_KECCAK2_F1600_ALT_SUBROUTINE_CORRECT",
+        "SHA3_KECCAK2_F1600_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sha3/sha3_keccak4_f1600",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sha3/sha3_keccak4_f1600.correct",
+      "elapsed_seconds": 1447.659401,
+      "start_unixtime": 1798502733.899379,
+      "end_unixtime": 1798504181.55878,
+      "specs": [
+        "SHA3_KECCAK4_F1600_SUBROUTINE_CORRECT",
+        "SHA3_KECCAK4_F1600_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sha3/sha3_keccak4_f1600_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sha3/sha3_keccak4_f1600_alt.correct",
+      "elapsed_seconds": 1793.296939,
+      "start_unixtime": 1798502733.998087,
+      "end_unixtime": 1798504527.295026,
+      "specs": [
+        "SHA3_KECCAK4_F1600_ALT_SUBROUTINE_CORRECT",
+        "SHA3_KECCAK4_F1600_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sha3/sha3_keccak4_f1600_alt2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sha3/sha3_keccak4_f1600_alt2.correct",
+      "elapsed_seconds": 1635.911047,
+      "start_unixtime": 1798502734.15886,
+      "end_unixtime": 1798504370.069907,
+      "specs": [
+        "SHA3_KECCAK4_F1600_ALT2_SUBROUTINE_CORRECT",
+        "SHA3_KECCAK4_F1600_ALT2_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_add_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_add_sm2.correct",
+      "elapsed_seconds": 15.978414,
+      "start_unixtime": 1798502735.622132,
+      "end_unixtime": 1798502751.600546,
+      "specs": [
+        "BIGNUM_ADD_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_cmul_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_cmul_sm2.correct",
+      "elapsed_seconds": 16.674371,
+      "start_unixtime": 1798502739.189223,
+      "end_unixtime": 1798502755.863594,
+      "specs": [
+        "BIGNUM_CMUL_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_deamont_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_deamont_sm2.correct",
+      "elapsed_seconds": 16.687818,
+      "start_unixtime": 1798502740.402346,
+      "end_unixtime": 1798502757.090164,
+      "specs": [
+        "BIGNUM_DEAMONT_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_demont_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_demont_sm2.correct",
+      "elapsed_seconds": 16.70898,
+      "start_unixtime": 1798502740.794332,
+      "end_unixtime": 1798502757.503312,
+      "specs": [
+        "BIGNUM_DEMONT_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_double_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_double_sm2.correct",
+      "elapsed_seconds": 16.083953,
+      "start_unixtime": 1798502745.640898,
+      "end_unixtime": 1798502761.724851,
+      "specs": [
+        "BIGNUM_DOUBLE_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_half_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_half_sm2.correct",
+      "elapsed_seconds": 15.860589,
+      "start_unixtime": 1798502745.683772,
+      "end_unixtime": 1798502761.544361,
+      "specs": [
+        "BIGNUM_HALF_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_inv_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_inv_sm2.correct",
+      "elapsed_seconds": 212.25184,
+      "start_unixtime": 1798502745.768729,
+      "end_unixtime": 1798502958.020569,
+      "specs": [
+        "BIGNUM_INV_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_mod_nsm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_mod_nsm2.correct",
+      "elapsed_seconds": 17.568157,
+      "start_unixtime": 1798502750.980187,
+      "end_unixtime": 1798502768.548344,
+      "specs": [
+        "BIGNUM_MOD_NSM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_mod_nsm2_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_mod_nsm2_4.correct",
+      "elapsed_seconds": 15.788632,
+      "start_unixtime": 1798502755.312461,
+      "end_unixtime": 1798502771.101093,
+      "specs": [
+        "BIGNUM_MOD_NSM2_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_mod_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_mod_sm2.correct",
+      "elapsed_seconds": 17.387994,
+      "start_unixtime": 1798502758.731275,
+      "end_unixtime": 1798502776.119269,
+      "specs": [
+        "BIGNUM_MOD_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_mod_sm2_4",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_mod_sm2_4.correct",
+      "elapsed_seconds": 15.764332,
+      "start_unixtime": 1798502759.593225,
+      "end_unixtime": 1798502775.357557,
+      "specs": [
+        "BIGNUM_MOD_SM2_4_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_montinv_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_montinv_sm2.correct",
+      "elapsed_seconds": 211.454703,
+      "start_unixtime": 1798502760.833023,
+      "end_unixtime": 1798502972.287726,
+      "specs": [
+        "BIGNUM_MONTINV_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_montmul_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_montmul_sm2.correct",
+      "elapsed_seconds": 27.545405,
+      "start_unixtime": 1798502761.195934,
+      "end_unixtime": 1798502788.741339,
+      "specs": [
+        "BIGNUM_AMONTMUL_SM2_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTMUL_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_montmul_sm2_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_montmul_sm2_alt.correct",
+      "elapsed_seconds": 27.094321,
+      "start_unixtime": 1798502765.295504,
+      "end_unixtime": 1798502792.389825,
+      "specs": [
+        "BIGNUM_AMONTMUL_SM2_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTMUL_SM2_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_montsqr_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_montsqr_sm2.correct",
+      "elapsed_seconds": 24.505649,
+      "start_unixtime": 1798502765.457862,
+      "end_unixtime": 1798502789.963511,
+      "specs": [
+        "BIGNUM_AMONTSQR_SM2_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTSQR_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_montsqr_sm2_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_montsqr_sm2_alt.correct",
+      "elapsed_seconds": 23.037364,
+      "start_unixtime": 1798502769.281899,
+      "end_unixtime": 1798502792.319263,
+      "specs": [
+        "BIGNUM_AMONTSQR_SM2_ALT_SUBROUTINE_CORRECT",
+        "BIGNUM_MONTSQR_SM2_ALT_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_neg_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_neg_sm2.correct",
+      "elapsed_seconds": 15.605254,
+      "start_unixtime": 1798502772.253155,
+      "end_unixtime": 1798502787.858409,
+      "specs": [
+        "BIGNUM_NEG_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_optneg_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_optneg_sm2.correct",
+      "elapsed_seconds": 15.889224,
+      "start_unixtime": 1798502773.873019,
+      "end_unixtime": 1798502789.762243,
+      "specs": [
+        "BIGNUM_OPTNEG_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_sub_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_sub_sm2.correct",
+      "elapsed_seconds": 15.834954,
+      "start_unixtime": 1798502774.82246,
+      "end_unixtime": 1798502790.657414,
+      "specs": [
+        "BIGNUM_SUB_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_tomont_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_tomont_sm2.correct",
+      "elapsed_seconds": 17.622851,
+      "start_unixtime": 1798502774.90688,
+      "end_unixtime": 1798502792.529731,
+      "specs": [
+        "BIGNUM_TOMONT_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "sm2/bignum_triple_sm2",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/sm2/bignum_triple_sm2.correct",
+      "elapsed_seconds": 16.080366,
+      "start_unixtime": 1798502779.086255,
+      "end_unixtime": 1798502795.166621,
+      "specs": [
+        "BIGNUM_TRIPLE_SM2_SUBROUTINE_CORRECT"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "aes-xts/aes_xts_decrypt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/aes-xts/aes_xts_decrypt.correct",
+      "elapsed_seconds": 176.357482,
+      "start_unixtime": 1798502779.817355,
+      "end_unixtime": 1798502956.174837,
+      "specs": [
+        "AES_XTS_DECRYPT_SUBROUTINE_CORRECT",
+        "AES_XTS_DECRYPT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "aes-xts/aes_xts_encrypt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/aes-xts/aes_xts_encrypt.correct",
+      "elapsed_seconds": 121.77795,
+      "start_unixtime": 1798502780.59514,
+      "end_unixtime": 1798502902.37309,
+      "specs": [
+        "AES_XTS_ENCRYPT_SUBROUTINE_CORRECT",
+        "AES_XTS_ENCRYPT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "aes_gcm/aes128_gcm_dec",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/aes_gcm/aes128_gcm_dec.correct",
+      "elapsed_seconds": 538.219544,
+      "start_unixtime": 1798502781.568675,
+      "end_unixtime": 1798503319.788219,
+      "specs": [
+        "AES128_GCM_DEC_NOIBT_SUBROUTINE_CORRECT",
+        "AES128_GCM_DEC_NOIBT_SUBROUTINE_SAFE",
+        "AES128_GCM_DEC_SUBROUTINE_CORRECT",
+        "AES128_GCM_DEC_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "aes_gcm/aes128_gcm_dec_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/aes_gcm/aes128_gcm_dec_alt.correct",
+      "elapsed_seconds": 698.219127,
+      "start_unixtime": 1798502786.346691,
+      "end_unixtime": 1798503484.565818,
+      "specs": [
+        "AES128_GCM_DEC_ALT_NOIBT_SUBROUTINE_CORRECT",
+        "AES128_GCM_DEC_ALT_NOIBT_SUBROUTINE_SAFE",
+        "AES128_GCM_DEC_ALT_SUBROUTINE_CORRECT",
+        "AES128_GCM_DEC_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "aes_gcm/aes128_gcm_enc",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/aes_gcm/aes128_gcm_enc.correct",
+      "elapsed_seconds": 385.140152,
+      "start_unixtime": 1798502791.584258,
+      "end_unixtime": 1798503176.72441,
+      "specs": [
+        "AES128_GCM_ENC_NOIBT_SUBROUTINE_CORRECT",
+        "AES128_GCM_ENC_NOIBT_SUBROUTINE_SAFE",
+        "AES128_GCM_ENC_SUBROUTINE_CORRECT",
+        "AES128_GCM_ENC_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "aes_gcm/aes128_gcm_enc_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/aes_gcm/aes128_gcm_enc_alt.correct",
+      "elapsed_seconds": 326.76914,
+      "start_unixtime": 1798502792.460437,
+      "end_unixtime": 1798503119.229577,
+      "specs": [
+        "AES128_GCM_ENC_ALT_NOIBT_SUBROUTINE_CORRECT",
+        "AES128_GCM_ENC_ALT_NOIBT_SUBROUTINE_SAFE",
+        "AES128_GCM_ENC_ALT_SUBROUTINE_CORRECT",
+        "AES128_GCM_ENC_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "aes_gcm/aes256_gcm_dec",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/aes_gcm/aes256_gcm_dec.correct",
+      "elapsed_seconds": 385.371421,
+      "start_unixtime": 1798502793.502239,
+      "end_unixtime": 1798503178.87366,
+      "specs": [
+        "AES256_GCM_DEC_NOIBT_SUBROUTINE_CORRECT",
+        "AES256_GCM_DEC_NOIBT_SUBROUTINE_SAFE",
+        "AES256_GCM_DEC_SUBROUTINE_CORRECT",
+        "AES256_GCM_DEC_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "aes_gcm/aes256_gcm_dec_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/aes_gcm/aes256_gcm_dec_alt.correct",
+      "elapsed_seconds": 536.16277,
+      "start_unixtime": 1798502793.721465,
+      "end_unixtime": 1798503329.884235,
+      "specs": [
+        "AES256_GCM_DEC_ALT_NOIBT_SUBROUTINE_CORRECT",
+        "AES256_GCM_DEC_ALT_NOIBT_SUBROUTINE_SAFE",
+        "AES256_GCM_DEC_ALT_SUBROUTINE_CORRECT",
+        "AES256_GCM_DEC_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "aes_gcm/aes256_gcm_enc",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/aes_gcm/aes256_gcm_enc.correct",
+      "elapsed_seconds": 707.329183,
+      "start_unixtime": 1798502794.397918,
+      "end_unixtime": 1798503501.727101,
+      "specs": [
+        "AES256_GCM_ENC_NOIBT_SUBROUTINE_CORRECT",
+        "AES256_GCM_ENC_NOIBT_SUBROUTINE_SAFE",
+        "AES256_GCM_ENC_SUBROUTINE_CORRECT",
+        "AES256_GCM_ENC_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    },
+    {
+      "name": "aes_gcm/aes256_gcm_enc_alt",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/s2n-bignum/arm/aes_gcm/aes256_gcm_enc_alt.correct",
+      "elapsed_seconds": 354.383812,
+      "start_unixtime": 1798502796.02618,
+      "end_unixtime": 1798503150.409992,
+      "specs": [
+        "AES256_GCM_ENC_ALT_NOIBT_SUBROUTINE_CORRECT",
+        "AES256_GCM_ENC_ALT_NOIBT_SUBROUTINE_SAFE",
+        "AES256_GCM_ENC_ALT_SUBROUTINE_CORRECT",
+        "AES256_GCM_ENC_ALT_SUBROUTINE_SAFE"
+      ],
+      "status": "pass"
+    }
+  ]
+}

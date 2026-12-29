@@ -1,0 +1,45 @@
+{
+  "lightcake_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/LightCake",
+  "lightcake_commit": "ea9cc9c59fe9e3f7e7c2f6d6ba52ba064f4bf2c0",
+  "hol_light_dir": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/hol-light",
+  "hol_light_commit": "8647e9b20a316e4ec7cea8005533acede973b435",
+  "log_file": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/logs/lightcake-run.log",
+  "machine": {
+    "architecture": "aarch64",
+    "cpu_brand": "Neoverse-V3",
+    "num_cores": 192,
+    "memory_total_bytes": 404872871936,
+    "memory_total_gib": 377.07
+  },
+  "total": 1,
+  "counts": {
+    "pass": 1,
+    "fail": 0,
+    "skip": 0,
+    "missing": 0
+  },
+  "total_elapsed_seconds": 3874.0,
+  "peak_memory_bytes": 5845581824,
+  "peak_memory_gib": 5.44,
+  "peak_memory_method": "cgroup",
+  "start_unixtime": 1798510657.0,
+  "end_unixtime": 1798514531.0,
+  "tests": [
+    {
+      "name": "LightCake/check.ml",
+      "log_path": "/home/ubuntu/holbench-runs/holbench-2026-12-28-21.56.1798495005/logs/lightcake-run.log",
+      "status": "pass",
+      "elapsed_seconds": 3860.0,
+      "start_unixtime": 1798510670.0,
+      "end_unixtime": 1798514530.0,
+      "theorems": [
+        "compilerProof_compile_correct",
+        "compile_correct_safe_for_space",
+        "ag32_compile_correct"
+      ],
+      "axioms_count": 3,
+      "not_loaded": [],
+      "problems": []
+    }
+  ]
+}
